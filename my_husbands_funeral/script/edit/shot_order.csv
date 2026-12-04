@@ -1,0 +1,13 @@
+﻿순서,장면,시작초,종료초,길이초,이미지,영상,움짤
+01,1,0.0,11.292,11.292,images/01_mourning.png,clips/01_mourning.mp4,clips/01_mourning.gif
+02,1,11.292,25.0,13.708,images/02_false_comfort.png,clips/02_false_comfort.mp4,clips/02_false_comfort.gif
+03,2,25.0,37.208,12.208,images/03_secret_call.png,clips/03_secret_call.mp4,clips/03_secret_call.gif
+04,2,37.208,50.0,12.792,images/04_overheard.png,clips/04_overheard.mp4,clips/04_overheard.gif
+05,3,50.0,60.167,10.167,images/05_confrontation.png,clips/05_confrontation.mp4,clips/05_confrontation.gif
+06,3,60.167,65.25,5.083,images/06_pregnancy_reveal.png,clips/06_pregnancy_reveal.mp4,clips/06_pregnancy_reveal.gif
+07,3,65.25,80.0,14.75,images/07_mother_confession.png,clips/07_mother_confession.mp4,clips/07_mother_confession.gif
+08,4,80.0,89.0,9.0,images/08_husband_returns.png,clips/08_husband_returns.mp4,clips/08_husband_returns.gif
+09,4,89.0,105.0,16.0,images/09_recorded_revenge.png,clips/09_recorded_revenge.mp4,clips/09_recorded_revenge.gif
+10,5,105.0,116.75,11.75,images/10_dna_reveal.png,clips/10_dna_reveal.mp4,clips/10_dna_reveal.gif
+11,5,116.75,118.0,1.25,images/11_family_shock.png,clips/11_family_shock.mp4,clips/11_family_shock.gif
+12,5,118.0,120.0,2.0,images/12_final_exit.png,clips/12_final_exit.mp4,clips/12_final_exit.gif

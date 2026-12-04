@@ -1,0 +1,22 @@
+SCP: FIELD FILES EP.05 — SCP-6824
+늑대인간 / MUSIC OF THE NIGHT
+괴물을 지배하는 자들
+
+대본·신규 창작: 주인님 제공 원문
+원작: SCP-6824 — Music of the Night
+원작 저작자: stormbreath
+https://scp-wiki.wikidot.com/scp-6824
+SCP 로고: Aelanna / far2
+장면 이미지 및 썸네일 배경: 내장 image_gen
+자료 그래픽·정확한 문구·자막·음향·편집: 자체 제작
+나레이션: Microsoft Edge TTS / ko-KR-HyunsuMultilingualNeural / +17% / -16Hz
+마무리 음향: common_01 / ending_sound_01.wav 일부 사용
+EP.02 감시 기록: 본 시리즈의 기존 다른 에단 장면
+에단 콜과 노라 엘리스의 공동 조사, 사건 전개와 재단 내부의 장기 복선은 주인님 제공 창작 내용입니다. 원작의 재단 직원 소생 설정은 이번 각색에 적용하지 않았습니다.
+라이선스: CC BY-SA 3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+본 영상 역시 SCP 세계관과 원작의 파생 저작물로서 동일 라이선스로 제공합니다.
+
+수정본 02: 주인님 요청에 따른 대본 보강·재편집
+노라 직접 대사: Microsoft Edge TTS / ko-KR-SunHiNeural / +15% / -2Hz
+기존 내장 image_gen 실사 이미지 재사용

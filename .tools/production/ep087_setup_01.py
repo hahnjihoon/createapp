@@ -1,0 +1,19 @@
+import json
+from pathlib import Path
+
+root=Path(__file__).resolve().parents[2]/"scp_document/scp_087"
+p={"title":"SCP 기밀 다큐멘터리 EP.10","subtitle":"SCP-087 – 끝없는 계단","tagline":"아무리 내려가도 가까워지지 않는 울음소리","episode":"10","scp_number":"087","revision":"01","duration_seconds":168,"width":1080,"height":1920,"fps":30,"format":"MP4 H.264 / AAC","safe_area":{"left":100,"right":200,"top":300,"bottom":700},"subtitle_anchor":{"x":490,"y":1440},"voice":{"engine":"Microsoft Edge neural TTS","name":"ko-KR-SunHiNeural","gender":"female","rate":"+18%","pitch":"-8Hz","minimum_tempo_fit":1.06371,"maximum_tempo_fit":1.07,"extra_sentence_pause_seconds":0.042,"direction":"기존과 같은 빠르기와 차분한 분위기. 낮고 침착한 한국어 여성 나레이션. 목소리를 느리게 늘여 저음을 만들지 않음."},"encoding":{"codec":"libx264","mode":"VBR 2-Pass","target_size_bytes":50000000,"min_size_bytes":45000000,"max_size_bytes":55000000,"audio_bitrate_kbps":128},"visual_policy":{"ripple":False,"mesh_warp":False,"motion_interpolation":False,"camera_jitter":False,"reuse_image_across_cuts":False,"zoom_only_motion":False,"cut_seconds_min":2,"cut_seconds_max":4,"style":"서로 다른 극사실적 현장 사진과 원작 탐사 재연. 건축 단면은 구조 설명용 상상도로 표시."},"audio_policy":{"scene_gap_seconds":0.14,"dialogue_padding_seconds":0.16,"fill_to_fixed_duration":False,"never_slow_voice":True,"final_knocks":3},"scenes":[],"dialogue":[],"shots":[],"deliverables":{"final":"exports/scp_document_ep10_scp087_01.mp4","video_only":"exports/video_only_01.mp4"}}
+scenes=[
+("대학교에 숨겨진 기괴한 공간",["어느 대학교 캠퍼스에는 평범한 관리실로 위장된 문이 존재합니다.","하지만 그 문을 열면 건물의 규모로는 설명할 수 없는 거대한 지하 공간이 나타납니다.","아직 누구도 그 끝을 확인하지 못한 장소.","재단 관리 번호 SCP-087.","끝없는 계단입니다."]),
+("물리 법칙을 무시하는 계단",["내부 구조는 비교적 단순합니다.","열세 개의 계단을 내려갈 때마다 방향이 반대로 꺾이는 구조입니다.","그러나 이 계단은 건물의 지하층과 주변 지질 구조로 설명할 수 없는 깊이까지 이어집니다.","실제로 무한한 공간인지는 아직 밝혀지지 않았습니다."]),
+("빛을 삼키는 어둠",["이곳에서는 빛조차 정상적으로 작동하지 않습니다.","75와트보다 강한 조명을 사용해도 가시거리는 늘어나지 않았습니다.","첫 번째 계단 구간조차 완전히 밝힐 수 없었습니다.","재단은 이 공간이 일정 수준을 넘어서는 빛을 흡수하는 것으로 추정하고 있습니다."]),
+("200미터 아래에서 들리는 목소리",["탐사자들은 공통적으로 어린아이의 울음소리를 들었습니다.","소리가 들리는 위치는 약 200미터 아래.","그러나 아무리 계단을 내려가도 그 거리는 좁혀지지 않았습니다.","녹음 장비에도 목소리가 기록되었지만, 재단은 끝내 그 정체를 확인하지 못했습니다."]),
+("첫 번째 탐사와 정체불명의 얼굴",["첫 번째 탐사자는 지하 약 200미터 지점에서 정체불명의 얼굴과 마주쳤습니다.","눈동자도, 입도 없는 기괴한 얼굴.","재단은 이를 SCP-087-1로 분류했습니다.","얼굴이 갑자기 접근하자 탐사자는 공포에 질려 도망쳤습니다.","그는 지상으로 돌아왔지만 탈진하여 의식을 잃었습니다."]),
+("두 번째 탐사와 사라진 흔적",["두 번째 탐사에서는 이동 경로에 소형 조명을 설치했습니다.","이 탐사자 역시 정체불명의 얼굴과 마주쳤으며, 지상으로 돌아온 뒤 긴장증 상태에 빠졌습니다.","더욱 기묘한 사실은 다음 탐사에서 밝혀졌습니다.","벽에 설치했던 조명들이 모두 사라져 있었던 것입니다."]),
+("세 번째 탐사, 돌아오지 못한 탐사자",["세 번째 탐사자는 지하 약 1.8킬로미터까지 내려갔습니다.","돌아가려는 순간, 그녀의 뒤에는 이미 SCP-087-1이 존재했습니다.","그것은 탐사자가 아닌 카메라 렌즈를 응시하고 있었습니다.","공포에 질린 그녀는 더 깊은 곳으로 달아났습니다.","그때부터 어린아이의 울음소리가 점점 가까워지기 시작했습니다.","하지만 결국 영상과 음성 신호는 끊겼고, 다시 연결되지 않았습니다."]),
+("공개되지 않은 네 번째 탐사",["네 번째 탐사의 세부 기록은 공개되지 않았습니다.","이후 학생과 교직원들은 문 안쪽에서 두드리는 소리를 들었다고 보고했습니다.","재단은 방음재를 설치하고 모든 탐사를 금지했습니다.","계단의 끝과 울음소리의 정체.","그 무엇도 밝혀지지 않았습니다."])]
+for i,(title,lines) in enumerate(scenes,1):p["scenes"].append({"id":i,"title":title,"start":0,"end":0,"lines":lines})
+p["attribution"]={"work":"SCP-087","author":"Zaeyde","source":"https://scp-wiki.wikidot.com/scp-087","explorations":["https://scp-wiki.wikidot.com/document-087-i","https://scp-wiki.wikidot.com/document-087-ii","https://scp-wiki.wikidot.com/document-087-iii"],"license":"CC BY-SA 3.0","license_url":"https://creativecommons.org/licenses/by-sa/3.0/","reenactment":"공식 기록을 시각적으로 재구성한 가상 재연. 계단의 단면과 지하 구조는 설명용 상상도이며 실제 측량도가 아님.","fact_notes":["D-8432: 43세 남성, 첫 탐사 약200m","D-9035: 28세 남성, 접착식 LED 설치","D-9884: 23세 여성, 89번째 계단참의 구멍은 1.8km 도달 이전 관측","087-1은 눈동자·콧구멍·입이 없으며 울음소리의 근원으로 확인되지 않음"]}
+(root/"project_01.json").write_text(json.dumps(p,ensure_ascii=False,indent=2),encoding="utf-8")
+(root/"pronunciation_01.json").write_text(json.dumps({"SCP-087-1":"에스씨피 공팔칠 일","SCP-087":"에스씨피 공팔칠","75와트":"칠십오 와트","200미터":"이백 미터","1.8킬로미터":"일 점 팔 킬로미터","SCP":"에스씨피"},ensure_ascii=False,indent=2),encoding="utf-8")
+print("EP10 여성 나레이션 설정 저장하는 단계 :: ",root)

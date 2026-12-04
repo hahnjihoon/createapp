@@ -1,0 +1,460 @@
+{
+  "episode": "31",
+  "scp_number": "6824",
+  "revision": "02",
+  "title": "SCP 기밀 다큐멘터리 EP.31",
+  "subtitle": "SCP-6824 늑대인간",
+  "english_title": "Music of the Night",
+  "tagline": "보름달 아래, 인간은 사냥하는 짐승으로 바뀐다",
+  "object_class": "THAUMIEL",
+  "duration_seconds": 150.23333333333332,
+  "body_end": 146.23333333333332,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "safe_area": {
+    "left": 100,
+    "right": 200,
+    "top": 300,
+    "bottom": 700
+  },
+  "subtitle_anchor": {
+    "x": 490,
+    "y": 1150
+  },
+  "voice": {
+    "name": "ko-KR-HyunsuMultilingualNeural",
+    "rate": "+13%",
+    "pitch": "-16Hz"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "title": "인간이 짐승으로 바뀌는 밤",
+      "lines": [
+        "보름달이 뜨는 밤.",
+        "한 인간은 더 이상 인간이 아닙니다.",
+        "뼈는 뒤틀리고, 근육은 팽창하며, 이성은 사라집니다.",
+        "재단 관리 번호 SCP-6824.",
+        "일명, 늑대인간입니다."
+      ],
+      "start": 0.0,
+      "end": 13.2
+    },
+    {
+      "id": 2,
+      "title": "SCP-6824의 정체",
+      "lines": [
+        "SCP-6824는 단일 개체가 아닙니다.",
+        "10번 염색체에 존재하는 우성 유전 변칙입니다.",
+        "이 유전자를 타고난 인간은 사춘기 전까지 아무런 이상을 보이지 않습니다.",
+        "그러나 발현이 시작되면, 매달 보름달 밤마다 신체는 강제로 변형됩니다.",
+        "성인이 된 개체는 때때로 이 변신을 스스로 촉발하기도 합니다."
+      ],
+      "start": 13.2,
+      "end": 33.333333333333336
+    },
+    {
+      "id": 3,
+      "title": "최초 발견 재연 기록",
+      "lines": [
+        "최초 확보 기록은 평범한 교통사고 보고로 시작됐습니다.",
+        "외곽 산악 도로에서 차량 한 대가 전복된 채 발견됐고, 탑승자 대부분은 심각한 외상 상태였습니다.",
+        "현장에는 대형 포식자의 흔적이 남아 있었지만, 피해자의 발자국은 숲속에서 짐승의 흔적으로 변해 있었습니다.",
+        "그날 밤 살아남은 생존자는 단 한 명.",
+        "그는 구조 직전까지 분명 인간이었던 동행이, 눈앞에서 괴물로 변했다고 진술했습니다."
+      ],
+      "start": 33.333333333333336,
+      "end": 59.06666666666667
+    },
+    {
+      "id": 4,
+      "title": "변신의 특성",
+      "lines": [
+        "변신이 시작되면 체중과 근육량은 비정상적으로 증가합니다.",
+        "키와 체형은 급격히 팽창하고, 턱과 치아, 손발 구조는 포식형으로 바뀝니다.",
+        "완성된 형태는 늑대와 인간의 혼합체.",
+        "압도적인 근력, 지구력, 도약력, 그리고 야간 사냥에 특화된 감각을 보입니다.",
+        "문제는 이 순간, 인간으로서의 사고 능력이 거의 사라진다는 점입니다."
+      ],
+      "start": 59.06666666666667,
+      "end": 81.9
+    },
+    {
+      "id": 5,
+      "title": "재생 능력과 약점",
+      "lines": [
+        "SCP-6824의 가장 치명적인 특성은 재생 능력입니다.",
+        "대부분의 물리적 손상은 수 분 안에 회복됩니다.",
+        "총상, 열상, 골절도 빠르게 복구됩니다.",
+        "하지만 예외가 있습니다.",
+        "은으로 가해진 상처, 그리고 같은 늑대인간 개체에게 입은 상처는 정상적인 속도로만 치유됩니다.",
+        "그래서 재단의 통제 인원은 특수 제작된 은탄환을 휴대합니다."
+      ],
+      "start": 81.9,
+      "end": 105.06666666666666
+    },
+    {
+      "id": 6,
+      "title": "이성 상실과 사냥 본능",
+      "lines": [
+        "변신 상태의 개체는 대체로 말할 수 없고, 고등 사고도 거의 불가능합니다.",
+        "대부분은 눈앞의 생명체를 죽이는 데 집착합니다.",
+        "이성은 사라지고, 남는 것은 사냥 본능뿐입니다.",
+        "문 하나, 벽 하나, 무장 인원 몇 명으로 막을 수 있는 대상이 아닙니다.",
+        "보름달이 뜬 밤, SCP-6824는 인간이 아니라 이동하는 학살 충동에 가깝습니다."
+      ],
+      "start": 105.06666666666666,
+      "end": 127.76666666666667
+    },
+    {
+      "id": 7,
+      "title": "왜 재단은 늑대인간을 두려워하는가",
+      "lines": [
+        "SCP-6824가 위험한 이유는 단순합니다.",
+        "이것은 괴물 한 마리가 아니라, 인간 혈통 속에 숨어 전염처럼 이어지는 유전 변칙이기 때문입니다.",
+        "낮에는 사람처럼 살아가고, 밤에는 짐승이 됩니다.",
+        "그리고 그 짐승은, 당신이 가장 늦게 알아차릴 때 움직입니다."
+      ],
+      "start": 127.76666666666667,
+      "end": 145.56666666666666
+    }
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "scene": 1,
+      "name": "moon_forest",
+      "label": "보름달이 뜨는 밤",
+      "description": "A northern conifer forest at night under a clear full moon. Shafts of cold silver-blue moonlight through tall spruce branches, fine ground fog and windblown pine needles, deep distant darkness suggesting something has run through the trees. No person or visible werewolf yet. Important moon and path opening in central upper portrait, atmospheric wide establishing film shot.",
+      "reference_id": null,
+      "image": "images/shot_01_moon_forest_01.png",
+      "clip": "clips/shot_01_moon_forest_01.mp4",
+      "start": 0.0,
+      "end": 4.233333333333333,
+      "frames": 127
+    },
+    {
+      "id": 2,
+      "scene": 1,
+      "name": "forest_evidence",
+      "label": "인간의 흔적 · 짐승의 발자국",
+      "description": "Low forensic camera in same dark conifer forest, moonlit wet earth and pine litter. One huge lupine clawed footprint beside a torn olive military jacket sleeve and a toppled flashlight casting a narrow warm beam. Real physical dirt, cloth fibres and paw impression, no blood, no severed body part. All three evidence objects grouped in upper central safe area, wide portrait with forest floor extending down.",
+      "reference_id": null,
+      "image": "images/shot_02_forest_evidence_01.png",
+      "clip": "clips/shot_02_forest_evidence_01.mp4",
+      "start": 4.233333333333333,
+      "end": 8.733333333333333,
+      "frames": 135
+    },
+    {
+      "id": 3,
+      "scene": 1,
+      "name": "first_silhouette",
+      "label": "SCP-6824 · 늑대인간",
+      "description": "The massive upright werewolf from the creature identity reference half-emerges from behind a conifer at the LEFT EDGE OF THE INTERNAL SAFE COMPOSITION, not cut by the outer canvas. Deep amber-yellow eyes catch faint moonlight, coarse charcoal fur and ash-grey throat visible in partial silhouette. Both wolf ears, long muzzle, humanlike muscular shoulders and clawed forearm intact, no fantasy glow beams. Quiet threatening reveal in the same full-moon forest.",
+      "reference_id": 0,
+      "image": "images/shot_03_first_silhouette_01.png",
+      "clip": "clips/shot_03_first_silhouette_01.mp4",
+      "start": 8.733333333333333,
+      "end": 13.2,
+      "frames": 134
+    },
+    {
+      "id": 4,
+      "scene": 2,
+      "name": "genetics",
+      "label": "10번 염색체 · 우성 유전 변칙",
+      "description": "A photographed Foundation genetics workbench, cold clean teal-white illumination, optical equipment and one completely front-facing rectangular medical display. The display screen is BLANK DARK NAVY with no graphics or text, a clean flat area for a precise chromosome diagram to be composited later. Put screen inner edges near x20%-73%, y28%-50% of the portrait; no perspective tilt or reflections hiding its contents. Real metal monitor frame and uncluttered clinical background.",
+      "reference_id": null,
+      "image": "images/shot_04_genetics_02.png",
+      "clip": "clips/shot_04_genetics_01.mp4",
+      "start": 13.2,
+      "end": 20.033333333333335,
+      "frames": 205
+    },
+    {
+      "id": 5,
+      "scene": 2,
+      "name": "young_carrier",
+      "label": "사춘기 이후 발현",
+      "description": "An ordinary fully clothed 18-year-old white European young man, short sandy-blond hair, grey sweatshirt and blue jeans, stands calmly before a bathroom mirror in a modest bright apartment. No obvious abnormal body structure, only a slight amber glint in one eye and subtly longer clean fingernail tips. Natural human reflection, ordinary uninjured body, no creature, no nudity, no sexual context. Soft morning neutral daylight, face and hands visible centrally.",
+      "reference_id": null,
+      "image": "images/shot_05_young_carrier_01.png",
+      "clip": "clips/shot_05_young_carrier_01.mp4",
+      "start": 20.033333333333335,
+      "end": 26.666666666666668,
+      "frames": 199
+    },
+    {
+      "id": 6,
+      "scene": 2,
+      "name": "medical_files",
+      "label": "정상 인간과 구별되지 않는 초기 상태",
+      "description": "A clinical records desk under a neutral white task light, paper medical chart, genetic family pedigree chart and a confidential personnel folder overlapping. A small identification-style photo shows the same sandy-blond fully clothed young man from reference. Most document fields are blank or black redaction bars, no legible names or letters. A quiet ordinary human profile contrasted with an unlabelled lunar cycle graphic. Real paper and medical evidence photography.",
+      "reference_id": 5,
+      "image": "images/shot_06_medical_files_01.png",
+      "clip": "clips/shot_06_medical_files_01.mp4",
+      "start": 26.666666666666668,
+      "end": 33.333333333333336,
+      "frames": 200
+    },
+    {
+      "id": 7,
+      "scene": 3,
+      "name": "snow_crash",
+      "label": "최초 발견 기록 · 재연",
+      "description": "A snowy isolated mountain highway at night, an overturned charcoal SUV with severe side-door damage, one police vehicle and an ambulance stopped nearby. Blue-red emergency lamps reflect realistically on snowbanks and icy road, conifer mountains beyond. Adult white North American responders in winter uniforms, no bodies or visible injuries. Wide scene establishes ordinary traffic accident becoming something unnatural, no readable vehicle markings.",
+      "reference_id": null,
+      "image": "images/shot_07_snow_crash_03.png",
+      "clip": "clips/shot_07_snow_crash_02.mp4",
+      "start": 33.333333333333336,
+      "end": 42.06666666666667,
+      "frames": 262
+    },
+    {
+      "id": 8,
+      "scene": 3,
+      "name": "changing_tracks",
+      "label": "사람의 발자국이 짐승의 흔적으로 바뀐다",
+      "description": "Same snowy mountain accident scene. Two adult white paramedics and a forensic officer examine an SUV door torn outward with huge claw gouges. In the snow close to the door a clear line of normal boot prints progressively becomes oversized wolf-humanoid paw prints leading into trees. Focus on door, tracks and responders' concerned faces, no human wounds or bodies, vivid physical emergency-light reflections.",
+      "reference_id": 7,
+      "image": "images/shot_08_changing_tracks_02.png",
+      "clip": "clips/shot_08_changing_tracks_01.mp4",
+      "start": 42.06666666666667,
+      "end": 50.56666666666667,
+      "frames": 255
+    },
+    {
+      "id": 9,
+      "scene": 3,
+      "name": "survivor",
+      "label": "현장 생존자 1명 · 재연",
+      "description": "At the open rear of the same ambulance acting as an emergency treatment bay on the snowy mountain road. A white European adult male survivor 24, short dark hair, pale exhausted frightened face, wraps a grey rescue blanket tightly around his fully clothed body and points towards the dark nearby forest. White adult female paramedic supports his shoulder, warm ambulance interior contrasts blue snow and red lights. Fearful without any graphic injury.",
+      "reference_id": 7,
+      "image": "images/shot_09_survivor_01.png",
+      "clip": "clips/shot_09_survivor_01.mp4",
+      "start": 50.56666666666667,
+      "end": 59.06666666666667,
+      "frames": 255
+    },
+    {
+      "id": 10,
+      "scene": 4,
+      "name": "human_change",
+      "label": "보름달 아래 · 변신 시작",
+      "description": "Inside a large secure steel-and-concrete containment chamber lit by cold white lamps and moonlight from a high reinforced window. An adult white European man 32 with short dark brown hair and light stubble wears a fully covering blue-grey medical uniform, held by padded industrial restraint cuffs at wrists and waist. He is tense as fingers begin to lengthen, jaw slightly protrudes and spine hunches beneath intact clothing. No exposed ribs, blood, nudity or torn flesh. Clinical restrained biological horror.",
+      "reference_id": null,
+      "image": "images/shot_10_human_change_01.png",
+      "clip": "clips/shot_10_human_change_01.mp4",
+      "start": 59.06666666666667,
+      "end": 65.93333333333334,
+      "frames": 206
+    },
+    {
+      "id": 11,
+      "scene": 4,
+      "name": "partial_change",
+      "label": "체중·근육량의 비정상적 증가",
+      "description": "Exactly the same containment chamber, moonlit reinforced window and restraints. Same adult man midway through transformation: taller and broader, coarse charcoal fur appearing over forearms and upper back, hands growing into huge five-digit clawed paws, jaw becoming a wolf muzzle, amber eyes. Blue-grey uniform remains covering his torso and pelvis even while strained and torn at sleeves. Upright half-human half-wolf, no open wounds, no gore, physically coherent anatomy.",
+      "reference_id": 10,
+      "image": "images/shot_11_partial_change_01.png",
+      "clip": "clips/shot_11_partial_change_01.mp4",
+      "start": 65.93333333333334,
+      "end": 74.16666666666667,
+      "frames": 247
+    },
+    {
+      "id": 12,
+      "scene": 4,
+      "name": "full_change",
+      "label": "늑대와 인간의 혼합체",
+      "description": "Exactly the same containment chamber. The identical massive fully transformed charcoal-grey werewolf from creature identity reference pulls hard against heavy steel restraint rails, bent metal anchors and tension in its muscular arms show strength. Broad humanlike chest and shoulders, ash-grey throat, five-clawed hands, digitigrade hindlegs, upright wolf ears, long fanged muzzle with a little saliva and predatory amber-yellow eyes. No human logic or speech, no fantasy additions, no open injury.",
+      "reference_id": 10,
+      "image": "images/shot_12_full_change_02.png",
+      "clip": "clips/shot_12_full_change_01.mp4",
+      "start": 74.16666666666667,
+      "end": 81.9,
+      "frames": 232
+    },
+    {
+      "id": 13,
+      "scene": 5,
+      "name": "training_damage",
+      "label": "물리적 손상 · 빠른 회복",
+      "description": "A large enclosed security training range with concrete blast walls, sandy floor, steel observation panels and amber overhead industrial lights, distinctly different from medical containment. Same charcoal werewolf standing behind a reinforced transparent safety screen, aggressive posture. A few small dark impact marks and ruffled fur on shoulder suggest a controlled ballistic trial, already closing into pale scuffs. No blood spray, exposed muscle, body parts or visible wounds. Distant protected adult security silhouettes, no person harmed.",
+      "reference_id": 0,
+      "image": "images/shot_13_training_damage_01.png",
+      "clip": "clips/shot_13_training_damage_01.mp4",
+      "start": 81.9,
+      "end": 89.76666666666667,
+      "frames": 236
+    },
+    {
+      "id": 14,
+      "scene": 5,
+      "name": "regeneration",
+      "label": "총상·열상·골절 · 수 분 내 복구",
+      "description": "A sterile forensic examination room resembling an autopsy suite, white tiled walls, stainless examination platform and cool flat task lights. Close but pulled-back view of the same werewolf's restrained forearm and shoulder: intact fur with only a narrow healed scar fading and a diagnostic X-ray plate beside it showing bones realigning without any exposed flesh. Non-graphic clinical evidence of fast regeneration, no blood or open incision, the creature remains alive. Keep limb and diagnostic plate both in safe central composition.",
+      "reference_id": 0,
+      "image": "images/shot_14_regeneration_01.png",
+      "clip": "clips/shot_14_regeneration_01.mp4",
+      "start": 89.76666666666667,
+      "end": 97.4,
+      "frames": 229
+    },
+    {
+      "id": 15,
+      "scene": 5,
+      "name": "silver_rounds",
+      "label": "은·동종 개체의 상처 · 정상 속도 치유",
+      "description": "A security armoury bench, adult white European handler's gloved hands loading clearly silver-coloured rifle cartridges into a magazine, not firing. Matte black equipment without logos, cold silver task light and dark green walls. In the same single coherent armoury observation setting behind reinforced glass, the same werewolf has a small persistent closed grey scar on the shoulder, only ruffled fur, demonstrating slower healing. Silver cartridges are the main crisp foreground subject, no gore or human injury.",
+      "reference_id": 0,
+      "image": "images/shot_15_silver_rounds_02.png",
+      "clip": "clips/shot_15_silver_rounds_01.mp4",
+      "start": 97.4,
+      "end": 105.06666666666666,
+      "frames": 230
+    },
+    {
+      "id": 16,
+      "scene": 6,
+      "name": "breach",
+      "label": "격리 경보 · 통제 상실",
+      "description": "A secure facility corridor under deep red emergency lamps. The same massive upright charcoal werewolf tears a heavy steel door outward from hinges with its clawed humanoid hands, bent metal and limited sparks show physical force. Ash-grey throat and amber eyes match reference. Angular steel walls, smoke from a broken door motor only, no fireball, no blood or victims. Full central action is visible without camera shake.",
+      "reference_id": 0,
+      "image": "images/shot_16_breach_01.png",
+      "clip": "clips/shot_16_breach_01.mp4",
+      "start": 105.06666666666666,
+      "end": 112.8,
+      "frames": 232
+    },
+    {
+      "id": 17,
+      "scene": 6,
+      "name": "retreat",
+      "label": "방탄문 폐쇄 · 인원 후퇴",
+      "description": "A different secure evacuation vestibule under white ceiling lighting and intermittent red alarms. Two adult white European researchers in pale lab coats and two adult North American security officers in plain black protective uniforms close a massive bullet-resistant door and retreat, one officer holding a radio. Urgent silent expressions, no spoken text, no muzzle fire, no casualties. Door and faces clearly within the safe visual rectangle, no werewolf crowding foreground.",
+      "reference_id": null,
+      "image": "images/shot_17_retreat_01.png",
+      "clip": "clips/shot_17_retreat_01.mp4",
+      "start": 112.8,
+      "end": 120.3,
+      "frames": 225
+    },
+    {
+      "id": 18,
+      "scene": 6,
+      "name": "scent",
+      "label": "이성 대신 남은 사냥 본능",
+      "description": "At a long reinforced glass observation partition in a dark-blue facility security zone. Same massive charcoal werewolf turns its head sharply and lifts its nose to track human scent, ears raised and amber eyes fixed. Behind the glass several adult white researchers retreat as blurred silhouettes, the creature follows their movement rather than speech. The same scar across left brow, ash-grey throat and five-clawed forelimbs, photographic fur and glass reflections, no injury.",
+      "reference_id": 0,
+      "image": "images/shot_18_scent_01.png",
+      "clip": "clips/shot_18_scent_01.mp4",
+      "start": 120.3,
+      "end": 127.76666666666667,
+      "frames": 224
+    },
+    {
+      "id": 19,
+      "scene": 7,
+      "name": "pack",
+      "label": "괴물 한 마리가 아닌 유전 변칙",
+      "description": "A broad full-moon forest edge on a ridge with a distant modern city's small lights below. Four enormous upright human-wolf silhouettes stand among conifers, the central charcoal werewolf matching the reference, the other individuals slightly varied dark grey and brown fur. All physical creatures, muscular upright hybrids, no wolves on four legs. Calm terrifying implication of an inherited condition, wind in fur, blue-silver moonlight, no attack or gore.",
+      "reference_id": 0,
+      "image": "images/shot_19_pack_01.png",
+      "clip": "clips/shot_19_pack_01.mp4",
+      "start": 127.76666666666667,
+      "end": 136.66666666666666,
+      "frames": 267
+    },
+    {
+      "id": 20,
+      "scene": 7,
+      "name": "predator_eye",
+      "label": "보름달은 언제나 다시 떠오른다",
+      "description": "An intimate documentary evidence composition in a dark observation room: the same werewolf's amber-yellow predatory eye and coarse charcoal facial fur seen through an observation opening on the right, and an upright blank confidential containment file cover at the left under a narrow cold task light. The eye is a natural animal eye with wet highlights and no human softness, no magical glow. Both eye and file are one physical coherent scene and small enough within the upper central safe group. No readable words, no logos, no blood.",
+      "reference_id": 0,
+      "image": "images/shot_20_predator_eye_02.png",
+      "clip": "clips/shot_20_predator_eye_01.mp4",
+      "start": 136.66666666666666,
+      "end": 146.23333333333332,
+      "frames": 287
+    },
+    {
+      "id": 21,
+      "scene": 8,
+      "name": "ending",
+      "image": "references/ending_card_01.png",
+      "clip": "clips/shot_21_ending_01.mp4",
+      "start": 146.23333333333332,
+      "end": 150.23333333333332,
+      "frames": 120
+    }
+  ],
+  "encoding": {
+    "minimum_bytes": 45000000,
+    "target_bytes": 48800000,
+    "maximum_bytes": 50000000,
+    "script_allowed_maximum_bytes": 55000000,
+    "codec": "H.264",
+    "mode": "VBR 2-Pass",
+    "nominal_video_bitrate_kbps": 2250,
+    "audio_bitrate_kbps": 128,
+    "actual": {
+      "file_bytes": 48636276,
+      "duration_seconds": 150.23333333333332,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "codec": "H.264/AAC",
+      "video_bitrate_kbps": 2470,
+      "audio_bitrate_kbps": 128,
+      "mode": "VBR 2-Pass",
+      "decode_errors": 0,
+      "decoded_frames": 4507,
+      "narration_sentence_count": 35,
+      "subtitle_caption_count": 43,
+      "subtitle_text_matches_original": true,
+      "source_bytes_preserved": true,
+      "ending_narration_silent": true
+    }
+  },
+  "deliverables": {
+    "final": "exports/scp_document_ep31_scp6824_02.mp4",
+    "thumbnail": "exports/thumbnail_ep31_scp6824_01.png"
+  },
+  "visual_policy": {
+    "cuts_per_scene": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      2
+    ],
+    "full_frame_ripple": false,
+    "mesh_warp": false,
+    "camera_jitter": false
+  },
+  "audio_policy": {
+    "sentence_pause": 0.055,
+    "scene_margin": 0.1,
+    "fill_to_fixed_duration": false
+  },
+  "attribution": {
+    "author": "stormbreath",
+    "source": "https://scp-wiki.wikidot.com/scp-6824",
+    "license": "CC BY-SA 3.0",
+    "adaptation": "최초 발견·교통사고·생존자 진술은 제공 대본의 재연 설정"
+  },
+  "continuity": {
+    "werewolf": "직립 인간·늑대 혼합체. 거대한 인간형 근육질 흉부·어깨, 역관절 뒷다리, 다섯 발톱 손가락, 회흑색·갈색 모피, 회백색 목과 가슴, 호박빛 눈, 왼쪽 눈썹의 작은 옅은 흉터. 뿔·날개·광선 없음.",
+    "adult": "서양인 남성 32세, 짧은 짙은 갈색 머리, 옅은 수염, 몸통과 골반을 덮는 청회색 의료복.",
+    "carrier": "서양인 남성 18세, 짧은 모래색 금발, 회색 스웨트셔츠와 청바지. 사춘기 이후의 미세한 징후만 표현."
+  },
+  "production_adaptations": [
+    "보정 이미지 생성 중 일부 출력이 도구 안전 검사에서 차단되어 은탄환은 취급 동작 없이 정적인 증거 사진으로 구성했습니다. 나레이션 원문은 보존했습니다."
+  ]
+}

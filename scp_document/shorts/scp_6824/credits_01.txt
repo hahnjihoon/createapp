@@ -1,0 +1,11 @@
+SCP 기밀 다큐멘터리 EP.31
+SCP-6824 / Music of the Night / stormbreath
+https://scp-wiki.wikidot.com/scp-6824
+CC BY-SA 3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+SCP Foundation 로고 / Aelanna·far2, CC BY-SA 3.0
+제작 대본: 주인님 제공 원문
+최초 발견·교통사고·생존자 진술: 제공 대본에 따른 다큐멘터리 재연
+이미지·썸네일 배경: 내장 image_gen
+나레이션: Microsoft Edge TTS, ko-KR-HyunsuMultilingualNeural, +13%, -16Hz
+드론·심장박동·바람·숨소리·무전 잡음·경보: 직접 합성

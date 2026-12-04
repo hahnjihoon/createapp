@@ -1,0 +1,305 @@
+[
+  {
+    "id": 0,
+    "name": "creature_master_and_thumbnail",
+    "generator": "built-in image_gen",
+    "prompt": "Create ONE vertical 9:16 photorealistic horror movie poster BACKGROUND with absolutely NO letters, text, subtitles or logos. SCP-6824 werewolf: a genuinely massive 3-metre upright human-wolf hybrid with broad muscular humanlike chest and shoulders, powerful digitigrade hindlegs, long heavy forearms ending in five clawed humanoid digits, dense coarse charcoal-grey and dark brown fur, ash-grey throat/chest fur, lupine head with moderately long muzzle and upright wolf ears, deep amber-yellow predatory eyes, small pale scar across left eyebrow, wet black nose and restrained saliva on long natural fangs. Heavy intimidating physical creature filmed practically, NOT a fantasy illustration, game render, cartoon, or ordinary four-legged wolf. Non-graphic, no blood, no wounds, no exposed organs. Full moon visible through tall northern conifers; cold blue moonlight and faint red emergency rim, windblown needles, realistic fog. CRITICAL portrait safe layout: ENTIRE important head, ears, face, upper shoulders and both claws fit in a compact group within x=17%-76% and y=32%-54% of the full canvas, centre x46%,y43%. Creature is far enough from camera, not filling full width. Leave dark empty atmospheric sky y18%-30% and dark forest floor y56%-64% for typography later. Full bleed environment with lots of scenery above and below, no black letterbox borders. Single coherent cinematic scene, photographic fur and anatomy.",
+    "output": "references/creature_master_01.png"
+  },
+  {
+    "id": 1,
+    "name": "moon_forest",
+    "prompt": "ONE single native 9:16 VERTICAL photorealistic Hollywood practical-creature documentary frame. Photographed real skin, fur, metal, cloth, shadows and coherent physical scale; no illustration, cartoon, anime or game render. No readable words, letters, logos or watermark anywhere; text and data will be added in editing. All ordinary people are white North American/European adults; the young carrier is 18 and fully clothed. IMPORTANT SAFE PORTRAIT COMPOSITION: the entire important head, eyes, hands/props and central narrative action must be grouped tightly within x=16%-77% and y=29%-55% of full canvas, centre x46%,y42%. Wide camera inside portrait, plenty of full-bleed scenery above and below, never fill full image width with a face or cut off a head. No blood spray, exposed flesh or organs, graphic wounds, nudity or severed parts. Werewolf identity if present: huge upright muscular human-wolf hybrid, charcoal-grey/dark brown coarse fur, ash-grey throat, amber-yellow eyes, small pale scar across left brow, wolf ears, lupine muzzle, five-clawed humanoid hands and digitigrade hindlegs; no horns, wings, magic beams. A northern conifer forest at night under a clear full moon. Shafts of cold silver-blue moonlight through tall spruce branches, fine ground fog and windblown pine needles, deep distant darkness suggesting something has run through the trees. No person or visible werewolf yet. Important moon and path opening in central upper portrait, atmospheric wide establishing film shot.",
+    "reference_id": null,
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-702de948-93c5-4d93-a44f-54142d779da9.png",
+    "output": "images/shot_01_moon_forest_01.png",
+    "generator": "built-in image_gen"
+  },
+  {
+    "id": 2,
+    "name": "forest_evidence",
+    "prompt": "ONE single native 9:16 VERTICAL photorealistic Hollywood practical-creature documentary frame. Photographed real skin, fur, metal, cloth, shadows and coherent physical scale; no illustration, cartoon, anime or game render. No readable words, letters, logos or watermark anywhere; text and data will be added in editing. All ordinary people are white North American/European adults; the young carrier is 18 and fully clothed. IMPORTANT SAFE PORTRAIT COMPOSITION: the entire important head, eyes, hands/props and central narrative action must be grouped tightly within x=16%-77% and y=29%-55% of full canvas, centre x46%,y42%. Wide camera inside portrait, plenty of full-bleed scenery above and below, never fill full image width with a face or cut off a head. No blood spray, exposed flesh or organs, graphic wounds, nudity or severed parts. Werewolf identity if present: huge upright muscular human-wolf hybrid, charcoal-grey/dark brown coarse fur, ash-grey throat, amber-yellow eyes, small pale scar across left brow, wolf ears, lupine muzzle, five-clawed humanoid hands and digitigrade hindlegs; no horns, wings, magic beams. Low forensic camera in same dark conifer forest, moonlit wet earth and pine litter. One huge lupine clawed footprint beside a torn olive military jacket sleeve and a toppled flashlight casting a narrow warm beam. Real physical dirt, cloth fibres and paw impression, no blood, no severed body part. All three evidence objects grouped in upper central safe area, wide portrait with forest floor extending down.",
+    "reference_id": null,
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-9fac345b-1cf7-4f5b-b8cc-37bf7e177e7a.png",
+    "output": "images/shot_02_forest_evidence_01.png",
+    "generator": "built-in image_gen"
+  },
+  {
+    "id": 3,
+    "name": "first_silhouette",
+    "prompt": "ONE single native 9:16 VERTICAL photorealistic Hollywood practical-creature documentary frame. Photographed real skin, fur, metal, cloth, shadows and coherent physical scale; no illustration, cartoon, anime or game render. No readable words, letters, logos or watermark anywhere; text and data will be added in editing. All ordinary people are white North American/European adults; the young carrier is 18 and fully clothed. IMPORTANT SAFE PORTRAIT COMPOSITION: the entire important head, eyes, hands/props and central narrative action must be grouped tightly within x=16%-77% and y=29%-55% of full canvas, centre x46%,y42%. Wide camera inside portrait, plenty of full-bleed scenery above and below, never fill full image width with a face or cut off a head. No blood spray, exposed flesh or organs, graphic wounds, nudity or severed parts. Werewolf identity if present: huge upright muscular human-wolf hybrid, charcoal-grey/dark brown coarse fur, ash-grey throat, amber-yellow eyes, small pale scar across left brow, wolf ears, lupine muzzle, five-clawed humanoid hands and digitigrade hindlegs; no horns, wings, magic beams. The references are ONLY identity continuity; create exactly the NEW shot and environment described below. The massive upright werewolf from the creature identity reference half-emerges from behind a conifer at the LEFT EDGE OF THE INTERNAL SAFE COMPOSITION, not cut by the outer canvas. Deep amber-yellow eyes catch faint moonlight, coarse charcoal fur and ash-grey throat visible in partial silhouette. Both wolf ears, long muzzle, humanlike muscular shoulders and clawed forearm intact, no fantasy glow beams. Quiet threatening reveal in the same full-moon forest.",
+    "reference_id": 0,
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-f0934435-1a60-4556-b461-109e8c302fb1.png",
+    "output": "images/shot_03_first_silhouette_01.png",
+    "generator": "built-in image_gen",
+    "reference_images": [
+      "references/creature_master_01.png"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "genetics",
+    "prompt": "ONE single native 9:16 VERTICAL photorealistic Hollywood practical-creature documentary frame. Photographed real skin, fur, metal, cloth, shadows and coherent physical scale; no illustration, cartoon, anime or game render. No readable words, letters, logos or watermark anywhere; text and data will be added in editing. All ordinary people are white North American/European adults; the young carrier is 18 and fully clothed. IMPORTANT SAFE PORTRAIT COMPOSITION: the entire important head, eyes, hands/props and central narrative action must be grouped tightly within x=16%-77% and y=29%-55% of full canvas, centre x46%,y42%. Wide camera inside portrait, plenty of full-bleed scenery above and below, never fill full image width with a face or cut off a head. No blood spray, exposed flesh or organs, graphic wounds, nudity or severed parts. Werewolf identity if present: huge upright muscular human-wolf hybrid, charcoal-grey/dark brown coarse fur, ash-grey throat, amber-yellow eyes, small pale scar across left brow, wolf ears, lupine muzzle, five-clawed humanoid hands and digitigrade hindlegs; no horns, wings, magic beams. A photographed Foundation genetics workbench, cold clean teal-white illumination, optical equipment and one completely front-facing rectangular medical display. The display screen is BLANK DARK NAVY with no graphics or text, a clean flat area for a precise chromosome diagram to be composited later. Put screen inner edges near x20%-73%, y28%-50% of the portrait; no perspective tilt or reflections hiding its contents. Real metal monitor frame and uncluttered clinical background.",
+    "reference_id": null,
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-7c10679d-d8a1-4b72-8354-b7ee35e2435f.png",
+    "output": "images/shot_04_genetics_01.png",
+    "generator": "built-in image_gen"
+  },
+  {
+    "id": 4,
+    "name": "genetics",
+    "revision": "02",
+    "prompt": "Correct this image to be an EQUIPMENT-ONLY genetic-analysis shot. REMOVE the woman AND the werewolf entirely. There must be NO people, humans, humanoids, animals, creatures, or faces anywhere. Preserve the cold teal clinical genetics laboratory architecture, workbench and microscope. Put a single front-facing 4:3 medical display at the centre with a completely BLANK DARK NAVY screen. In a 1080x1920 portrait, the monitor INNER SCREEN should occupy approximately x210 to780, y555 to960, ample flat blank area for a 23-pair chromosome chart added later. More workbench and wall around it, no graphics or text whatsoever. Native 9:16 vertical aspect ratio, photographic realism, important monitor entirely within the central upper safe area, no black borders.",
+    "reference_images": [
+      "images\\shot_04_genetics_01.png"
+    ],
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-fd9b35f3-46f0-42c7-99e3-1808846464b1.png",
+    "output": "images/shot_04_genetics_02.png"
+  },
+  {
+    "id": 5,
+    "name": "young_carrier",
+    "prompt": "ONE single native 9:16 VERTICAL photorealistic Hollywood practical-creature documentary frame. Photographed real skin, fur, metal, cloth, shadows and coherent physical scale; no illustration, cartoon, anime or game render. No readable words, letters, logos or watermark anywhere; text and data will be added in editing. All ordinary people are white North American/European adults; the young carrier is 18 and fully clothed. IMPORTANT SAFE PORTRAIT COMPOSITION: the entire important head, eyes, hands/props and central narrative action must be grouped tightly within x=16%-77% and y=29%-55% of full canvas, centre x46%,y42%. Wide camera inside portrait, plenty of full-bleed scenery above and below, never fill full image width with a face or cut off a head. No blood spray, exposed flesh or organs, graphic wounds, nudity or severed parts. Werewolf identity if present: huge upright muscular human-wolf hybrid, charcoal-grey/dark brown coarse fur, ash-grey throat, amber-yellow eyes, small pale scar across left brow, wolf ears, lupine muzzle, five-clawed humanoid hands and digitigrade hindlegs; no horns, wings, magic beams. An ordinary fully clothed 18-year-old white European young man, short sandy-blond hair, grey sweatshirt and blue jeans, stands calmly before a bathroom mirror in a modest bright apartment. No obvious abnormal body structure, only a slight amber glint in one eye and subtly longer clean fingernail tips. Natural human reflection, ordinary uninjured body, no creature, no nudity, no sexual context. Soft morning neutral daylight, face and hands visible centrally.",
+    "reference_id": null,
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-8028b9e4-0c7f-428c-ad68-3a4e6990679c.png",
+    "output": "images/shot_05_young_carrier_01.png",
+    "generator": "built-in image_gen"
+  },
+  {
+    "id": 6,
+    "name": "medical_files",
+    "prompt": "ONE single native 9:16 VERTICAL photorealistic Hollywood practical-creature documentary frame. Photographed real skin, fur, metal, cloth, shadows and coherent physical scale; no illustration, cartoon, anime or game render. No readable words, letters, logos or watermark anywhere; text and data will be added in editing. All ordinary people are white North American/European adults; the young carrier is 18 and fully clothed. IMPORTANT SAFE PORTRAIT COMPOSITION: the entire important head, eyes, hands/props and central narrative action must be grouped tightly within x=16%-77% and y=29%-55% of full canvas, centre x46%,y42%. Wide camera inside portrait, plenty of full-bleed scenery above and below, never fill full image width with a face or cut off a head. No blood spray, exposed flesh or organs, graphic wounds, nudity or severed parts. Werewolf identity if present: huge upright muscular human-wolf hybrid, charcoal-grey/dark brown coarse fur, ash-grey throat, amber-yellow eyes, small pale scar across left brow, wolf ears, lupine muzzle, five-clawed humanoid hands and digitigrade hindlegs; no horns, wings, magic beams. The references are ONLY identity continuity; create exactly the NEW shot and environment described below. A clinical records desk under a neutral white task light, paper medical chart, genetic family pedigree chart and a confidential personnel folder overlapping. A small identification-style photo shows the same sandy-blond fully clothed young man from reference. Most document fields are blank or black redaction bars, no legible names or letters. A quiet ordinary human profile contrasted with an unlabelled lunar cycle graphic. Real paper and medical evidence photography.",
+    "reference_id": 5,
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-5fc018fb-a23b-4ed0-accb-8067d436f723.png",
+    "output": "images/shot_06_medical_files_01.png",
+    "generator": "built-in image_gen",
+    "reference_images": [
+      "images/shot_05_young_carrier_01.png"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "snow_crash",
+    "prompt": "ONE single native 9:16 VERTICAL photorealistic Hollywood practical-creature documentary frame. Photographed real skin, fur, metal, cloth, shadows and coherent physical scale; no illustration, cartoon, anime or game render. No readable words, letters, logos or watermark anywhere; text and data will be added in editing. All ordinary people are white North American/European adults; the young carrier is 18 and fully clothed. IMPORTANT SAFE PORTRAIT COMPOSITION: the entire important head, eyes, hands/props and central narrative action must be grouped tightly within x=16%-77% and y=29%-55% of full canvas, centre x46%,y42%. Wide camera inside portrait, plenty of full-bleed scenery above and below, never fill full image width with a face or cut off a head. No blood spray, exposed flesh or organs, graphic wounds, nudity or severed parts. Werewolf identity if present: huge upright muscular human-wolf hybrid, charcoal-grey/dark brown coarse fur, ash-grey throat, amber-yellow eyes, small pale scar across left brow, wolf ears, lupine muzzle, five-clawed humanoid hands and digitigrade hindlegs; no horns, wings, magic beams. A snowy isolated mountain highway at night, an overturned charcoal SUV with severe side-door damage, one police vehicle and an ambulance stopped nearby. Blue-red emergency lamps reflect realistically on snowbanks and icy road, conifer mountains beyond. Adult white North American responders in winter uniforms, no bodies or visible injuries. Wide scene establishes ordinary traffic accident becoming something unnatural, no readable vehicle markings.",
+    "reference_id": null,
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-b5942e4c-ba54-47b1-886e-32d7aff90fab.png",
+    "output": "images/shot_07_snow_crash_01.png",
+    "generator": "built-in image_gen"
+  },
+  {
+    "id": 7,
+    "name": "snow_crash",
+    "revision": "02",
+    "prompt": "Edit this exact night accident photo. REMOVE the werewolf creature entirely and reconstruct the wet icy road behind it. No animal, werewolf, monster, humanoid or creature is visible anywhere in this establishing accident shot. Keep the overturned damaged dark SUV, the same police vehicle, ambulance, adult paramedics, snowbanks, conifer mountains, red/blue emergency lights, camera and all photographic details. The officer is shining a flashlight and investigating the damaged vehicle, no attack or confrontation. It should initially look like an ordinary serious road accident with nobody visibly injured. Keep vertical 9:16 and no added words.",
+    "reference_images": [
+      "images\\shot_07_snow_crash_01.png"
+    ],
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-6d011efb-4687-4d54-b391-6214e74dc13e.png",
+    "output": "images/shot_07_snow_crash_02.png"
+  },
+  {
+    "id": 8,
+    "name": "changing_tracks",
+    "prompt": "ONE single native 9:16 VERTICAL photorealistic Hollywood practical-creature documentary frame. Photographed real skin, fur, metal, cloth, shadows and coherent physical scale; no illustration, cartoon, anime or game render. No readable words, letters, logos or watermark anywhere; text and data will be added in editing. All ordinary people are white North American/European adults; the young carrier is 18 and fully clothed. IMPORTANT SAFE PORTRAIT COMPOSITION: the entire important head, eyes, hands/props and central narrative action must be grouped tightly within x=16%-77% and y=29%-55% of full canvas, centre x46%,y42%. Wide camera inside portrait, plenty of full-bleed scenery above and below, never fill full image width with a face or cut off a head. No blood spray, exposed flesh or organs, graphic wounds, nudity or severed parts. Werewolf identity if present: huge upright muscular human-wolf hybrid, charcoal-grey/dark brown coarse fur, ash-grey throat, amber-yellow eyes, small pale scar across left brow, wolf ears, lupine muzzle, five-clawed humanoid hands and digitigrade hindlegs; no horns, wings, magic beams. The references are ONLY identity continuity; create exactly the NEW shot and environment described below. Same snowy mountain accident scene. Two adult white paramedics and a forensic officer examine an SUV door torn outward with huge claw gouges. In the snow close to the door a clear line of normal boot prints progressively becomes oversized wolf-humanoid paw prints leading into trees. Focus on door, tracks and responders' concerned faces, no human wounds or bodies, vivid physical emergency-light reflections.",
+    "reference_id": 7,
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-2b69ae97-c7fb-488b-aa60-3dac5bf45d4b.png",
+    "output": "images/shot_08_changing_tracks_01.png",
+    "generator": "built-in image_gen",
+    "reference_images": [
+      "images/shot_07_snow_crash_01.png"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "changing_tracks",
+    "revision": "02",
+    "prompt": "Create one 9:16 VERTICAL realistic forensic documentary film still. Night on a snowy mountain road, blue and red emergency illumination softly reflected in snow, part of a damaged overturned charcoal SUV door in background. No people or creatures are visible. The evidence is a short clear trail of ordinary human boot impressions that transitions into very large clawed animal paw impressions. Frame the COMPLETE comparison trail HORIZONTALLY across the CENTRAL UPPER part of the portrait, between x20%-72% and y37%-53%, so all important prints are visible together in a compact cluster. A high oblique forensic camera looks down at this patch of snow. Lower 40% of the full portrait is only empty snow and wet road, without any important prints there. Real photographic ice granules and shoe/paw marks, coherent perspective and scale, restrained suspense, no blood, bodies, text, diagram labels, weapons or logos.",
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-3fb82d96-cd53-47f3-b483-f1ac8761cf7c.png",
+    "output": "images/shot_08_changing_tracks_02.png",
+    "note": "발자국 비교 증거 사진으로 구성"
+  },
+  {
+    "id": 9,
+    "name": "survivor",
+    "prompt": "ONE single native 9:16 VERTICAL photorealistic Hollywood practical-creature documentary frame. Photographed real skin, fur, metal, cloth, shadows and coherent physical scale; no illustration, cartoon, anime or game render. No readable words, letters, logos or watermark anywhere; text and data will be added in editing. All ordinary people are white North American/European adults; the young carrier is 18 and fully clothed. IMPORTANT SAFE PORTRAIT COMPOSITION: the entire important head, eyes, hands/props and central narrative action must be grouped tightly within x=16%-77% and y=29%-55% of full canvas, centre x46%,y42%. Wide camera inside portrait, plenty of full-bleed scenery above and below, never fill full image width with a face or cut off a head. No blood spray, exposed flesh or organs, graphic wounds, nudity or severed parts. Werewolf identity if present: huge upright muscular human-wolf hybrid, charcoal-grey/dark brown coarse fur, ash-grey throat, amber-yellow eyes, small pale scar across left brow, wolf ears, lupine muzzle, five-clawed humanoid hands and digitigrade hindlegs; no horns, wings, magic beams. The references are ONLY identity continuity; create exactly the NEW shot and environment described below. At the open rear of the same ambulance acting as an emergency treatment bay on the snowy mountain road. A white European adult male survivor 24, short dark hair, pale exhausted frightened face, wraps a grey rescue blanket tightly around his fully clothed body and points towards the dark nearby forest. White adult female paramedic supports his shoulder, warm ambulance interior contrasts blue snow and red lights. Fearful without any graphic injury.",
+    "reference_id": 7,
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-30c6d5e5-84d5-421e-8cd1-4b892e671e7e.png",
+    "output": "images/shot_09_survivor_01.png",
+    "generator": "built-in image_gen",
+    "reference_images": [
+      "images/shot_07_snow_crash_01.png"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "human_change",
+    "prompt": "ONE single native 9:16 VERTICAL photorealistic Hollywood practical-creature documentary frame. Photographed real skin, fur, metal, cloth, shadows and coherent physical scale; no illustration, cartoon, anime or game render. No readable words, letters, logos or watermark anywhere; text and data will be added in editing. All ordinary people are white North American/European adults; the young carrier is 18 and fully clothed. IMPORTANT SAFE PORTRAIT COMPOSITION: the entire important head, eyes, hands/props and central narrative action must be grouped tightly within x=16%-77% and y=29%-55% of full canvas, centre x46%,y42%. Wide camera inside portrait, plenty of full-bleed scenery above and below, never fill full image width with a face or cut off a head. No blood spray, exposed flesh or organs, graphic wounds, nudity or severed parts. Werewolf identity if present: huge upright muscular human-wolf hybrid, charcoal-grey/dark brown coarse fur, ash-grey throat, amber-yellow eyes, small pale scar across left brow, wolf ears, lupine muzzle, five-clawed humanoid hands and digitigrade hindlegs; no horns, wings, magic beams. Inside a large secure steel-and-concrete containment chamber lit by cold white lamps and moonlight from a high reinforced window. An adult white European man 32 with short dark brown hair and light stubble wears a fully covering blue-grey medical uniform, held by padded industrial restraint cuffs at wrists and waist. He is tense as fingers begin to lengthen, jaw slightly protrudes and spine hunches beneath intact clothing. No exposed ribs, blood, nudity or torn flesh. Clinical restrained biological horror.",
+    "reference_id": null,
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-0105b22e-39a9-409d-8a76-d0d5bab6ec23.png",
+    "output": "images/shot_10_human_change_01.png",
+    "generator": "built-in image_gen"
+  },
+  {
+    "id": 11,
+    "name": "partial_change",
+    "prompt": "ONE single native 9:16 VERTICAL photorealistic Hollywood practical-creature documentary frame. Photographed real skin, fur, metal, cloth, shadows and coherent physical scale; no illustration, cartoon, anime or game render. No readable words, letters, logos or watermark anywhere; text and data will be added in editing. All ordinary people are white North American/European adults; the young carrier is 18 and fully clothed. IMPORTANT SAFE PORTRAIT COMPOSITION: the entire important head, eyes, hands/props and central narrative action must be grouped tightly within x=16%-77% and y=29%-55% of full canvas, centre x46%,y42%. Wide camera inside portrait, plenty of full-bleed scenery above and below, never fill full image width with a face or cut off a head. No blood spray, exposed flesh or organs, graphic wounds, nudity or severed parts. Werewolf identity if present: huge upright muscular human-wolf hybrid, charcoal-grey/dark brown coarse fur, ash-grey throat, amber-yellow eyes, small pale scar across left brow, wolf ears, lupine muzzle, five-clawed humanoid hands and digitigrade hindlegs; no horns, wings, magic beams. The references are ONLY identity continuity; create exactly the NEW shot and environment described below. Exactly the same containment chamber, moonlit reinforced window and restraints. Same adult man midway through transformation: taller and broader, coarse charcoal fur appearing over forearms and upper back, hands growing into huge five-digit clawed paws, jaw becoming a wolf muzzle, amber eyes. Blue-grey uniform remains covering his torso and pelvis even while strained and torn at sleeves. Upright half-human half-wolf, no open wounds, no gore, physically coherent anatomy. Reference 1 fixes the indoor chamber, clothing and human identity; reference 2 fixes ONLY the final werewolf anatomy and fur. Stay in the same solid-ceiling chamber; no forest or sky except through the small window.",
+    "reference_id": 10,
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-a64b05b8-8b22-4b24-b96e-a0add6d128bb.png",
+    "output": "images/shot_11_partial_change_01.png",
+    "generator": "built-in image_gen",
+    "reference_images": [
+      "images/shot_10_human_change_01.png",
+      "references/creature_master_01.png"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "full_change",
+    "prompt": "ONE single native 9:16 VERTICAL photorealistic Hollywood practical-creature documentary frame. Photographed real skin, fur, metal, cloth, shadows and coherent physical scale; no illustration, cartoon, anime or game render. No readable words, letters, logos or watermark anywhere; text and data will be added in editing. All ordinary people are white North American/European adults; the young carrier is 18 and fully clothed. IMPORTANT SAFE PORTRAIT COMPOSITION: the entire important head, eyes, hands/props and central narrative action must be grouped tightly within x=16%-77% and y=29%-55% of full canvas, centre x46%,y42%. Wide camera inside portrait, plenty of full-bleed scenery above and below, never fill full image width with a face or cut off a head. No blood spray, exposed flesh or organs, graphic wounds, nudity or severed parts. Werewolf identity if present: huge upright muscular human-wolf hybrid, charcoal-grey/dark brown coarse fur, ash-grey throat, amber-yellow eyes, small pale scar across left brow, wolf ears, lupine muzzle, five-clawed humanoid hands and digitigrade hindlegs; no horns, wings, magic beams. The references are ONLY identity continuity; create exactly the NEW shot and environment described below. Exactly the same containment chamber. The identical massive fully transformed charcoal-grey werewolf from creature identity reference pulls hard against heavy steel restraint rails, bent metal anchors and tension in its muscular arms show strength. Broad humanlike chest and shoulders, ash-grey throat, five-clawed hands, digitigrade hindlegs, upright wolf ears, long fanged muzzle with a little saliva and predatory amber-yellow eyes. No human logic or speech, no fantasy additions, no open injury. Reference 1 fixes the indoor chamber, clothing and human identity; reference 2 fixes ONLY the final werewolf anatomy and fur. Stay in the same solid-ceiling chamber; no forest or sky except through the small window.",
+    "reference_id": 10,
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-b7a94789-29db-473e-aaed-26a7834a003b.png",
+    "output": "images/shot_12_full_change_01.png",
+    "generator": "built-in image_gen",
+    "reference_images": [
+      "images/shot_10_human_change_01.png",
+      "references/creature_master_01.png"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "full_change",
+    "revision": "02",
+    "prompt": "Edit only the CAMERA FRAMING of this exact transformed restrained werewolf scene. Preserve creature anatomy, fur, eyes, left-brow scar, restraints, chair, bent rails, clinical room and moonlit window. Pull the camera back so the ENTIRE werewolf AND chair/rails are 75% of their current size and centred at x45%,y42% of full canvas. All ears, BOTH hands and claws, restraint rails and feet must lie comfortably within x16%-76%,y26%-57% of the 9:16 portrait, not near right edge or lower frame. Add more matching empty room wall above and empty floor below. Do not make an extra creature, no text, no blood, photographic creature film realism.",
+    "reference_images": [
+      "images\\shot_12_full_change_01.png"
+    ],
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-7b2e54c4-c969-4026-b16a-95c55bff40b5.png",
+    "output": "images/shot_12_full_change_02.png"
+  },
+  {
+    "id": 13,
+    "name": "training_damage",
+    "prompt": "ONE single native 9:16 VERTICAL photorealistic Hollywood practical-creature documentary frame. Photographed real skin, fur, metal, cloth, shadows and coherent physical scale; no illustration, cartoon, anime or game render. No readable words, letters, logos or watermark anywhere; text and data will be added in editing. All ordinary people are white North American/European adults; the young carrier is 18 and fully clothed. IMPORTANT SAFE PORTRAIT COMPOSITION: the entire important head, eyes, hands/props and central narrative action must be grouped tightly within x=16%-77% and y=29%-55% of full canvas, centre x46%,y42%. Wide camera inside portrait, plenty of full-bleed scenery above and below, never fill full image width with a face or cut off a head. No blood spray, exposed flesh or organs, graphic wounds, nudity or severed parts. Werewolf identity if present: huge upright muscular human-wolf hybrid, charcoal-grey/dark brown coarse fur, ash-grey throat, amber-yellow eyes, small pale scar across left brow, wolf ears, lupine muzzle, five-clawed humanoid hands and digitigrade hindlegs; no horns, wings, magic beams. The references are ONLY identity continuity; create exactly the NEW shot and environment described below. A large enclosed security training range with concrete blast walls, sandy floor, steel observation panels and amber overhead industrial lights, distinctly different from medical containment. Same charcoal werewolf standing behind a reinforced transparent safety screen, aggressive posture. A few small dark impact marks and ruffled fur on shoulder suggest a controlled ballistic trial, already closing into pale scuffs. No blood spray, exposed muscle, body parts or visible wounds. Distant protected adult security silhouettes, no person harmed. CRITICAL LOCATION: this shot is wholly INDOORS as described, with a solid ceiling and manufactured walls. Absolutely no forest, outdoor trees, sky or moon in this image. Completely replace the reference poster setting and pose.",
+    "reference_id": 0,
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-09c33703-9dcc-4dfa-b9ca-96de243a01e2.png",
+    "output": "images/shot_13_training_damage_01.png",
+    "generator": "built-in image_gen",
+    "reference_images": [
+      "references/creature_master_01.png"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "regeneration",
+    "prompt": "ONE single native 9:16 VERTICAL photorealistic Hollywood practical-creature documentary frame. Photographed real skin, fur, metal, cloth, shadows and coherent physical scale; no illustration, cartoon, anime or game render. No readable words, letters, logos or watermark anywhere; text and data will be added in editing. All ordinary people are white North American/European adults; the young carrier is 18 and fully clothed. IMPORTANT SAFE PORTRAIT COMPOSITION: the entire important head, eyes, hands/props and central narrative action must be grouped tightly within x=16%-77% and y=29%-55% of full canvas, centre x46%,y42%. Wide camera inside portrait, plenty of full-bleed scenery above and below, never fill full image width with a face or cut off a head. No blood spray, exposed flesh or organs, graphic wounds, nudity or severed parts. Werewolf identity if present: huge upright muscular human-wolf hybrid, charcoal-grey/dark brown coarse fur, ash-grey throat, amber-yellow eyes, small pale scar across left brow, wolf ears, lupine muzzle, five-clawed humanoid hands and digitigrade hindlegs; no horns, wings, magic beams. The references are ONLY identity continuity; create exactly the NEW shot and environment described below. A sterile forensic examination room resembling an autopsy suite, white tiled walls, stainless examination platform and cool flat task lights. Close but pulled-back view of the same werewolf's restrained forearm and shoulder: intact fur with only a narrow healed scar fading and a diagnostic X-ray plate beside it showing bones realigning without any exposed flesh. Non-graphic clinical evidence of fast regeneration, no blood or open incision, the creature remains alive. Keep limb and diagnostic plate both in safe central composition. CRITICAL LOCATION: this shot is wholly INDOORS as described, with a solid ceiling and manufactured walls. Absolutely no forest, outdoor trees, sky or moon in this image. Completely replace the reference poster setting and pose.",
+    "reference_id": 0,
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-679fd54a-3f23-436e-9e93-58ee2f4f96e3.png",
+    "output": "images/shot_14_regeneration_01.png",
+    "generator": "built-in image_gen",
+    "reference_images": [
+      "references/creature_master_01.png"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "silver_rounds",
+    "prompt": "ONE single native 9:16 VERTICAL photorealistic Hollywood practical-creature documentary frame. Photographed real skin, fur, metal, cloth, shadows and coherent physical scale; no illustration, cartoon, anime or game render. No readable words, letters, logos or watermark anywhere; text and data will be added in editing. All ordinary people are white North American/European adults; the young carrier is 18 and fully clothed. IMPORTANT SAFE PORTRAIT COMPOSITION: the entire important head, eyes, hands/props and central narrative action must be grouped tightly within x=16%-77% and y=29%-55% of full canvas, centre x46%,y42%. Wide camera inside portrait, plenty of full-bleed scenery above and below, never fill full image width with a face or cut off a head. No blood spray, exposed flesh or organs, graphic wounds, nudity or severed parts. Werewolf identity if present: huge upright muscular human-wolf hybrid, charcoal-grey/dark brown coarse fur, ash-grey throat, amber-yellow eyes, small pale scar across left brow, wolf ears, lupine muzzle, five-clawed humanoid hands and digitigrade hindlegs; no horns, wings, magic beams. The references are ONLY identity continuity; create exactly the NEW shot and environment described below. A security armoury bench, adult white European handler's gloved hands loading clearly silver-coloured rifle cartridges into a magazine, not firing. Matte black equipment without logos, cold silver task light and dark green walls. In the same single coherent armoury observation setting behind reinforced glass, the same werewolf has a small persistent closed grey scar on the shoulder, only ruffled fur, demonstrating slower healing. Silver cartridges are the main crisp foreground subject, no gore or human injury. CRITICAL LOCATION: this shot is wholly INDOORS as described, with a solid ceiling and manufactured walls. Absolutely no forest, outdoor trees, sky or moon in this image. Completely replace the reference poster setting and pose.",
+    "reference_id": 0,
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-0ec02c3f-a811-4759-9ad7-e42c8ab27deb.png",
+    "output": "images/shot_15_silver_rounds_01.png",
+    "generator": "built-in image_gen",
+    "reference_images": [
+      "references/creature_master_01.png"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "silver_rounds",
+    "revision": "02",
+    "prompt": "Create one native 9:16 VERTICAL photorealistic horror documentary evidence photograph. A small CLOSED transparent evidence display case on a dark metal inspection bench contains three polished silver-coloured inert film prop specimens shaped like small metallic cartridges, neatly resting on dark velvet. This is a static museum/evidence display, with NO hands, people, firearm, magazine, loading, firing, injury or operational action. The concept is silver as the material weakness of a fictional werewolf. Place the COMPLETE case and all three silver props as the crisp main subject within x29%-65%, y39%-51% of full canvas; lots of unimportant dark bench fills the bottom 40%. A cold task lamp provides realistic silver highlights. In a distant reinforced observation window above it, a blurred charcoal-grey human-wolf head with amber eyes is faintly visible, contained and not attacking. Real physical textures, cinematic low blue-green light, no legible text, logos, labels or borders, no cartoon or videogame look.",
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-54fde1ab-b8a3-46dd-a0cd-1fc6ff0f55be.png",
+    "output": "images/shot_15_silver_rounds_02.png",
+    "note": "정적인 은탄환 증거 사진으로 구성"
+  },
+  {
+    "id": 16,
+    "name": "breach",
+    "prompt": "ONE single native 9:16 VERTICAL photorealistic Hollywood practical-creature documentary frame. Photographed real skin, fur, metal, cloth, shadows and coherent physical scale; no illustration, cartoon, anime or game render. No readable words, letters, logos or watermark anywhere; text and data will be added in editing. All ordinary people are white North American/European adults; the young carrier is 18 and fully clothed. IMPORTANT SAFE PORTRAIT COMPOSITION: the entire important head, eyes, hands/props and central narrative action must be grouped tightly within x=16%-77% and y=29%-55% of full canvas, centre x46%,y42%. Wide camera inside portrait, plenty of full-bleed scenery above and below, never fill full image width with a face or cut off a head. No blood spray, exposed flesh or organs, graphic wounds, nudity or severed parts. Werewolf identity if present: huge upright muscular human-wolf hybrid, charcoal-grey/dark brown coarse fur, ash-grey throat, amber-yellow eyes, small pale scar across left brow, wolf ears, lupine muzzle, five-clawed humanoid hands and digitigrade hindlegs; no horns, wings, magic beams. The references are ONLY identity continuity; create exactly the NEW shot and environment described below. A secure facility corridor under deep red emergency lamps. The same massive upright charcoal werewolf tears a heavy steel door outward from hinges with its clawed humanoid hands, bent metal and limited sparks show physical force. Ash-grey throat and amber eyes match reference. Angular steel walls, smoke from a broken door motor only, no fireball, no blood or victims. Full central action is visible without camera shake. CRITICAL LOCATION: this shot is wholly INDOORS as described, with a solid ceiling and manufactured walls. Absolutely no forest, outdoor trees, sky or moon in this image. Completely replace the reference poster setting and pose.",
+    "reference_id": 0,
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-91e56d3e-48dd-4123-9e94-2a8ba4a8967f.png",
+    "output": "images/shot_16_breach_01.png",
+    "generator": "built-in image_gen",
+    "reference_images": [
+      "references/creature_master_01.png"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "retreat",
+    "prompt": "ONE single native 9:16 VERTICAL photorealistic Hollywood practical-creature documentary frame. Photographed real skin, fur, metal, cloth, shadows and coherent physical scale; no illustration, cartoon, anime or game render. No readable words, letters, logos or watermark anywhere; text and data will be added in editing. All ordinary people are white North American/European adults; the young carrier is 18 and fully clothed. IMPORTANT SAFE PORTRAIT COMPOSITION: the entire important head, eyes, hands/props and central narrative action must be grouped tightly within x=16%-77% and y=29%-55% of full canvas, centre x46%,y42%. Wide camera inside portrait, plenty of full-bleed scenery above and below, never fill full image width with a face or cut off a head. No blood spray, exposed flesh or organs, graphic wounds, nudity or severed parts. Werewolf identity if present: huge upright muscular human-wolf hybrid, charcoal-grey/dark brown coarse fur, ash-grey throat, amber-yellow eyes, small pale scar across left brow, wolf ears, lupine muzzle, five-clawed humanoid hands and digitigrade hindlegs; no horns, wings, magic beams. A different secure evacuation vestibule under white ceiling lighting and intermittent red alarms. Two adult white European researchers in pale lab coats and two adult North American security officers in plain black protective uniforms close a massive bullet-resistant door and retreat, one officer holding a radio. Urgent silent expressions, no spoken text, no muzzle fire, no casualties. Door and faces clearly within the safe visual rectangle, no werewolf crowding foreground.",
+    "reference_id": null,
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-91079e75-962d-45d1-a55d-6ba1aa349523.png",
+    "output": "images/shot_17_retreat_01.png",
+    "generator": "built-in image_gen"
+  },
+  {
+    "id": 18,
+    "name": "scent",
+    "prompt": "ONE single native 9:16 VERTICAL photorealistic Hollywood practical-creature documentary frame. Photographed real skin, fur, metal, cloth, shadows and coherent physical scale; no illustration, cartoon, anime or game render. No readable words, letters, logos or watermark anywhere; text and data will be added in editing. All ordinary people are white North American/European adults; the young carrier is 18 and fully clothed. IMPORTANT SAFE PORTRAIT COMPOSITION: the entire important head, eyes, hands/props and central narrative action must be grouped tightly within x=16%-77% and y=29%-55% of full canvas, centre x46%,y42%. Wide camera inside portrait, plenty of full-bleed scenery above and below, never fill full image width with a face or cut off a head. No blood spray, exposed flesh or organs, graphic wounds, nudity or severed parts. Werewolf identity if present: huge upright muscular human-wolf hybrid, charcoal-grey/dark brown coarse fur, ash-grey throat, amber-yellow eyes, small pale scar across left brow, wolf ears, lupine muzzle, five-clawed humanoid hands and digitigrade hindlegs; no horns, wings, magic beams. The references are ONLY identity continuity; create exactly the NEW shot and environment described below. At a long reinforced glass observation partition in a dark-blue facility security zone. Same massive charcoal werewolf turns its head sharply and lifts its nose to track human scent, ears raised and amber eyes fixed. Behind the glass several adult white researchers retreat as blurred silhouettes, the creature follows their movement rather than speech. The same scar across left brow, ash-grey throat and five-clawed forelimbs, photographic fur and glass reflections, no injury. CRITICAL LOCATION: this shot is wholly INDOORS as described, with a solid ceiling and manufactured walls. Absolutely no forest, outdoor trees, sky or moon in this image. Completely replace the reference poster setting and pose.",
+    "reference_id": 0,
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-d11b5252-3adc-4c4a-b1fc-2a0d96e484fd.png",
+    "output": "images/shot_18_scent_01.png",
+    "generator": "built-in image_gen",
+    "reference_images": [
+      "references/creature_master_01.png"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "pack",
+    "prompt": "ONE single native 9:16 VERTICAL photorealistic Hollywood practical-creature documentary frame. Photographed real skin, fur, metal, cloth, shadows and coherent physical scale; no illustration, cartoon, anime or game render. No readable words, letters, logos or watermark anywhere; text and data will be added in editing. All ordinary people are white North American/European adults; the young carrier is 18 and fully clothed. IMPORTANT SAFE PORTRAIT COMPOSITION: the entire important head, eyes, hands/props and central narrative action must be grouped tightly within x=16%-77% and y=29%-55% of full canvas, centre x46%,y42%. Wide camera inside portrait, plenty of full-bleed scenery above and below, never fill full image width with a face or cut off a head. No blood spray, exposed flesh or organs, graphic wounds, nudity or severed parts. Werewolf identity if present: huge upright muscular human-wolf hybrid, charcoal-grey/dark brown coarse fur, ash-grey throat, amber-yellow eyes, small pale scar across left brow, wolf ears, lupine muzzle, five-clawed humanoid hands and digitigrade hindlegs; no horns, wings, magic beams. The references are ONLY identity continuity; create exactly the NEW shot and environment described below. A broad full-moon forest edge on a ridge with a distant modern city's small lights below. Four enormous upright human-wolf silhouettes stand among conifers, the central charcoal werewolf matching the reference, the other individuals slightly varied dark grey and brown fur. All physical creatures, muscular upright hybrids, no wolves on four legs. Calm terrifying implication of an inherited condition, wind in fur, blue-silver moonlight, no attack or gore.",
+    "reference_id": 0,
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-2919b1bd-fbcf-415a-8cb3-38e79255575a.png",
+    "output": "images/shot_19_pack_01.png",
+    "generator": "built-in image_gen",
+    "reference_images": [
+      "references/creature_master_01.png"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "predator_eye",
+    "prompt": "ONE single native 9:16 VERTICAL photorealistic Hollywood practical-creature documentary frame. Photographed real skin, fur, metal, cloth, shadows and coherent physical scale; no illustration, cartoon, anime or game render. No readable words, letters, logos or watermark anywhere; text and data will be added in editing. All ordinary people are white North American/European adults; the young carrier is 18 and fully clothed. IMPORTANT SAFE PORTRAIT COMPOSITION: the entire important head, eyes, hands/props and central narrative action must be grouped tightly within x=16%-77% and y=29%-55% of full canvas, centre x46%,y42%. Wide camera inside portrait, plenty of full-bleed scenery above and below, never fill full image width with a face or cut off a head. No blood spray, exposed flesh or organs, graphic wounds, nudity or severed parts. Werewolf identity if present: huge upright muscular human-wolf hybrid, charcoal-grey/dark brown coarse fur, ash-grey throat, amber-yellow eyes, small pale scar across left brow, wolf ears, lupine muzzle, five-clawed humanoid hands and digitigrade hindlegs; no horns, wings, magic beams. The references are ONLY identity continuity; create exactly the NEW shot and environment described below. An intimate documentary evidence composition in a dark observation room: the same werewolf's amber-yellow predatory eye and coarse charcoal facial fur seen through an observation opening on the right, and an upright blank confidential containment file cover at the left under a narrow cold task light. The eye is a natural animal eye with wet highlights and no human softness, no magical glow. Both eye and file are one physical coherent scene and small enough within the upper central safe group. No readable words, no logos, no blood. CRITICAL LOCATION: this shot is wholly INDOORS as described, with a solid ceiling and manufactured walls. Absolutely no forest, outdoor trees, sky or moon in this image. Completely replace the reference poster setting and pose.",
+    "reference_id": 0,
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-02c54fc5-41f1-429b-a185-ddf88a954ec1.png",
+    "output": "images/shot_20_predator_eye_01.png",
+    "generator": "built-in image_gen",
+    "reference_images": [
+      "references/creature_master_01.png"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "predator_eye",
+    "revision": "02",
+    "prompt": "Recompose this exact photographic containment observation scene for mobile safe area. Preserve the same amber werewolf eye and left-brow scar, coarse charcoal fur, observation window, blank file cover and desk lamp, no text. SHRINK the entire file-and-window visual group to 80% of its present size, then centre that entire group at x45%, y42% of the complete 9:16 portrait. Both the ENTIRE iris/eye and the complete blank file must now lie between x=15% and 76% of full canvas, never near right edge. Specifically the iris centre should be about x64%,y42%, not at x82%. Extend matching metal wall and dark desk around group, physical photographic proportions unchanged, no border, no gore, no extra creature or new eye.",
+    "reference_images": [
+      "images\\shot_20_predator_eye_01.png"
+    ],
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-b9b30308-1379-44af-a976-df98cfdc7707.png",
+    "output": "images/shot_20_predator_eye_02.png"
+  }
+,
+{
+  "id": 7,
+  "name": "snow_crash",
+  "revision": "03",
+  "generator": "built-in image_gen",
+  "prompt": "Edit this exact road-accident image ONLY to correct camera framing for a vertical mobile video. Pull camera FARTHER BACK and recenter the ENTIRE group of overturned SUV, police vehicle, ambulance and adult responders. The complete vehicle group must now be only 65% of its current width/height and centred at x45%, y42% of the 9:16 portrait. Keep the WHOLE overturned dark SUV, not a slice at the far right: it should be clearly readable near the centre of the road, with the small ambulance behind left and small police vehicle behind right. All important vehicles and responder faces must fit within x15%-76%, y28%-55%. Add more empty matching snowy mountain road and landscape around them; bottom 40% is unimportant empty road. Preserve original snowy conifers, dark mountains, moon, red/blue emergency lighting, realistic icy road and charcoal SUV. No monster, creature, visible wounds, bodies, weapons or readable words. Wide elevated establishing shot, photographic realism.",
+  "reference_images": [
+    "images/shot_07_snow_crash_02.png"
+  ],
+  "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a23566-4407-7060-a70c-fd7f7f86fb34\\exec-da3c03b9-29e5-4d31-9b4d-fd4df6473d68.png",
+  "output": "images/shot_07_snow_crash_03.png"
+}
+]

@@ -1,0 +1,10 @@
+{
+  "name": "thumbnail_background",
+  "image": "references/thumbnail_background_01.png",
+  "references": [
+    "references/character_master_01.png",
+    "references/nora_master_01.png",
+    "references/black_wolf_master_01.png"
+  ],
+  "prompt": "Use case: identity-preserve. ONE full-bleed horizontal 16:9 PHOTOREALISTIC LIVE-ACTION horror documentary movie-poster photograph. Reference image 1 is EXACT ETHAN_COLE_FA027 actor, 27, blue-gray eyes, dark brown hair, faint left eyebrow scar, charcoal field jacket/black shirt. Reference image 2 is EXACT NORA_ELLIS_FR026 actress, 26, emerald GREEN eyes, chestnut LOW ponytail, tiny mole below HER RIGHT eye, NAVY jacket/gray shirt. Ethan on LEFT and Nora on RIGHT stand back-to-back while vigilantly looking outward, professional equal investigators, no romantic pose. Reference image 3 is ONLY exact black/dark-brown 2.7m werewolf Caleb anatomy and fur, golden eyes, long claws and wolf muzzle, torn dark-green jacket/brown canvas remnants; NO collar. Creature stands behind center between two leads, menacing but no attack or gore. Background is exclusively a dark MONTANA CONIFER FOREST with enormous natural FULL MOON behind creature, faint low ground fog and realistic moonlight/flashlight contrast. NO buildings from references. Do not reveal handler, vampires, Foundation secrets or observers. Keep lower 35 percent dark and comparatively uncluttered for accurate Korean title to be typeset later. No generated text, no logos, no watermark, no borders or panels, no illustration or game rendering. Faces must match references exactly and remain clearly distinct."
+}

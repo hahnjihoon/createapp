@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Dialogue,Malgun Gothic,50,&H00FFFFFF,&H000000FF,&H00141414,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,72,72,150,1
+Style: Title,Malgun Gothic,76,&H00FFFFFF,&H000000FF,&H00202020,&H90000000,-1,0,0,0,100,100,1,0,1,2,2,8,40,40,90,1
+Style: Ending,Malgun Gothic,52,&H00FFFFFF,&H000000FF,&H00141414,&H80000000,-1,0,0,0,100,100,1,0,1,3,1,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:04.00,Title,,0,0,0,,{\fad(500,600)}내 남편의 장례식
+Dialogue: 3,0:01:58.60,0:02:00.00,Ending,,0,0,0,,{\fad(250,0)}― 다음 화에 계속 ―
+Dialogue: 1,0:00:01.10,0:00:03.74,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}서연{\r}\N민준 씨 없이 나 이제 어떻게\N살아…
+Dialogue: 1,0:00:05.28,0:00:09.86,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}유라{\r}\N언니, 그만 울어. 형부도 그걸\N원하지 않을 거야.
+Dialogue: 1,0:00:11.40,0:00:14.62,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}서연{\r}\N너밖에 없다. 정말 고마워.
+Dialogue: 1,0:00:26.10,0:00:31.52,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}유라{\r}\N자기야, 장례식 거의 끝났어.\N보험금만 나오면 우리 해외로 떠나는
+Dialogue: 1,0:00:31.52,0:00:32.28,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}유라{\r}\N거야.
+Dialogue: 1,0:00:33.82,0:00:35.76,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}민준{\r}\N서연이는 눈치 못 챘지?
+Dialogue: 1,0:00:37.30,0:00:39.57,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}유라{\r}\N그 멍청한 여자가 뭘 알겠어?
+Dialogue: 1,0:00:51.10,0:00:52.80,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}서연{\r}\N내 남편이 살아 있어?
+Dialogue: 1,0:00:53.07,0:00:55.36,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}유라{\r}\N언니… 그게 아니라…
+Dialogue: 1,0:00:55.63,0:00:59.97,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}서연{\r}\N어떻게 네가 나한테 이럴 수 있어!\N네가 사람이야?!
+Dialogue: 1,0:01:00.24,0:01:05.06,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}유라{\r}\N그래! 나 형부 애도 가졌어! 어쩔\N건데?
+Dialogue: 1,0:01:05.33,0:01:08.31,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}정숙{\r}\N그만해! 내가 시킨 일이야!
+Dialogue: 1,0:01:08.58,0:01:11.71,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}서연{\r}\N어머니… 지금 뭐라고 하셨어요?
+Dialogue: 1,0:01:11.99,0:01:17.02,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}정숙{\r}\N네 명의로 된 재산이 필요했어.\N처음부터 널 사랑해서 결혼한 게
+Dialogue: 1,0:01:17.02,0:01:17.98,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}정숙{\r}\N아니야.
+Dialogue: 1,0:01:21.10,0:01:27.72,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}민준{\r}\N어차피 들킨 거, 더 숨길 필요\N없겠네. 서연아, 이혼하자.
+Dialogue: 1,0:01:29.09,0:01:33.05,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}서연{\r}\N하하하… 너희 진짜 아무것도\N모르는구나?
+Dialogue: 1,0:01:34.42,0:01:34.98,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}민준{\r}\N뭐?
+Dialogue: 1,0:01:36.35,0:01:41.72,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}서연{\r}\N그 재산, 어제 전부 처분했어.\N그리고 방금 너희 대화도 전부
+Dialogue: 1,0:01:41.72,0:01:42.98,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}서연{\r}\N녹음했고.
+Dialogue: 1,0:01:45.30,0:01:49.53,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}서연{\r}\N그리고 유라야. 너랑 민준 씨는\N결혼하면 안 돼.
+Dialogue: 1,0:01:50.68,0:01:51.71,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}유라{\r}\N무슨 소리야?
+Dialogue: 1,0:01:52.87,0:01:55.69,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}서연{\r}\N너희 둘… 친남매거든.
+Dialogue: 1,0:01:56.84,0:01:57.68,Dialogue,,0,0,0,,{\fs30\c&HBDD9E5&}민준{\r}\N뭐라고?!

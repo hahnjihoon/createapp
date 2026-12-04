@@ -1,0 +1,23 @@
+SCP: FIELD FILES EP.06 — SCP-7589
+피의 전쟁 : 전쟁의 서막
+
+제공 대본 및 시리즈 창작: 주인님
+원작: SCP-7589 — A Cure For Dracula / XHAWK77X
+https://scp-wiki.wikidot.com/scp-7589
+연계 원작: SCP-6824 — Music of the Night / stormbreath
+https://scp-wiki.wikidot.com/scp-6824
+장면 및 썸네일 배경: 내장 image_gen
+SCP 로고: Aelanna / far2
+나레이션: Microsoft Edge TTS / ko-KR-HyunsuMultilingualNeural / +29% / -16Hz
+드라큘라 직접 대사: 같은 음색 / +7% / -23Hz
+배경음악: 본편을 위해 새로 작곡한 연속 관현악·합창 편성
+악기 음원: GeneralUser GS / S. Christian Collins / GeneralUser GS License v2.0
+https://www.schristiancollins.com/generaluser.php
+https://github.com/mrbumpy409/GeneralUser-GS
+효과음·환경음·자막·편집: 자체 제작
+고정 엔딩 효과음: field_files/common_01/ending_sound_01.wav
+
+에단 콜, 노라 엘리스, 아드리안 바르가, 감염 군단과 하위 개체 분류, 혈의 왕관, 두 종족의 전쟁은 주인님 제공 시리즈 창작 각색입니다. 원작의 설정과 본 시리즈의 신규 사건을 구분하여 제작했습니다.
+라이선스: CC BY-SA 3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+본 영상 역시 SCP 세계관과 원작의 파생 저작물로서 동일 라이선스로 제공합니다.

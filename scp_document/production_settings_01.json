@@ -1,0 +1,100 @@
+{
+  "platforms": [
+    "Instagram Reels",
+    "YouTube Shorts"
+  ],
+  "width": 1080,
+  "height": 1920,
+  "aspect_ratio": "9:16",
+  "fps": 30,
+  "format": "MP4 H.264 / AAC",
+  "maximum_duration_seconds": 180,
+  "target_duration_limit_seconds": 149,
+  "subtitle": {
+    "center_x": 490,
+    "center_y": 1440,
+    "distance_from_bottom_pixels": 480,
+    "center_from_top_fraction": 0.75,
+    "font": "Malgun Gothic",
+    "font_size": 44,
+    "maximum_lines": 2,
+    "maximum_text_width": 735,
+    "color": "white",
+    "outline_color": "black",
+    "outline_width": 3
+  },
+  "main_subject_safe_area": {
+    "left": 100,
+    "right": 200,
+    "top": 300,
+    "bottom": 700
+  },
+  "central_exports": null,
+  "latest_guide": "각 에피소드 폴더의 exports/00_LATEST.html",
+  "episode_exports": "완성본은 해당 에피소드 폴더의 exports에만 보관. 상위 통합 exports 폴더를 만들지 않음.",
+  "revision_rule": "이미지·움짤·음성·영상의 수정본은 다음 번호로 저장하고 이전 버전 보존",
+  "composition_rule": "주요 피사체를 자르거나 늘리지 않고 세로 구도로 구성",
+  "timing_rule": "자연스러운 낭독을 유지하며 3분을 넘으면 대본을 간결하게 조정",
+  "narration": {
+    "reference_episode": "scp_035",
+    "voice": "ko-KR-HyunsuMultilingualNeural",
+    "rate": "+18%",
+    "pitch": "-16Hz",
+    "extra_sentence_pause_seconds": 0.042,
+    "direction": "035에서 승인한 음색을 유지하고 +18% 속도로 조금 빠르게 낭독. 2분 30초 미만을 목표로 대본을 간결하게 편집. 저음을 만들려고 느리게 늘이거나 긴 쉼을 추가하지 않음.",
+    "published_scp_008": "이미 업로드한 008의 영상과 음성은 수정하지 않음.",
+    "latest_target_episode": "scp_106",
+    "maximum_tempo_fit": 1.07,
+    "female_alternative": {
+      "voice": "ko-KR-SunHiNeural",
+      "rate": "+18%",
+      "pitch": "-8Hz",
+      "tempo_fit": 1.06371,
+      "direction": "기존과 같은 빠르기와 차분한 분위기의 낮은 여성 나레이션"
+    },
+    "episode_voice_overrides": {
+      "scp_087": "female_alternative",
+      "scp_106": {
+        "voice": "ko-KR-HyunsuMultilingualNeural",
+        "rate": "+0%",
+        "pitch": "-16Hz",
+        "tempo_fit": 1.0
+      }
+    }
+  },
+  "visual_effects": {
+    "full_frame_ripple": false,
+    "mesh_warp": false,
+    "motion_compensated_morphing": false,
+    "camera_jitter": false,
+    "reuse_same_image_across_cuts": false,
+    "treat_crop_as_new_image": false,
+    "direction": "일렁임과 화면 왜곡 없이 동작 프레임과 컷 전환으로 편집"
+  },
+  "speech_spacing": {
+    "extra_sentence_pause_seconds": 0.042,
+    "scene_gap_seconds": 0.14,
+    "fill_to_fixed_duration": false,
+    "direction": "대사 공백을 짧게 유지하고 음성 길이에 맞춰 편집. 마지막 암전 등 대본에 지정된 무음만 사용"
+  },
+  "export_size_policy": {
+    "maximum_bytes": 50000000,
+    "target_bytes": null,
+    "minimum_bytes": null,
+    "increase_bitrate_to_fill_size": false,
+    "reencode_only_if_over_limit": true
+  },
+  "episode_production_overrides": {
+    "scp_106": {
+      "maximum_duration_seconds": 140,
+      "subtitle_center_x": 490,
+      "subtitle_center_y": 1160,
+      "all_text_inside_safe_area": true
+    }
+  },
+  "folder_numbering": {
+    "scp_number": "SCP entity identifier",
+    "episode_number": "Video episode sequence",
+    "rule": "Do not derive the SCP number from episode order."
+  }
+}

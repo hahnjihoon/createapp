@@ -1,0 +1,67 @@
+{
+  "tool": "built-in image_gen",
+  "cast_prompt": "Use case: photorealistic-natural.\nAsset type: character continuity reference sheet for a fictional Korean revenge melodrama, \"My Husband's Funeral\".\nCreate a polished cinematic four-column cast lineup, waist-up full clear portraits, each column one DIFFERENT fictional adult character against the SAME neutral charcoal background, natural photographic skin and realistic proportions. Landscape image. Absolutely no typography, labels, borders or watermarks.\nLEFT TO RIGHT:\n1. SEOYEON, Korean woman age 34, slim oval face, understated beauty, straight shoulder-length black hair tucked behind ears, wearing a modest matte black long-sleeved mourning dress, no jewelry except plain wedding ring, subtle tearful eyes, protagonist.\n2. YURA, Korean woman age 32, distinct from Seoyeon, heart-shaped face, long wavy dark-brown hair parted to side, sophisticated black V-neck mourning dress, small pearl stud earrings, faint calculating smile.\n3. MINJUN, Korean man age 36, lean angular face, neatly side-parted short black hair, clean shaven, dark navy suit, white shirt and black tie, arrogant composed expression.\n4. JEONGSUK, Korean woman age 60, mature face and visible age lines, short softly waved black hair, black tailored mourning jacket, dark blouse, small gold brooch, stern expression.\nAll same realistic Korean drama photographic style with restrained teal-gray shadows, warm skin, soft overhead lighting, crisp eyes. Preserve clearly identifiable different faces, clothes, hair for reuse throughout twelve shots. No famous or recognizable real people. No extra people.",
+  "common_prompt": "Use case: photorealistic-natural. Asset type: one cinematic still from a Korean revenge melodrama \"My Husband's Funeral\". Output a single VERTICAL 9:16 portrait film frame, highest detail. Use the supplied cast lineup ONLY as identity and wardrobe reference. Leftmost reference woman is SEOYEON 34 with straight shoulder-length black hair, modest black long-sleeved dress; second is YURA 32 with long wavy dark-brown hair, black V-neck dress and pearl studs; third is MINJUN 36 short side-parted hair navy suit white shirt black tie; fourth is JEONGSUK 60 short waved black hair black tailored jacket dark blouse gold brooch. Preserve exact distinct faces and clothes of characters appearing. Korean funeral hall, white chrysanthemums, cream walls, charcoal wood, cool teal-gray shadows, realistic warm skin tones, elegant cinematic lighting, believable unretouched skin, shallow depth of field. Compose key expressions in upper two-thirds, lower 15% available for later subtitles. No captions, logos, watermark, comic panels or collage. Do not draw the reference sheet or four-column composition. No new named characters. ",
+  "shots": [
+    {
+      "id": "01",
+      "name": "mourning",
+      "prompt": "SCENE 1: Medium intimate three-quarter shot of SEOYEON kneeling alone in grief at her husband's funeral altar, tears on her cheeks, hands clasped near white chrysanthemums. Over her shoulder on the altar is a small framed memorial portrait of MINJUN with a black mourning ribbon (same man as reference), floral white wreaths softly blurred behind. Her expression is heartbreak and helplessness. Black dress sleeves visible. Quiet mournful real Korean television drama, realistic anatomy."
+    },
+    {
+      "id": "02",
+      "name": "false_comfort",
+      "prompt": "SCENE 1: Close medium shot of two sisters embracing. SEOYEON rests her head against YURA's shoulder, facing away enough that YURA's face is clearly visible. YURA wears black V-neck dress and pearl studs, and secretly gives a tiny calculating smile over her grieving sister's shoulder. White chrysanthemum funeral altar blurred in background. Two women only. Sharp focus on YURA's deceptive smile, believable embrace and hands."
+    },
+    {
+      "id": "03",
+      "name": "secret_call",
+      "prompt": "SCENE 2: Medium shot of YURA standing alone in a deserted cream-walled Korean funeral hall corridor next to a dark wood corner, holding a smartphone to her ear. She glances sideways with a conspiratorial smile, quietly speaking to her secret lover, long wavy hair and pearl stud visible. Cool overhead corridor lighting, out-of-focus white flower arrangement and open mourning room door far behind. Suspenseful composition, vertical portrait."
+    },
+    {
+      "id": "04",
+      "name": "overheard",
+      "prompt": "SCENE 2: Foreground close medium shot of SEOYEON hiding behind a dark wood corridor corner, eyes wide with devastated disbelief and slightly parted lips after overhearing a call. One white chrysanthemum has just slipped from her hand and rests on the floor at lower frame. In distant background, softly blurred YURA is still on her smartphone, unaware. Use focus on SEOYEON's tearful shocked face, long corridor perspective, realistic scale."
+    },
+    {
+      "id": "05",
+      "name": "confrontation",
+      "prompt": "SCENE 3: Tense medium two-shot in funeral room, immediately AFTER a single slap. SEOYEON on left glares with angry tearful eyes, her open right hand lowered safely to chest level after the strike. YURA on right turns her face away and presses one hand to her cheek in shocked guilt. No ongoing contact, no injuries, no blood, no bruising. Two adult sisters argue, white chrysanthemums blurred behind, dramatic realistic lighting."
+    },
+    {
+      "id": "06",
+      "name": "pregnancy_reveal",
+      "prompt": "SCENE 3: Close medium shot of YURA defiantly confronting her sister; her chin lifted, eyes fierce and smug, one hand resting protectively on her lower abdomen over the black V-neck dress, indicating a newly disclosed early pregnancy WITHOUT an exaggerated baby bump. SEOYEON's straight black hair and shoulder just visible blurred in near foreground at left. Adult women in funeral hall. Sharp focus on YURA's provocative expression."
+    },
+    {
+      "id": "07",
+      "name": "mother_confession",
+      "prompt": "SCENE 3: Medium three-person scene: JEONGSUK 60 steps firmly between SEOYEON at left and YURA at right, facing SEOYEON with a stern cold confession. JEONGSUK is dominant in center, black jacket with gold brooch, one hand raised in a stop gesture. SEOYEON stunned, YURA tense. Keep each woman's age, face and hair distinct. Funeral altar floral background, intimate confrontation, medium lens, realistic hands."
+    },
+    {
+      "id": "08",
+      "name": "husband_returns",
+      "prompt": "SCENE 4: Vertical medium full shot of MINJUN very much alive, standing confidently in the open entrance doorway of the funeral hall, navy suit white shirt black tie, one hand in trouser pocket, cold arrogant expression. He is lit from the doorway, framed symmetrically by dark door posts. SEOYEON's black-clad back and shoulder visible out of focus in foreground, looking at him. No ghost imagery. Cinematic dramatic reveal."
+    },
+    {
+      "id": "09",
+      "name": "recorded_revenge",
+      "prompt": "SCENE 4: Medium close shot of SEOYEON who has wiped her tears, smiling with controlled icy triumph. She calmly holds her smartphone upright at chest height with a simple red audio recording dot and waveform visible on dark screen, NO readable words. Her same modest black long-sleeved dress and straight shoulder-length hair. MINJUN, YURA and JEONGSUK visible as small blurred shocked figures behind her in funeral room. Focus is SEOYEON reclaiming power, no sinister fantasy effects."
+    },
+    {
+      "id": "10",
+      "name": "dna_reveal",
+      "prompt": "SCENE 5: Medium three-quarter shot of SEOYEON at left, composed and triumphant, handing or flicking a white laboratory DNA test report toward YURA at right, who looks stunned and reaches for the paper. The paper is a supporting prop with tiny indistinct gray lines and a small DNA double-helix graphic, NOT large readable or invented text. Funeral room entrance. Black handbag on SEOYEON's forearm. Dramatic revelation, clear expressive faces."
+    },
+    {
+      "id": "11",
+      "name": "family_shock",
+      "prompt": "SCENE 5: Shocking reaction three-shot in Korean funeral hall. MINJUN at left recoils with eyes wide and mouth open in disbelief, YURA at center stares at a paper report with horrified expression, JEONGSUK at right has swooned into a black chair, one hand on chest, head leaning back, eyes closed, no injury. Distinct faces and black funeral wardrobe exactly as reference. Cold realistic cinematic atmosphere, no SEOYEON in this frame."
+    },
+    {
+      "id": "12",
+      "name": "final_exit",
+      "prompt": "SCENE 5 ending: Medium full shot of SEOYEON walking out of the funeral hall toward camera and a soft bright doorway, carrying her small black handbag, an understated confident smile on her face, black modest mourning dress. Behind her far in the blurred dark funeral room are MINJUN and YURA frozen in shock, JEONGSUK seated. Cinematic victory through composure, white flowers beside doorway, elegant backlight, realistic Korean drama, no text."
+    }
+  ]
+}
