@@ -22,6 +22,12 @@
 # Generated exports, media, and render cache
 **/exports/
 **/.production/
+/scp_document/scp_*/
+/scp_document/shorts/scp_*/
+/scp_document/video/scp_*/
+/scp_document/**/audio/
+/scp_document/**/clips/
+/scp_document/**/images/gallery_*.html
 *.png
 *.jpg
 *.jpeg
