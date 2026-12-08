@@ -1,5 +1,6 @@
 import asyncio
 import json
+import os
 import re
 import subprocess
 import sys
@@ -10,11 +11,12 @@ import edge_tts
 import numpy as np
 
 base = Path(__file__).resolve().parents[2]
-root = base / 'scp_document/video/scp_18906_ep09'
+root = base / os.environ.get('SCP_FIELD_EPISODE_DIR', 'scp_document/video/scp_18906_ep09')
 cache = root / '.production'
 takes = cache / 'sentence_takes_01'
 takes.mkdir(exist_ok=True)
 project = json.loads((root / 'project_01.json').read_text(encoding='utf-8'))
+episode = project['episode']
 voice = project['voice']
 ff = str(base / '.tools/production/field_files/common_01/ffmpeg-win-x86_64-v7.1.exe')
 sr = 48000
@@ -53,7 +55,7 @@ async def synthesize():
                     word_temp.replace(take['words'])
                     done += 1
                     if done % 10 == 0 or done == len(items):
-                        print('FIELD FILES 9화 문장을 녹음하는 단계 :: ', done, len(items), flush=True)
+                        print(f'FIELD FILES {episode}화 문장을 녹음하는 단계 :: ', done, len(items), flush=True)
                     return None
                 except Exception as error:
                     sound_temp.unlink(missing_ok=True)
@@ -168,11 +170,12 @@ for scene in project['scenes']:
             first_speech = cue_start
         if index < len(scene['sentences']):
             cursor += round(.14*sr)
-    scene_end = (cursor + round(.19*sr) + spf-1)//spf
+    tail_seconds = project.get('closing_picture_seconds', .19) if scene is project['scenes'][-1] else .19
+    scene_end = (cursor + round(tail_seconds*sr) + spf-1)//spf
     cursor = scene_end*spf
     scene_timing.append({'scene': number, 'start_frame': scene_start, 'end_frame': scene_end,
                          'speech_start': first_speech, 'speech_end': cue_end})
-    print('FIELD FILES 9화 실제 발화 길이를 맞추는 단계 :: ', number,
+    print(f'FIELD FILES {episode}화 실제 발화 길이를 맞추는 단계 :: ', number,
           round(cue_end-first_speech, 2), flush=True)
 
 body_frames = scene_timing[-1]['end_frame']
@@ -198,4 +201,4 @@ subprocess.run([ff, '-nostdin', '-y', '-v', 'error', '-i', str(output_wav), '-c:
 timing = {'scenes': scene_timing, 'body_frames': body_frames, 'total_frames': total_frames,
           'voice': voice, 'speed_processing': 1.0, 'sentence_count': len(cues)}
 (cache / 'narration_timing_01.json').write_text(json.dumps(timing, ensure_ascii=False, indent=2), encoding='utf-8')
-print('FIELD FILES 9화 문장과 호흡을 확인하는 단계 :: ', len(cues), total_frames/fps, flush=True)
+print(f'FIELD FILES {episode}화 문장과 호흡을 확인하는 단계 :: ', len(cues), total_frames/fps, flush=True)

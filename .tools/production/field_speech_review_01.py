@@ -64,7 +64,8 @@ if episode08 and version == '03':
                   maximum_join_seconds=round(max(gaps), 3))
 
 window = rate // 10
-frames = body[:len(body) // window * window].reshape(-1, window).astype(np.float32) / 32768
+review_end = round(timing['scenes'][-1]['speech_end']*rate) if 'closing_picture_seconds' in project else len(body)
+frames = body[:review_end // window * window].reshape(-1, window).astype(np.float32) / 32768
 powers = np.sqrt(np.mean(frames**2, axis=1))
 quiet = longest = 0
 for power in powers:

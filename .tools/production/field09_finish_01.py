@@ -1,6 +1,8 @@
 import hashlib
 import html
 import json
+import math
+import os
 import re
 import subprocess
 import sys
@@ -12,10 +14,11 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 base = Path(__file__).resolve().parents[2]
-root = base / 'scp_document/video/scp_18906_ep09'
+root = base / os.environ.get('SCP_FIELD_EPISODE_DIR', 'scp_document/video/scp_18906_ep09')
 cache = root / '.production'
 exports = root / 'exports'
 project = json.loads((root / 'project_01.json').read_text(encoding='utf-8'))
+episode = project['episode']
 W, H, fps = project['width'], project['height'], project['fps']
 ff = str(base / '.tools/production/field_files/common_01/ffmpeg-win-x86_64-v7.1.exe')
 font_path = 'C:/Windows/Fonts/malgunbd.ttf'
@@ -32,11 +35,12 @@ if stage == 'art':
     shadow.putalpha(Image.fromarray(np.tile(ramp[None, :], (H, 1))))
     cover = Image.alpha_composite(cover.convert('RGBA'), shadow).convert('RGB')
     draw = ImageDraw.Draw(cover)
+    title_top, title_bottom = project.get('thumbnail_title', ['회복된 자들이', '남긴 것'])
     for line, y, size, color in [
-        ('SCP: FIELD FILES   /   EP.09', 615, 76, '#b9d0da'),
+        (f'SCP: FIELD FILES   /   EP.{episode:02d}', 615, 76, '#b9d0da'),
         ('SCP-18906', 956, 158, '#ffffff'),
-        ('회복된 자들이', 1245, 147, '#f1f4f5'),
-        ('남긴 것', 1435, 147, '#f1f4f5'),
+        (title_top, 1245, 147, '#f1f4f5'),
+        (title_bottom, 1435, 147, '#f1f4f5'),
     ]:
         draw.text((205, y), line, anchor='lm', fill=color,
                   font=ImageFont.truetype(font_path, size), stroke_width=1, stroke_fill='#071018')
@@ -47,10 +51,10 @@ if stage == 'art':
     draw = ImageDraw.Draw(card)
     draw.text((W//2,620), 'SCP: FIELD FILES', anchor='mm',
               font=ImageFont.truetype(font_path,135), fill='#f4f4f4')
-    draw.text((W//2,825), '다음 기록에서 계속됩니다.', anchor='mm',
+    draw.text((W//2,825), project.get('ending_subtitle', '다음 기록에서 계속됩니다.'), anchor='mm',
               font=ImageFont.truetype(font_path,63), fill='#e2e2e2')
     card.save(root / 'references/ending_card_01.png')
-    print('FIELD FILES 9화 썸네일과 엔딩을 만드는 단계 :: ', project['exports']['thumbnail'], flush=True)
+    print(f'FIELD FILES {episode}화 썸네일과 엔딩을 만드는 단계 :: ', project['exports']['thumbnail'], flush=True)
 
 if stage not in ('art',):
     timing = json.loads((cache / 'narration_timing_01.json').read_text(encoding='utf-8'))
@@ -109,6 +113,8 @@ if stage == 'prepare':
     motion = {'s01_03','s02_03','s02_04','s03_03','s04_02','s06_01','s06_03','s07_01','s07_02',
               's08_02','s16_02','s16_03','s17_01','s17_02','s17_03','s18_02','s20_02',
               's23_01','s23_02','s24_01','s24_02','s25_01','s26_03','s27_03','s28_02'}
+    if 'push_shots' in project:
+        motion = set(project['push_shots'])
     selection = root / 'prompts/selected_visuals_01.json'
     selected_versions = json.loads(selection.read_text(encoding='utf-8-sig')) if selection.exists() else {}
     plan = []
@@ -117,9 +123,19 @@ if stage == 'prepare':
         scene_cues = [cue for cue in cues if cue['scene']==sid]
         left, right = actual['start_frame'], actual['end_frame']
         cuts = [left]
-        for j, number in enumerate(triggers):
-            start = round(scene_cues[number-1]['start']*fps)
-            cuts.append(min(right-(len(triggers)-j)*75, max(cuts[-1]+75,start)))
+        if 'cut_before_sentence' in original:
+            for point in original['cut_before_sentence']:
+                if point == 'after_narration':
+                    start = math.ceil(scene_cues[-1]['end']*fps)
+                else:
+                    start = round(scene_cues[point-1]['start']*fps)
+                    assert start/fps >= scene_cues[point-2]['end'], (sid, point)
+                assert cuts[-1] < start < right, (sid, point)
+                cuts.append(start)
+        else:
+            for j, number in enumerate(triggers):
+                start = round(scene_cues[number-1]['start']*fps)
+                cuts.append(min(right-(len(triggers)-j)*75, max(cuts[-1]+75,start)))
         cuts.append(right)
         assert len(cuts)-1 == len(original['pictures'])
         for index,(lo,hi) in enumerate(zip(cuts,cuts[1:]),1):
@@ -172,7 +188,7 @@ if stage == 'prepare':
     staged = timeline.with_suffix('.tmp')
     staged.write_text(json.dumps(plan,ensure_ascii=False,indent=2)+'\n', encoding='utf-8')
     staged.replace(timeline)
-    print('FIELD FILES 9화 음성과 컷과 자막을 맞추는 단계 :: ', len(plan)-1,len(cues),round(length,3),flush=True)
+    print(f'FIELD FILES {episode}화 음성과 컷과 자막을 맞추는 단계 :: ', len(plan)-1,len(cues),round(length,3),flush=True)
 
 if stage == 'sound':
     sr = 48000
@@ -200,6 +216,35 @@ if stage == 'sound':
         hit=.027*np.sin(2*np.pi*(53*t-9*t*t))*np.exp(-5.3*t)*np.minimum(1,t*60)
         score[begin:begin+len(hit),0]+=hit
         score[begin:begin+len(hit),1]+=hit*.88
+    if project.get('ending_subtitle') == '기록 종료.':
+        scene_starts = {scene['scene']: scene['start_frame']/fps for scene in timing['scenes']}
+        rng = np.random.default_rng(1890610)
+        ambient_cues = [(1, .7, 4.0, 'wind', .020), (4, 2.0, 1.7, 'steps', .025),
+                        (11, 1.1, 2.3, 'rock', .027), (12, 3.5, 3.0, 'water', .022),
+                        (13, .8, 2.0, 'metal', .021),
+                        (28, .0, length-scene_starts[28], 'train', .028)]
+        for scene, offset, seconds, kind, strength in ambient_cues:
+            begin = round((scene_starts[scene]+offset)*sr)
+            stop = min(frames, begin+round(seconds*sr))
+            t = np.arange(stop-begin, dtype=np.float32)/sr
+            sample_times = np.arange(0, seconds+.14, .04 if kind in ('wind','train') else .012)
+            air = np.interp(t, sample_times, rng.normal(0, .53, len(sample_times))).astype(np.float32)
+            if kind == 'train':
+                rhythm = .64 + .36*np.sin(2*np.pi*5.2*t)**4
+                signal = rhythm*(.52*np.sin(2*np.pi*49.2*t)+.25*np.sin(2*np.pi*73.5*t)+.23*air)
+                envelope = np.minimum(1, t*1.35)
+            elif kind == 'metal':
+                signal = (.62*np.sin(2*np.pi*218*t)+.38*np.sin(2*np.pi*341*t))*np.exp(-4.5*t)
+                envelope = np.minimum(1,t*55)
+            elif kind in ('rock','steps'):
+                taps = np.maximum(0,np.sin(2*np.pi*(2.4 if kind=='steps' else 3.1)*t))**6
+                signal = taps*(.65*air+.35*np.sin(2*np.pi*46*t))*np.exp(-t*.8)
+                envelope = np.sin(np.pi*np.minimum(1,t/seconds))
+            else:
+                signal = air*(.66+.34*np.sin(2*np.pi*2.1*t))
+                envelope = np.sin(np.pi*np.minimum(1,t/seconds))**1.3
+            score[begin:stop,0]+=signal*envelope*strength
+            score[begin:stop,1]+=signal*envelope*strength*.87
     with wave.open(str(root/'audio/narration_01.wav'),'rb') as narration:
         assert narration.getnframes()==frames and narration.getnchannels()==1
         voice=np.frombuffer(narration.readframes(frames),dtype='<i2').astype(np.float32)/32768
@@ -220,7 +265,7 @@ if stage == 'sound':
         track.writeframes((mix*32767).astype('<i2').tobytes())
     subprocess.run([ff,'-v','error','-nostdin','-y','-i',str(root/'audio/mix_01.wav'),
                     '-c:a','libmp3lame','-b:a','192k',str(exports/'audio_mix_01.mp3')], check=True)
-    print('FIELD FILES 9화 저음 음악과 나레이션을 섞는 단계 :: ', round(length,3),flush=True)
+    print(f'FIELD FILES {episode}화 저음 음악과 나레이션을 섞는 단계 :: ', round(length,3),flush=True)
 
 if stage in ('clips','mux','verify','publish'):
     plan=json.loads(timeline.read_text(encoding='utf-8'))
@@ -264,7 +309,7 @@ if stage=='clips':
             software=['-c:v','libx264','-preset','veryfast','-crf','19','-threads','4']
             subprocess.run(cmd+software+end_opts,cwd=root,check=True)
         temp.replace(destination)
-        print('FIELD FILES 9화 4K 컷을 내보내는 단계 :: ',shot['id'],frames,flush=True)
+        print(f'FIELD FILES {episode}화 4K 컷을 내보내는 단계 :: ',shot['id'],frames,flush=True)
 
     with ThreadPoolExecutor(max_workers=3) as pool:
         list(pool.map(render,pending))
@@ -275,12 +320,12 @@ if stage=='mux':
     for shot in plan:
         concat.extend([f"file '../{shot['clip']}'", f"duration {shot['frames']/fps:.9f}"])
     (cache/'clips_01.ffconcat').write_text('\n'.join(concat)+'\n',encoding='utf-8')
-    candidate=cache/'ep09_candidate_01.mp4'
+    candidate=cache/f'ep{episode:02d}_candidate_01.mp4'
     subprocess.run([ff,'-nostdin','-v','error','-y','-f','concat','-safe','0','-i','.production/clips_01.ffconcat',
                     '-i','audio/mix_01.wav','-map','0:v:0','-map','1:a:0','-c:v','copy','-c:a','aac','-b:a','192k',
                     '-ar','48000','-t',f'{length:.8f}','-movflags','+faststart',str(candidate)],cwd=root,check=True)
     candidate.replace(video)
-    print('FIELD FILES 9화 완성 영상과 음향을 연결하는 단계 :: ',video,video.stat().st_size,flush=True)
+    print(f'FIELD FILES {episode}화 완성 영상과 음향을 연결하는 단계 :: ',video,video.stat().st_size,flush=True)
 
 if stage=='verify':
     cues=json.loads((cache/'caption_layout_01.json').read_text(encoding='utf-8'))
@@ -303,10 +348,10 @@ if stage=='verify':
     assert count==total_frames and len(list(inspection.glob('*.jpg')))==len(sample_frames)
     assert re.search(r'Stream.*Video: h264.*3840x2160.*30 fps',report) and 'Audio: aac' in report
     assert plan[-1]['frames']==15*fps and len(plan)==112 and len(cues)==timing['sentence_count']
-    assert timing['voice']['rate']=='+19%' and timing['speed_processing']==1.0
+    assert timing['voice']==project['voice'] and timing['speed_processing']==1.0
     recognition=json.loads((cache/'speech_review_01.json').read_text(encoding='utf-8'))
     assert len(recognition['scenes'])==len(project['scenes']) and recognition['longest_quiet_seconds']<2
-    correctness={'episode':9,'duration_seconds':length,'body_seconds':body_frames/fps,
+    correctness={'episode':episode,'duration_seconds':length,'body_seconds':body_frames/fps,
                  'script_runtime_seconds':project['source_duration'],'ending_seconds':project['ending_seconds'],
                  'video_bytes':video.stat().st_size,'frames':count,'decoded_video_and_audio':True,
                  'narration_cues':len(cues),'style':'3840×2160 30FPS H.264/AAC',
@@ -318,7 +363,7 @@ if stage=='verify':
                                  'longest_quiet_seconds':recognition['longest_quiet_seconds']}}
     (inspection/'selected_frames_01.json').write_text(json.dumps(sample_frames),encoding='utf-8')
     (root/'production_record_01.json').write_text(json.dumps(correctness,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    print('FIELD FILES 9화 완성 파일을 검사하는 단계 :: ',count,len(sample_frames),round(length,3),flush=True)
+    print(f'FIELD FILES {episode}화 완성 파일을 검사하는 단계 :: ',count,len(sample_frames),round(length,3),flush=True)
 
 if stage=='publish':
     record=json.loads((root/'production_record_01.json').read_text(encoding='utf-8'))
@@ -344,8 +389,8 @@ if stage=='publish':
              'figure{max-width:500px;margin:18px 0}.meta{color:#bfccd5}'
              f'</style></head><body><main><h1>{title}</h1><p class="meta">{display}</p>'
              f'<video controls preload="metadata" playsinline src="{video.name}" poster="{wide}"></video>'
-             f'<nav>{nav}</nav><figure><a href="{wide}" download><img src="{wide}" alt="EP.09 가로 썸네일"></a></figure>'
+             f'<nav>{nav}</nav><figure><a href="{wide}" download><img src="{wide}" alt="EP.{episode:02d} 가로 썸네일"></a></figure>'
              '</main></body></html>')
     (exports/'00_LATEST.html').write_text(content,encoding='utf-8')
     (exports/'00_LATEST.txt').write_text(f"{project['title']}\n{display}\n{video.name}\n{wide}\n",encoding='utf-8')
-    print('FIELD FILES 9화 재생 페이지를 연결하는 단계 :: ', exports/'00_LATEST.html',flush=True)
+    print(f'FIELD FILES {episode}화 재생 페이지를 연결하는 단계 :: ', exports/'00_LATEST.html',flush=True)

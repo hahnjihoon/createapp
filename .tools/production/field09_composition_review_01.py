@@ -2,12 +2,13 @@
 from pathlib import Path
 import json
 import math
+import os
 
 import numpy as np
 from PIL import Image, ImageOps
 
 base=Path(__file__).resolve().parents[2]
-root=base/'scp_document/video/scp_18906_ep09'
+root=base/os.environ.get('SCP_FIELD_EPISODE_DIR', 'scp_document/video/scp_18906_ep09')
 reviews=root/'.production/video_review'
 plan=json.loads((root/'timeline_01.json').read_text(encoding='utf-8'))
 samples=json.loads((reviews/'selected_frames_01.json').read_text(encoding='utf-8'))
