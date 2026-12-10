@@ -12,9 +12,9 @@ import numpy as np
 base = Path(__file__).resolve().parents[2]
 root = base / 'scp_document/video/scp_1983_ep11'
 cache = root / '.production'
-takes = cache / 'sentence_takes_01'
-takes.mkdir(exist_ok=True)
 p = json.loads((root / 'project_01.json').read_text(encoding='utf-8'))
+takes = cache / ('sentence_takes_' + p.get('audio_revision','01'))
+takes.mkdir(exist_ok=True)
 ff = str(base / '.tools/production/field_files/common_01/ffmpeg-win-x86_64-v7.1.exe')
 sr, fps = 48000, 30
 spf = sr // fps
@@ -172,7 +172,7 @@ for scene in p['scenes']:
                         'sentence_recorded_separately': True, 'tempo_processing': 1.0, 'voice':item['voice']})
         cursor += len(recording)
         if item is not scene_items[-1]:
-            cursor += round((1.0 if item['text']=='그것은 심장이었다.' else .85 if item['text']=='하나가 아니었다.' else p['sentence_gap_seconds']) * sr)
+            cursor += round((1.0 if item['text']=='그것은 심장이었습니다.' else .85 if item['text']=='하나가 아니었습니다.' else p['sentence_gap_seconds']) * sr)
     end_frame = math.ceil((cursor + (6.0 if scene['id']==15 else .8 if scene['id']==2 else .35) * sr)/spf)
     scene_timing.append({'scene': scene['id'], 'start_frame': start_frame, 'end_frame': end_frame,
                          'speech_start': next(c['start'] for c in cues if c['scene'] == scene['id']),
@@ -194,7 +194,7 @@ with wave.open(str(temporary), 'wb') as output:
 subprocess.run([ff, '-nostdin', '-y', '-v', 'error', '-i', str(temporary), '-af', 'loudnorm=I=-17:TP=-2:LRA=6',
                 '-ar', str(sr), '-ac', '1', '-c:a', 'pcm_s16le', str(root / 'audio/narration_01.wav')], check=True)
 subprocess.run([ff, '-nostdin', '-y', '-v', 'error', '-i', str(root / 'audio/narration_01.wav'),
-                '-c:a', 'libmp3lame', '-b:a', '192k', str(root / 'exports/narration_01.mp3')], check=True)
+                '-c:a', 'libmp3lame', '-b:a', '192k', str(root / 'exports' / p['exports'].get('narration','narration_01.mp3'))], check=True)
 timing = {'scenes': scene_timing, 'body_frames': body_frames, 'total_frames': total_frames,
           'voice': p['voice'], 'speed_processing': 1.0, 'sentence_count': len(cues)}
 mapping = {int(k):v for k,v in p['cut_boundaries'].items()}
@@ -216,4 +216,4 @@ p['duration_seconds'], p['body_end'] = total_frames/fps, body_frames/fps
 (cache / 'captions_01.json').write_text(json.dumps(cues, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
 (cache / 'diction_review_01.json').write_text(json.dumps(reviews, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
 (cache / 'narration_timing_01.json').write_text(json.dumps(timing, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
-print('FIELD FILES 11화 자연스러운 나레이션을 완료하는 단계 :: ', p['duration_seconds'], len(cues), sum(r['comma_count'] for r in reviews), flush=True)
+print('FIELD FILES 11화 단일 음색 존댓말 녹음을 완료하는 단계 :: ', p['duration_seconds'], len(cues), sum(r['comma_count'] for r in reviews), flush=True)

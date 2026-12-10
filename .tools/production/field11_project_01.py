@@ -31,7 +31,11 @@ for i,h in enumerate(headings):
     visible=' '.join(narration.split())
     sentences=re.split(r'(?<=[.!?])\s+',visible)
     assert len(sentences)>0
-    voice='A' if sid in (1,2,15) else 'B'
+    assert all(text.endswith('다.') for text in sentences)
+    sentences=[text[:-2]+'습니다.' for text in sentences]
+    if sid==2:
+        sentences[-1]='최면 속에서 드러난 그의 기억은, 다음과 같았습니다.'
+    voice='A'
     time=re.search(r'(\d\d):(\d\d)–(\d\d):(\d\d)',pictures)
     start=int(time[1])*60+int(time[2])
     end=int(time[3])*60+int(time[4])
@@ -76,19 +80,20 @@ for i,h in enumerate(headings):
             refs=list(dict.fromkeys(refs+[21]))
         prompt=style+'\n'+daniel+'\n'+wife+'\n'+investigator+'\n'+entity+'\n'+farm+'\nCONTINUITY STATE: '+state+'\nLIGHTING: '+light+'\nEXACT SHOT TO CREATE: '+description+'\nFreeze one clear state from the description. Camera movement and all sound are added later; do not illustrate audio as symbols. Do not add any character not explicitly in this particular shot. Reference images may contain other characters: copy only the character, farmhouse or vehicle relevant to this shot.'
         shots.append({'id':shot_id,'scene':sid,'cut':c,'voice':voice,'description':description,'source_description':source_description,
-                      'image':f'images/scene_{sid:02d}_cut_{c:02d}_01.png','clip':f'clips/shot_{shot_id:02d}_01.mp4',
+                      'image':f'images/scene_{sid:02d}_cut_{c:02d}_01.png','clip':f'clips/shot_{shot_id:02d}_02.mp4',
                       'reference_shots':refs,'prompt':prompt})
 assert len(scenes)==15 and len(shots)==58
 project={'episode':11,'series':'SCP: FIELD FILES','scp_number':'1983','title':original.splitlines()[0],
          'subtitle':'최면 속의 목격자','width':1920,'height':1080,'fps':30,'requested_duration_seconds':900,
-         'voices':{'A':{'name':'ko-KR-HyunsuMultilingualNeural','rate':'+5%','pitch':'-16Hz','direction':'기존 중후한 남성, 절제되고 차분한 현재 조사실 서술'},
-                   'B':{'name':'ko-KR-InJoonNeural','rate':'+5%','pitch':'-4Hz','direction':'더 젊고 건조한 중저음 남성, 담담한 제3자 기억 서술'}},
-         'voice':{'A':'ko-KR-HyunsuMultilingualNeural','B':'ko-KR-InJoonNeural','rate':'+5%'},
+         'voices':{'A':{'name':'ko-KR-HyunsuMultilingualNeural','rate':'+10%','pitch':'-16Hz','direction':'전체를 처음의 중후한 남성 음색 하나로 통일한 차분한 제3자 존댓말 해설'}},
+         'voice':{'A':'ko-KR-HyunsuMultilingualNeural','rate':'+10%'},
+         'audio_revision':'02','narration_style':'전체 하십시오체 존댓말, 단일 제3자 나레이터',
          'sentence_gap_seconds':.60,'comma_gap_seconds':.32,'closing_picture_seconds':6,'ending_seconds':15,
-         'duration_policy':'실제 +5% 문장별 낭독을 우선하며 15분 목표를 맞추기 위한 음성 감속·무음 추가·내용 생략을 하지 않습니다.',
+         'duration_policy':'실제 +10% 문장별 존댓말 낭독을 우선하며 목표 시간을 맞추기 위한 음성 감속·무음 추가·내용 생략을 하지 않습니다.',
          'scenes':scenes,'shots':shots,'cut_boundaries':cut_boundaries,'source_sha256':hashlib.sha256(source).hexdigest(),
          'encoding':{'mode':'H.264 VBR 2-Pass','video_kbps':6000,'audio_kbps':192},
-         'exports':{'video':'scp_field_files_ep11_scp1983_01.mp4','thumbnail':'thumbnail_field_files_ep11_scp1983_01.png'}}
+         'exports':{'video':'scp_field_files_ep11_scp1983_02.mp4','thumbnail':'thumbnail_field_files_ep11_scp1983_02.png',
+                    'narration':'narration_02.mp3','audio_mix':'audio_mix_02.mp3','subtitles':'subtitles_02.srt'}}
 (root/'project_01.json').write_text(json.dumps(project,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 (root/'narration_script_01.txt').write_text('\n\n'.join(' '.join(s['text'] for s in scene['sentences']) for scene in scenes)+'\n',encoding='utf-8')
 (root/'narration_delivery_01.txt').write_text('\n\n'.join(f'SCENE {scene["id"]:02d} · VOICE {scene["voice"]}\n'+'\n'.join(s['spoken'] for s in scene['sentences']) for scene in scenes)+'\n',encoding='utf-8')

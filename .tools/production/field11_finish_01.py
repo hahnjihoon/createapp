@@ -57,7 +57,7 @@ if stage=='prepare':
     srt=[]
     events=[]
     units=[]
-    protected={'그것은 심장이었다.','하나가 아니었다.','최면이 끝났다.'}
+    protected={'그것은 심장이었습니다.','하나가 아니었습니다.','최면이 끝났습니다.'}
     for shot in p['shots']:
         owned=[(number,cue) for number,cue in enumerate(cues,1) if shot['start']<=(cue['start']+cue['end'])/2<shot['end']]
         cursor=0
@@ -85,9 +85,17 @@ if stage=='prepare':
             for text in texts[:-1]:
                 word_count+=len(text.split())
                 boundaries.append(word_count)
+            clause_boundaries=[]
+            word_count=0
+            for (_,source),clean in zip(selected,texts):
+                for mark in re.finditer(',',source['text']):
+                    prefix=' '.join(re.sub(r'[^0-9A-Za-z가-힣\s]','',source['text'][:mark.start()]).split())
+                    clause_boundaries.append(word_count+len(prefix.split()))
+                word_count+=len(clean.split())
             units.append({'text':' '.join(texts),'scene':first['scene'],'shot':shot['id'],'shot_end':shot['end'],
                           'start':max(first['start'],shot['start']),'end':min(selected[-1][1]['end'],shot['end']),
                           'source_sentence_ids':[number for number,cue in selected],'sentence_word_boundaries':boundaries,
+                          'clause_word_boundaries':clause_boundaries,
                           'protected':first['text'] in protected})
             cursor+=len(selected)
     assert sorted(number for unit in units for number in unit['source_sentence_ids'])==list(range(1,len(cues)+1))
@@ -113,6 +121,8 @@ if stage=='prepare':
                 score=abs(lw-rw)
                 if boundary in cue['sentence_word_boundaries']:
                     score-=10000
+                elif boundary in cue['clause_word_boundaries']:
+                    score-=2000
                 elif tail.endswith(('고','며','거나','더니','아서','어서','하자','지만','때','동안')):
                     score-=450
                 elif tail.endswith(('은','는','을','를','었다','했다','됐다','않았다','뒤','때까지','하자','지만','무렵','순간','동안')):
@@ -161,7 +171,7 @@ Style: Subtitle,Malgun Gothic,48,&H00FFFFFF,&H00FFFFFF,&H00040404,&H80000000,-1,
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 '''
     (cache/'captions_01.ass').write_text(ass+'\n'.join(events)+'\n',encoding='utf-8')
-    (exports/'subtitles_01.srt').write_text('\n'.join(srt),encoding='utf-8')
+    (exports/p['exports'].get('subtitles','subtitles_01.srt')).write_text('\n'.join(srt),encoding='utf-8')
     (cache/'caption_layout_01.json').write_text(json.dumps(layout,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     (cache/'caption_units_01.json').write_text(json.dumps(units,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     p['subtitle_policy']='화면 자막은 문장부호를 제거하고 같은 컷 안의 의미 단위로 묶어 표시합니다. 쉼표·마침표는 나레이션 원고와 녹음 호흡에만 사용합니다.'
@@ -221,7 +231,7 @@ if stage=='sound':
     reveal=next(s['start'] for s in p['shots'] if s['id']==41)
     reveal_end=next(s['end'] for s in p['scenes'] if s['id']==11)
     music[round(reveal*sr):round(reveal_end*sr)]*=.28
-    for needle,kind,number,interval in [('그때, 벽 너머에서 발소리가 들렸다.','wood_steps',4,.70),('한밤중, 자갈을 밟는 소리가 침실 창문 앞에서 멈췄다.','gravel_steps',3,.62),('잠시 뒤, 그 옆으로 또 하나가 걸어 나왔다.','far_steps',2,.78)]:
+    for needle,kind,number,interval in [('그때, 벽 너머에서 발소리가 들렸습니다.','wood_steps',4,.70),('한밤중, 자갈을 밟는 소리가 침실 창문 앞에서 멈췄습니다.','gravel_steps',3,.62),('잠시 뒤, 그 옆으로 또 하나가 걸어 나왔습니다.','far_steps',2,.78)]:
         cue=next(c for c in cues if c['text']==needle)
         when=cue['start']+.25
         for step in range(number):
@@ -234,10 +244,10 @@ if stage=='sound':
             a=round((when+step*interval)*sr)
             effects[a:a+length]+=samples[:,None]
         sound_events.append({'type':kind,'start':when,'count':number})
-    for needle in ('그것은 심장이었다.','하나가 아니었다.'):
+    for needle in ('그것은 심장이었습니다.','하나가 아니었습니다.'):
         cue=next(c for c in cues if c['text']==needle)
         music[max(0,round((cue['start']-.5)*sr)):round((cue['end']+1)*sr)]*=.12
-    cue=next(c for c in cues if c['text']=='의자가 유리 탁자에 부딪혔다.')
+    cue=next(c for c in cues if c['text']=='의자가 유리 탁자에 부딪혔습니다.')
     when=cue['end']+.05
     length=round(.9*sr)
     t=np.arange(length,dtype=np.float32)/sr
@@ -246,7 +256,7 @@ if stage=='sound':
     a=round(when*sr)
     effects[a:a+length]+=crash[:,None]
     sound_events.append({'type':'glass_break','start':when})
-    cue=next(c for c in cues if c['text']=='충격이 왔다.')
+    cue=next(c for c in cues if c['text']=='충격이 왔습니다.')
     when=cue['end']+.035
     length=round(.43*sr)
     t=np.arange(length,dtype=np.float32)/sr
@@ -256,7 +266,7 @@ if stage=='sound':
     music[a:a+round(2.2*sr)]*=.12
     effects[a+length:a+round(2.2*sr)]*=.16
     sound_events.append({'type':'vehicle_impact','start':when})
-    arrival=next(c for c in cues if c['text']=='얼마나 시간이 흘렀는지는 알 수 없었다.')['start']
+    arrival=next(c for c in cues if c['text']=='얼마나 시간이 흘렀는지는 알 수 없었습니다.')['start']
     end=next(scene['end'] for scene in p['scenes'] if scene['id']==14)
     a,b=round(arrival*sr),round(end*sr)
     t=np.arange(b-a,dtype=np.float32)/sr
@@ -264,7 +274,7 @@ if stage=='sound':
     siren=np.sin(2*np.pi*phase)*.006*np.minimum(t/7,1)*np.minimum((len(t)/sr-t)/1.4,1)
     effects[a:b]+=siren[:,None]
     sound_events.append({'type':'distant_siren','start':arrival,'end':end})
-    phone=next(c for c in cues if c['text']=='차주에게 전화를 걸자, 차 안에 놓인 휴대전화가 진동했다.')
+    phone=next(c for c in cues if c['text']=='차주에게 전화를 걸자, 차 안에 놓인 휴대전화가 진동했습니다.')
     a=round(phone['parts'][-1]['start']*sr)
     length=round(1.35*sr)
     t=np.arange(length,dtype=np.float32)/sr
@@ -298,9 +308,9 @@ if stage=='sound':
             stream.setsampwidth(2)
             stream.setframerate(sr)
             stream.writeframes((np.clip(track,-.999,.999)*32767).astype('<i2').tobytes())
-    subprocess.run([ff,'-nostdin','-y','-v','error','-i',str(root/'audio/mix_01.wav'),'-c:a','libmp3lame','-b:a','192k',str(exports/'audio_mix_01.mp3')],check=True)
+    subprocess.run([ff,'-nostdin','-y','-v','error','-i',str(root/'audio/mix_01.wav'),'-c:a','libmp3lame','-b:a','192k',str(exports/p['exports'].get('audio_mix','audio_mix_01.mp3'))],check=True)
     (cache/'sound_events_01.json').write_text(json.dumps({'events':sound_events,'peak':peak,'gain':gain,'dialogue_tracks':0,'voice_models':p['voices'],'voice_speed_processing':1.0,'closing_quiet_start':closing_start/sr},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    print('FIELD FILES 11화 절제된 현장음과 두 나레이터를 혼합하는 단계 :: ',len(sound_events),gain,flush=True)
+    print('FIELD FILES 11화 절제된 현장음과 단일 나레이터를 혼합하는 단계 :: ',len(sound_events),gain,flush=True)
 
 if stage=='clips':
     requested={int(v) for v in sys.argv[2:]} if len(sys.argv)>2 else set(range(1,60))
@@ -395,8 +405,10 @@ if stage=='verify':
     info=subprocess.run([ff,'-nostdin','-hide_banner','-i',str(video)],capture_output=True).stderr.decode('utf-8',errors='replace')
     assert '1920x1080' in info and '30 fps' in info and 'Video: h264' in info and 'Audio: aac' in info
     assert len(p['shots'])==58 and len(cues)==181
-    assert p['voices']['A']['name']!=p['voices']['B']['name']
-    assert all(voice['rate']=='+5%' for voice in p['voices'].values())
+    assert len(p['voices'])==1 and p['voices']['A']['name']=='ko-KR-HyunsuMultilingualNeural'
+    assert all(voice['rate']=='+10%' for voice in p['voices'].values())
+    assert all(sentence['text'].endswith('습니다.') for scene in p['scenes'] for sentence in scene['sentences'])
+    assert {scene['voice'] for scene in p['scenes']}=={'A'}
     assert timing['speed_processing']==1.0 and timing['sentence_count']==181
     assert hashlib.sha256((root/'source_script_01.txt').read_bytes()).hexdigest()==p['source_sha256']
     hashes=[hashlib.sha256((root/shot['image']).read_bytes()).hexdigest() for shot in p['shots']]
@@ -410,9 +422,9 @@ if stage=='verify':
     assert sorted(n for row in captions for n in row['source_sentence_ids'])==list(range(1,182))
     assert all(len(row['rows'])<=2 for row in captions)
     assert all(next(s['start'] for s in p['shots'] if s['id']==row['shot'])<=row['start']<row['end']<=next(s['end'] for s in p['shots'] if s['id']==row['shot']) for row in captions)
-    first_b=next(cue for cue in cues if cue['scene']==3)
-    last_a=next(cue for cue in reversed(cues) if cue['scene']==2)
-    assert first_b['start']-last_a['end']>=.75
+    memory_start=next(cue for cue in cues if cue['scene']==3)
+    intro_end=next(cue for cue in reversed(cues) if cue['scene']==2)
+    assert memory_start['start']-intro_end['end']>=.75
     assert body-cues[-1]['end']>=6
     plan=p['shots']+[{'id':59,'start_frame':timing['body_frames'],'frames':450}]
     indexes=[]
@@ -435,18 +447,23 @@ if stage=='verify':
     record={'episode':11,'series':'SCP: FIELD FILES','scp_number':'1983','duration_seconds':duration,'requested_duration_seconds':900,
             'duration_policy':p['duration_policy'],'video_bytes':video.stat().st_size,'resolution':[W,H],'fps':fps,'video_codec':'H.264','audio_codec':'AAC','encoding':'VBR 2-Pass',
             'story_scene_count':15,'ending_scene':16,'story_images':58,'narration_sentences':181,'comma_pauses':105,
-            'voices':p['voices'],'voice_speed_processing':1.0,'a_to_b_transition_gap':first_b['start']-last_a['end'],
-            'interview_wide_seconds':7,'all_interview_visuals_seconds':rooms,'closing_quiet_seconds':body-cues[-1]['end'],'ending_seconds':15,
+            'voices':p['voices'],'voice_speed_processing':1.0,'hypnosis_transition_gap':memory_start['start']-intro_end['end'],
+            'narration_style':p['narration_style'],'narrator_count':1,'audio_revision':p['audio_revision'],
+            'interview_wide_seconds':next(s['end']-s['start'] for s in p['shots'] if s['id']==2),'all_interview_visuals_seconds':rooms,'closing_quiet_seconds':body-cues[-1]['end'],'ending_seconds':15,
             'source_sha256':p['source_sha256'],'source_preserved':True,'full_audio_video_decode':True,'burned_in_korean_captions':True,
             'encoded_review_frames':len(indexes),'source_images_individually_reviewed':False,'encoded_cuts_individually_reviewed':False,'direct_audio_listening':False,
             'subtitle_units':len(captions),'subtitle_punctuation_removed':True,'subtitle_policy':p['subtitle_policy'],'encoder':p['encoding'].get('encoder'),
             'audio_review_method':'문장별 TTS 단어 경계와 파형, 지정 쉼표 무음, Whisper 인식 대조. 직접 청취 검수는 수행하지 못함.'}
     (root/'production_record_01.json').write_text(json.dumps(record,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    print('FIELD FILES 11화 두 음색·호흡·영상 오류와 개별 검수 프레임을 확인하는 단계 :: ',len(indexes),video.stat().st_size,flush=True)
+    print('FIELD FILES 11화 단일 음색·존댓말·호흡·영상 오류와 개별 검수 프레임을 확인하는 단계 :: ',len(indexes),video.stat().st_size,flush=True)
 
 if stage=='publish':
     title=html.escape(p['title'])
     thumb=p['exports']['thumbnail']
+    narration=p['exports'].get('narration','narration_01.mp3')
+    audio_mix=p['exports'].get('audio_mix','audio_mix_01.mp3')
+    subtitles=p['exports'].get('subtitles','subtitles_01.srt')
+    interview_wide=next(s['end']-s['start'] for s in p['shots'] if s['id']==2)
     seconds=round(duration)
     size=video.stat().st_size/1000000
     page=f'''<!doctype html>
@@ -454,9 +471,9 @@ if stage=='publish':
 <style>body{{margin:0;background:#101416;color:#e9e9e4;font:16px/1.8 "Malgun Gothic",sans-serif}}main{{max-width:1200px;margin:auto;padding:28px}}h1{{font-size:28px;line-height:1.5}}video,img.cover{{display:block;width:100%;height:auto;margin:24px 0}}nav{{display:flex;gap:20px;flex-wrap:wrap}}a{{color:#c6dae1}}.meta{{color:#b7c3c7}}</style></head>
 <body><main><h1>{title}</h1><p class="meta">{seconds//60}분 {seconds%60:02d}초 · 1920×1080 · 16:9 · 30FPS · H.264/AAC · {size:.2f} MB</p>
 <video controls playsinline preload="metadata" poster="{thumb}" src="{video.name}"></video>
-<nav><a href="{video.name}" download>최종 영상 MP4</a><a href="{thumb}" download>가로 썸네일 PNG</a><a href="subtitles_01.srt" download>자막 SRT</a><a href="narration_01.mp3">나레이션</a><a href="audio_mix_01.mp3">전체 음향</a></nav>
-<p>도입·마무리는 기존의 중후한 남성 음성 A, 최면 속 사건은 별도의 젊고 건조한 남성 음성 B를 사용했습니다. 두 음성 모두 TTS 기본 속도 대비 +5%이며, 합성 후 속도를 변경하지 않았습니다. 원문 181문장을 유지했습니다.</p>
-<p>초반 조사실 전경은 7초입니다. 도입을 농가와 검은 현관으로 연결하고, 최면 속 사건 화면에 비중을 두었습니다. 지정된 마지막 6초 정적과 15초 고정 엔딩을 포함했습니다.</p>
+<nav><a href="{video.name}" download>최종 영상 MP4</a><a href="{thumb}" download>가로 썸네일 PNG</a><a href="{subtitles}" download>자막 SRT</a><a href="{narration}">나레이션</a><a href="{audio_mix}">전체 음향</a></nav>
+<p>전체 181문장을 ‘~했습니다’ 형태의 존댓말로 다듬고, 처음의 중후한 남성 음색 하나로 통일했습니다. 나레이션은 Microsoft Edge TTS의 ko-KR-HyunsuMultilingualNeural, 기본 속도 대비 +10%, 피치 -16Hz로 새로 합성했습니다. 합성 후 속도는 변경하지 않았습니다. 제공 원문은 그대로 보관했습니다.</p>
+<p>초반 조사실 전경은 {interview_wide:.1f}초입니다. 도입을 농가와 검은 현관으로 연결하고, 최면 속 사건 화면에 비중을 두었습니다. 지정된 마지막 6초 정적과 15초 고정 엔딩을 포함했습니다.</p>
 <p>화면 자막은 쉼표·마침표 없이 {p['subtitle_units']}개의 의미 단위로 표시합니다. 문장부호는 낭독 원고의 호흡에만 사용했습니다. 썸네일은 내장 image_gen으로 제작한 인물·검은 손·대각선 헤드라이트 구도에 큰 두 줄 문구를 배치했습니다.</p>
 <a href="{thumb}"><img class="cover" src="{thumb}" alt="최면 속의 목격자 SCP-1983 가로 썸네일"></a>
 <nav><a href="../source_script_01.txt">제공 원문</a><a href="../narration_script_01.txt">낭독 원고</a><a href="../narration_delivery_01.txt">음성 구분 원고</a><a href="../prompts/generation_manifest_01.json">실제 이미지 생성 프롬프트</a><a href="../timeline_01.json">타임라인</a><a href="../production_record_01.json">제작 기록</a><a href="../credits_01.txt">출처·라이선스</a><a href="../images/gallery_01.html">본편 이미지</a></nav>
@@ -474,8 +491,8 @@ https://creativecommons.org/licenses/by-sa/3.0/
 본 영상의 SCP 세계관 파생 요소는 동일 라이선스로 제공합니다.
 본편은 제공된 목격자 대본을 각색한 작품입니다.
 장면 이미지·엔딩·썸네일 배경: 내장 image_gen
-나레이션 A: Microsoft Edge TTS / ko-KR-HyunsuMultilingualNeural / +5% / -16Hz
-나레이션 B: Microsoft Edge TTS / ko-KR-InJoonNeural / +5% / -4Hz
+나레이션: Microsoft Edge TTS / ko-KR-HyunsuMultilingualNeural / +10% / -16Hz / 전 구간 단일 음색
+발화 문체: 제3자 존댓말 해설
 음성 합성 후 속도 보정: 없음
 환경음·견인차 엔진·발소리·유리·충돌·사이렌·낮은 배경음: 자체 합성
 자막·편집·썸네일 문구: 자체 제작
