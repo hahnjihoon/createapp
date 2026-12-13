@@ -3,3 +3,4 @@ faster-whisper==1.2.1
 imageio-ffmpeg==0.8.1
 numpy==2.4.6
 Pillow==13.0.0
+soundfile==0.14.0

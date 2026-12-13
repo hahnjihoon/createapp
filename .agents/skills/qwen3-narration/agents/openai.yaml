@@ -1,0 +1,3 @@
+interface:
+  display_name: "Qwen3 한국어 음성 합성"
+  short_description: "로컬 Qwen3 TTS로 한국어 나레이션과 고정 음색 대사를 합성합니다"
