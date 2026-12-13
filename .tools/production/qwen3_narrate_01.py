@@ -20,6 +20,9 @@ parser.add_argument('--local-only', action='store_true')
 parser.add_argument('--device', choices=['auto', 'cpu', 'cuda'], default='auto')
 parser.add_argument('--max-new-tokens', type=int, default=2048)
 parser.add_argument('--seed', type=int, default=35)
+parser.add_argument('--non-streaming', action='store_true')
+parser.add_argument('--temperature', type=float)
+parser.add_argument('--subtalker-temperature', type=float)
 parser.add_argument('--voice-description', default='A native Korean man around sixty years old, with an audibly mature, ordinary low-mid male voice, a little age-related vocal grain, and steady natural breath. Give a quiet, matter-of-fact explanation to an adult listener, like a senior researcher describing events calmly. Use a measured, slightly slow pace with smooth connected Korean phrasing and short natural breaths. Keep natural but restrained pitch movement, even volume, and only modest emphasis. Finish polite Korean sentence endings fully and plainly. Maintain one speaker throughout. Avoid dramatic storytelling, suspenseful emphasis, theatrical character acting, an announcer cadence, exaggerated breathiness, an artificial growl, or artificial bass. Do not drag syllables or add long silences.')
 options = parser.parse_args()
 
@@ -72,6 +75,17 @@ model = Qwen3TTSModel.from_pretrained(
     local_files_only=options.local_only,
 )
 print('Qwen3 한국어 나레이션을 합성하는 단계 :: ', len(text), flush=True)
+generation_settings = {}
+if options.non_streaming:
+    generation_settings['non_streaming_mode'] = True
+if options.temperature is not None:
+    if not 0 < options.temperature <= 2:
+        raise ValueError('합성 온도는 0보다 크고 2 이하여야 합니다.')
+    generation_settings['temperature'] = options.temperature
+if options.subtalker_temperature is not None:
+    if not 0 < options.subtalker_temperature <= 2:
+        raise ValueError('음향 합성 온도는 0보다 크고 2 이하여야 합니다.')
+    generation_settings['subtalker_temperature'] = options.subtalker_temperature
 with torch.inference_mode():
     if options.reference_audio:
         wavs, rate = model.generate_voice_clone(
@@ -79,11 +93,13 @@ with torch.inference_mode():
             ref_audio=str(options.reference_audio.resolve()),
             ref_text=options.reference_text.read_text(encoding='utf-8-sig').strip(),
             max_new_tokens=options.max_new_tokens,
+            **generation_settings,
         )
     else:
         wavs, rate = model.generate_voice_design(
             text=text, language='Korean', instruct=options.voice_description,
             max_new_tokens=options.max_new_tokens,
+            **generation_settings,
         )
 samples = np.asarray(wavs[0], dtype=np.float32)
 if samples.ndim != 1 or not len(samples) or not np.isfinite(samples).all():
@@ -111,6 +127,7 @@ record = {
     'peak': float(np.max(np.abs(samples))),
     'output': str(output), 'raw_wave': str(wave_path),
     'post_synthesis_speed_change': False, 'direct_audio_listening': False,
+    'generation_settings': generation_settings,
 }
 (work / 'generation.json').write_text(json.dumps(record, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 print('Qwen3 MP3를 저장하는 단계 :: ', output, round(record['duration_seconds'], 2), flush=True)
