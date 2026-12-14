@@ -1,0 +1,34 @@
+[
+  {
+    "id": "38_01",
+    "episode": 38,
+    "generator": "built-in image_gen",
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a271b3-b9d2-7eb0-957c-11907d93832b\\exec-e6c5bfe3-7c4c-4722-87ab-ba42d5f91de3.png",
+    "selected_image": "images/shot_01_01.png",
+    "prompt": "Use case: photorealistic-natural. Asset type: a single cinematic still for an Instagram SCP documentary, portrait 9:16. SCP-348 is a modest white glazed ceramic soup bowl, 20cm wide, patterned with small pale sky-blue flowers. It stands on a simple walnut tabletop in a quiet Foundation observation room, filled with warm homemade clear chicken-and-noodle soup and delicate steam. A normal metal spoon lies beside it. The bowl and full rim are entirely visible, in the upper-middle central safe region; generous empty dark floor or table in the lower forty percent. Soft warm light on the soup contrasts with cool blue-gray surroundings. Three quarter close view, genuine ceramic and soup texture, restrained serious mood, no horror monster, no human, no hands, no ghosts, no captions or logos. No new decorations, no tea cup handles, no lid. Main object within x160-810 y450-1000 for 1080x1920 output, no important object below y1150. A physical photographic documentary frame, one coherent scene, not a collage."
+  },
+  {
+    "id": "38_02v2",
+    "episode": 38,
+    "generator": "built-in image_gen",
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a271b3-b9d2-7eb0-957c-11907d93832b\\exec-a8cba073-3e53-4bd6-a0c3-0c1775e1044d.png",
+    "selected_image": "images/shot_02_02.png",
+    "prompt": "Use case: precise-object-edit. Input image 1 is the edit target. Preserve the exact same young girl, gray sweater, navy trousers, sneakers, face, spoon grip, full natural seated anatomy, bowl with pale blue flowers, round walnut table, chair and room. Only change framing: the camera must be MUCH FARTHER BACK. The full girl from head to BOTH complete sneakers plus the bowl and chair should appear about 35 percent smaller and be grouped in the UPPER CENTRAL PART of the portrait image. The girl's full head-to-shoes bounds should be approximately x350-700,y330-880 for 1080x1920 output. Both intact shoes must be ABOVE y980. Leave the entire bottom forty percent as empty floor with no body or chair cropped out. No body part or limb is cut, stretched, duplicated or drawn in. Keep natural pelvis, thighs, knees, both lower legs and feet, five fingered hands. One full-frame 9:16 realistic documentary photo, not a cropped close-up, not a collage, no text."
+  },
+  {
+    "id": "38_03",
+    "episode": 38,
+    "generator": "built-in image_gen",
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a271b3-b9d2-7eb0-957c-11907d93832b\\exec-48dd68be-62e2-4af6-bfb3-b5a6f1ece94c.png",
+    "selected_image": "images/shot_03_01.png",
+    "prompt": "Use case: precise-object-edit. Input image 1 is the edit target and exact reference for the white ceramic bowl with pale blue flowers, spoon and walnut table. The soup has been completely eaten. Show a closer, slightly higher looking-down view into the EMPTY same bowl, revealing one short Korean message integrated into the inside-bottom ceramic glaze: '사랑해'. Spell exactly those three Korean syllables, clean and clearly legible in dark blue, not on a separate paper or floating overlay. The entire bowl rim and the whole three-syllable message must be visible. Preserve the blue flowers and the same gentle warm tabletop light and cool dark room. The bowl and message occupy the central upper-middle safe rectangle x180-800, y420-1000 in a 1080x1920 portrait composition; lower 40 percent is quiet dark table. No soup, no food, no child, no person, no hands, no spirit, no added words or letter decorations. One photograph of an ordinary empty physical ceramic bowl with a mysterious ceramic inscription."
+  },
+  {
+    "id": "38_thumb_v2",
+    "episode": 38,
+    "generator": "built-in image_gen",
+    "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a271b3-b9d2-7eb0-957c-11907d93832b\\exec-19385d5d-a2b5-4410-a113-e0efff1ddcf5.png",
+    "selected_image": "images/thumbnail_generated_02.png",
+    "prompt": "Use case: precise-object-edit. Input image 1 is the edit target. The existing thumbnail looks good but its main design and typography are TOO LARGE and too close to the frame edges. Recompose ONLY THE LAYOUT while preserving the exact white blue-flower ceramic bowl, physical glaze message 사랑해, child in the distant background, warm diagonal light, every exact word, typography colors, asymmetric diagonal design and dimensional black outlines/shadows. Portrait 9:16 output. Exact text remains: EP38; SCP-348; 빈 그릇에; 사랑해가 남았다. CRITICAL: the ENTIRE DESIGNED SUBJECT AND ALL TYPE must fit in ONE SMALLER CENTRAL UPPER-MIDDLE BLOCK. Put the small EP and SCP header inside x180-800,y340-420. The entire main subject, face or paper woman including full shoes, or complete bowl/glasses/candy, stays between y460 and790 with generous margins. Put the first Korean phrase between y830 and920 and the second larger yellow phrase between y990 and1110, with staggered diagonal placement and strong size contrast. Every last pixel of every letter outline and shadow is inside x150-830,y330-1150 for a 1080x1920 layout. REDUCE THE WHOLE CONTENT GROUP BY ABOUT 25-30 PERCENT if necessary. No main face above y400. Absolutely NO LETTERS, face, feet, bowl, glasses or other important object in the entire lower forty percent y1220-1920. That lower part contains ONLY empty dark photographic table or floor extending the scene naturally. Do not add bars or panels, do not crop any letter, shoe, face or main object. Do not enlarge the image to fill the frame again. Preserve the same dynamic typography design and legible exact Hangul; do not flatten it into an equal-sized central stack. This is a composition and safety-margin correction, not a redesign."
+  }
+]

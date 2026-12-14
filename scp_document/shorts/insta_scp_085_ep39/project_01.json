@@ -1,0 +1,234 @@
+{
+  "episode": 39,
+  "scp": "085",
+  "spoken_number": "공팔오",
+  "korean_title": "손으로 그린 캐시",
+  "english_title": "Hand-drawn Cassy",
+  "class": "SAFE",
+  "author": "FritzWillie",
+  "subtitle": "종이를 건너도 닿지 못하는 곳",
+  "thumbnail_lines": [
+    "그림 속 여자가",
+    "종이를 건넜다"
+  ],
+  "description": "종이에 그려진 여성이 스스로 움직이고, 다른 그림으로 건너갑니다.\n그녀가 옮겨 갈 수 있는 세계와 끝내 벗어날 수 없는 경계를 따라갑니다.",
+  "scenes": [
+    {
+      "id": 1,
+      "title": "종이 속의 캐시",
+      "visual": "실제 나무 책상 위 흰 스케치북을 비스듬히 내려다봅니다. 종이에만 존재하는 흑백 선화의 젊은 성인 여성이 포니테일과 단정한 여름 원피스를 착용하고 서 있습니다. 그림의 양손과 다리와 발을 정상적으로 그립니다."
+    },
+    {
+      "id": 2,
+      "title": "다른 그림으로",
+      "visual": "두 장의 종이가 틈 없이 맞닿아 있습니다. 왼쪽은 흑백 선화이며 오른쪽은 수채화 정원입니다. 같은 캐시 한 명이 오른쪽 종이에 있고 자신의 모습도 수채화로 바뀌었습니다. 그녀가 든 찻잔도 종이 위에 그려진 물건입니다."
+    },
+    {
+      "id": 3,
+      "title": "혼자 남는 그림",
+      "visual": "같은 종이 속 캐시가 그려진 벤치에 앉아 있습니다. 옆에는 다른 사람을 묘사한 정지된 밑그림만 있고 생기를 주지 않습니다. 두 인물 모두 실물이 아닌 평면 그림이며 캐시의 골반과 다리와 발은 자연스럽습니다."
+    }
+  ],
+  "adaptation": "캐시의 구체적인 얼굴과 원피스, 정원과 벤치는 연출입니다. 캐시는 실물 크기의 삼차원 여성이 아니라 종이 위의 평면 그림이며, 다른 인물이나 동물 그림을 살아나게 하지 않습니다.",
+  "series": "Instagram alternate episodes",
+  "title": "EP39 SCP 기밀 다큐멘터리 | SCP-085 Hand-drawn Cassy 손으로 그린 캐시",
+  "folder": "insta_scp_085_ep39",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "requested_duration_seconds": 60,
+  "ending_seconds": 4,
+  "subtitle_font_size": 84,
+  "safe_area": [
+    100,
+    300,
+    880,
+    1220
+  ],
+  "opening_target_seconds": 3,
+  "opening_timing_policy": "약 3초를 기준으로 짧고 강하게 시작하되 5초가 되더라도 실제 문장과 호흡 경계에서 자연스럽게 전환합니다. 발화 중간을 자르거나 속도를 바꾸지 않습니다.",
+  "opening_format": "결과 한 컷과 한 문장으로 시작하고 SCP 소개와 원인 및 결과를 거쳐 같은 장면의 의미를 회수합니다",
+  "utterances": [
+    {
+      "id": 1,
+      "scene": 0,
+      "image_id": 2,
+      "text": "그림 속 여성이, 종이를 건넜습니다.",
+      "spoken": "그림 속 여성이, 종이를 건넜습니다.",
+      "caption_chunks": [
+        "그림 속 여성이",
+        "종이를 건넜습니다"
+      ]
+    },
+    {
+      "id": 2,
+      "scene": 1,
+      "image_id": 1,
+      "text": "SCP-085, 손으로 그린 캐시입니다.",
+      "spoken": "에스씨피 공팔오, 손으로 그린 캐시입니다.",
+      "caption_chunks": [
+        "SCP085",
+        "손으로 그린 캐시입니다"
+      ]
+    },
+    {
+      "id": 3,
+      "scene": 1,
+      "image_id": 1,
+      "text": "그녀는 생각하고 감정을 느끼지만, 목소리를 들려줄 수는 없습니다.",
+      "spoken": "그녀는 생각하고 감정을 느끼지만, 목소리를 들려줄 수는 없습니다.",
+      "caption_chunks": [
+        "그녀는 생각하고",
+        "감정을 느끼지만",
+        "목소리를 들려줄 수는 없습니다"
+      ]
+    },
+    {
+      "id": 4,
+      "scene": 1,
+      "image_id": 1,
+      "text": "대신 종이에 글을 쓰거나, 손짓으로 연구원과 대화합니다.",
+      "spoken": "대신 종이에 글을 쓰거나, 손짓으로 연구원과 대화합니다.",
+      "caption_chunks": [
+        "대신 종이에 글을 쓰거나",
+        "손짓으로",
+        "연구원과 대화합니다"
+      ]
+    },
+    {
+      "id": 5,
+      "scene": 2,
+      "image_id": 2,
+      "text": "같은 종이에 컵을 그려 주면, 캐시는 그 컵을 집어 듭니다.",
+      "spoken": "같은 종이에 컵을 그려 주면, 캐시는 그 컵을 집어 듭니다.",
+      "caption_chunks": [
+        "같은 종이에",
+        "컵을 그려 주면",
+        "캐시는 그 컵을 집어 듭니다"
+      ]
+    },
+    {
+      "id": 6,
+      "scene": 2,
+      "image_id": 2,
+      "text": "그려진 옷을 입고, 그림 속 자동차도 운전합니다.",
+      "spoken": "그려진 옷을 입고, 그림 속 자동차도 운전합니다.",
+      "caption_chunks": [
+        "그려진 옷을 입고",
+        "그림 속 자동차도 운전합니다"
+      ]
+    },
+    {
+      "id": 7,
+      "scene": 2,
+      "image_id": 2,
+      "text": "다른 그림을 바짝 맞대면, 그쪽으로 건너갈 수도 있습니다.",
+      "spoken": "다른 그림을 바짝 맞대면, 그쪽으로 건너갈 수도 있습니다.",
+      "caption_chunks": [
+        "다른 그림을",
+        "바짝 맞대면",
+        "그쪽으로 건너갈 수도 있습니다"
+      ]
+    },
+    {
+      "id": 8,
+      "scene": 2,
+      "image_id": 2,
+      "text": "수채화로 옮겨 가면, 자신의 모습도 수채화처럼 바뀝니다.",
+      "spoken": "수채화로 옮겨 가면, 자신의 모습도 수채화처럼 바뀝니다.",
+      "caption_chunks": [
+        "수채화로 옮겨 가면",
+        "자신의 모습도",
+        "수채화처럼 바뀝니다"
+      ]
+    },
+    {
+      "id": 9,
+      "scene": 3,
+      "image_id": 3,
+      "text": "재단은 그녀가 있는 종이를, 관찰실 밖으로 반출하지 못하게 했습니다.",
+      "spoken": "재단은 그녀가 있는 종이를, 관찰실 밖으로 반출하지 못하게 했습니다.",
+      "caption_chunks": [
+        "재단은 그녀가 있는 종이를",
+        "관찰실 밖으로",
+        "반출하지 못하게 했습니다"
+      ]
+    },
+    {
+      "id": 10,
+      "scene": 3,
+      "image_id": 3,
+      "text": "하지만 종이나 캔버스 밖으로, 나올 수는 없습니다.",
+      "spoken": "하지만 종이나 캔버스 밖으로, 나올 수는 없습니다.",
+      "caption_chunks": [
+        "하지만 종이나",
+        "캔버스 밖으로",
+        "나올 수는 없습니다"
+      ]
+    },
+    {
+      "id": 11,
+      "scene": 3,
+      "image_id": 3,
+      "text": "사람을 더 그려 줘도, 그 사람까지 살아나지는 않습니다.",
+      "spoken": "사람을 더 그려 줘도, 그 사람까지 살아나지는 않습니다.",
+      "caption_chunks": [
+        "사람을 더 그려 줘도",
+        "그 사람까지",
+        "살아나지는 않습니다"
+      ]
+    },
+    {
+      "id": 12,
+      "scene": 3,
+      "image_id": 3,
+      "text": "캐시는 자신이 그림이라는 사실을 알고 있습니다.",
+      "spoken": "캐시는 자신이 그림이라는 사실을 알고 있습니다.",
+      "caption_chunks": [
+        "캐시는 자신이",
+        "그림이라는 사실을",
+        "알고 있습니다"
+      ]
+    },
+    {
+      "id": 13,
+      "scene": 3,
+      "image_id": 2,
+      "text": "그녀가 건너간 곳도, 결국 다른 한 장의 종이였습니다.",
+      "spoken": "그녀가 건너간 곳도, 결국 다른 한 장의 종이였습니다.",
+      "caption_chunks": [
+        "그녀가 건너간 곳도",
+        "결국 다른 한 장의",
+        "종이였습니다"
+      ]
+    }
+  ],
+  "reference_sha256": "d309b0df1b807f6234378e5ac13c88f74a2622c80ae8e96b58dd1a3a4ae1ee9e",
+  "synthesis_settings": {
+    "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "language": "Korean",
+    "seed": 40531,
+    "max_new_tokens": 2048,
+    "device": "cuda",
+    "dtype": "bfloat16",
+    "attention": "sdpa",
+    "generation_settings": {},
+    "full_script_per_episode_in_one_call": true,
+    "post_synthesis_speed_change": false,
+    "reference_audio": "reference_01.wav",
+    "reference_text": "reference_01.txt",
+    "origin": "User approved EP41 SCP871 VoiceDesign raw audio on 2026-12-14",
+    "original_approved_wave_sha256": "0ac935e5e6489a580252e7ce18e0634f34e7f08b1b96849589e11070e8fc8d0f",
+    "reference_sha256": "d309b0df1b807f6234378e5ac13c88f74a2622c80ae8e96b58dd1a3a4ae1ee9e",
+    "reference_selection_seconds": [
+      0,
+      12.4
+    ],
+    "reference_boundary": "four complete sentences, ending inside the breath before the next sentence at 12.78 seconds",
+    "approval_quote": "??? ??? ??? ???",
+    "direct_audio_listening": false
+  },
+  "no_auto_open": true,
+  "post_synthesis_speed_change": false,
+  "direct_audio_listening": false
+}

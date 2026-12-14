@@ -1,0 +1,8 @@
+{
+  "id": "41_02v2",
+  "episode": 41,
+  "generator": "built-in image_gen",
+  "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a271b3-b9d2-7eb0-957c-11907d93832b\\exec-05b58e94-ef7e-4396-a8aa-a73422cc8b2e.png",
+  "selected_image": "images/shot_02_02.png",
+  "prompt": "Use case: precise-object-edit. Input image 1 is the edit target. Keep the same TWO inhuman gray bipedal entities, exact same faces, carapace texture, two arms and two legs per entity, the same teal observation room, window and gray door. Only change camera distance and composition. Pull the camera MUCH FARTHER BACK so each complete entity appears about 35 percent smaller and both bodies are in the CENTRAL UPPER-MIDDLE of this 9:16 image. Their complete head-to-feet bounds must be within x230-780,y350-950 for 1080x1920 output, with both grounded feet entirely ABOVE y1000. Leave the bottom forty percent as EMPTY DARK FLOOR, no feet there. Keep all full heads, continuous arms, natural closed fingered hands, both legs and both complete feet uncut and unaltered. No more beings or humans, no text, no blood or injury, no cropping a body. The entities remain calm curious observers. Show much more empty room at the edges and more floor below. Photorealistic documentary image."
+}

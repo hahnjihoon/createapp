@@ -1,0 +1,24 @@
+{
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "language": "Korean",
+  "seed": 40531,
+  "max_new_tokens": 2048,
+  "device": "cuda",
+  "dtype": "bfloat16",
+  "attention": "sdpa",
+  "generation_settings": {},
+  "full_script_per_episode_in_one_call": true,
+  "post_synthesis_speed_change": false,
+  "reference_audio": "reference_01.wav",
+  "reference_text": "reference_01.txt",
+  "origin": "User approved EP41 SCP871 VoiceDesign raw audio on 2026-12-14",
+  "original_approved_wave_sha256": "0ac935e5e6489a580252e7ce18e0634f34e7f08b1b96849589e11070e8fc8d0f",
+  "reference_sha256": "d309b0df1b807f6234378e5ac13c88f74a2622c80ae8e96b58dd1a3a4ae1ee9e",
+  "reference_selection_seconds": [
+    0,
+    12.4
+  ],
+  "reference_boundary": "four complete sentences, ending inside the breath before the next sentence at 12.78 seconds",
+  "approval_quote": "??? ??? ??? ???",
+  "direct_audio_listening": false
+}

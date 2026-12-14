@@ -1,0 +1,223 @@
+{
+  "episode": 41,
+  "scp": "178",
+  "spoken_number": "일칠팔",
+  "korean_title": "3D 안경",
+  "english_title": "3-D Specs",
+  "class": "EUCLID",
+  "author": "91stCataclysm",
+  "subtitle": "빈 방에 있던 관찰자",
+  "thumbnail_lines": [
+    "빈 방인 줄 알았다",
+    "옆에 서 있었다"
+  ],
+  "description": "평범한 종이 안경을 쓰자, 빈 방에서 보이지 않던 존재들이 드러났습니다.\n그들을 발견한 요원이 끝내 손을 뻗지 않은 이유를 따라갑니다.",
+  "scenes": [
+    {
+      "id": 1,
+      "title": "평범한 종이 안경",
+      "visual": "흰색 종이테와 붉은색 및 푸른색 플라스틱 렌즈의 오래된 삼차원 안경이 재단 관찰실 탁자 위에 놓여 있습니다."
+    },
+    {
+      "id": 2,
+      "title": "보이지 않던 존재들",
+      "visual": "안경 착용자의 시점입니다. 텅 빈 줄 알았던 같은 방 안에 큰 두 발 생명체 두 개가 조용히 서 있습니다. 두 존재의 양다리와 발을 전부 보이게 하고 공격이나 피를 넣지 않습니다. 구체적인 생김새는 시각화 각색입니다."
+    },
+    {
+      "id": 3,
+      "title": "카메라가 보는 방",
+      "visual": "원격 관찰 화면에는 같은 방과 종이 안경을 쓴 성인 남성 한 명만 보입니다. 화면에는 생명체가 보이지 않습니다. 남성의 몸과 손과 두 발은 정상적이며 상처를 표현하지 않습니다."
+    }
+  ],
+  "adaptation": "회수 요원이 상호작용을 피하고 안경을 안전하게 회수한 사건과, 관찰 장비가 생명체를 포착하지 못한다는 설정은 원작을 따릅니다. 개체의 구체적인 외모와 방과 관찰 화면은 시각화 각색입니다. 안경을 벗으면 공격이 중단된다고 주장하지 않습니다.",
+  "series": "Instagram alternate episodes",
+  "title": "EP41 SCP 기밀 다큐멘터리 | SCP-178 3-D Specs 3D 안경",
+  "folder": "insta_scp_178_ep41",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "requested_duration_seconds": 60,
+  "ending_seconds": 4,
+  "subtitle_font_size": 84,
+  "safe_area": [
+    100,
+    300,
+    880,
+    1220
+  ],
+  "opening_target_seconds": 3,
+  "opening_timing_policy": "약 3초를 기준으로 짧고 강하게 시작하되 5초가 되더라도 실제 문장과 호흡 경계에서 자연스럽게 전환합니다. 발화 중간을 자르거나 속도를 바꾸지 않습니다.",
+  "opening_format": "결과 한 컷과 한 문장으로 시작하고 SCP 소개와 원인 및 결과를 거쳐 같은 장면의 의미를 회수합니다",
+  "utterances": [
+    {
+      "id": 1,
+      "scene": 0,
+      "image_id": 2,
+      "text": "빈 방에, 괴물이 서 있었습니다.",
+      "spoken": "빈 방에, 괴물이 서 있었습니다.",
+      "caption_chunks": [
+        "빈 방에",
+        "괴물이 서 있었습니다"
+      ]
+    },
+    {
+      "id": 2,
+      "scene": 1,
+      "image_id": 1,
+      "text": "그 모습을 보여 준 것은, 흰색 종이 안경이었습니다.",
+      "spoken": "그 모습을 보여 준 것은, 흰색 종이 안경이었습니다.",
+      "caption_chunks": [
+        "그 모습을 보여 준 것은",
+        "흰색 종이 안경이었습니다"
+      ]
+    },
+    {
+      "id": 3,
+      "scene": 1,
+      "image_id": 1,
+      "text": "SCP-178, 삼차원 안경입니다.",
+      "spoken": "에스씨피 일칠팔, 삼차원 안경입니다.",
+      "caption_chunks": [
+        "SCP178",
+        "삼차원 안경입니다"
+      ]
+    },
+    {
+      "id": 4,
+      "scene": 1,
+      "image_id": 1,
+      "text": "착용자는 평소 보이지 않던, 커다란 두 발 생명체들을 보게 됩니다.",
+      "spoken": "착용자는 평소 보이지 않던, 커다란 두 발 생명체들을 보게 됩니다.",
+      "caption_chunks": [
+        "착용자는 평소 보이지 않던",
+        "커다란 두 발 생명체들을",
+        "보게 됩니다"
+      ]
+    },
+    {
+      "id": 5,
+      "scene": 2,
+      "image_id": 2,
+      "text": "그들은 대체로 조용하고, 사람을 호기심 어린 눈으로 관찰합니다.",
+      "spoken": "그들은 대체로 조용하고, 사람을 호기심 어린 눈으로 관찰합니다.",
+      "caption_chunks": [
+        "그들은 대체로 조용하고",
+        "사람을 호기심 어린 눈으로",
+        "관찰합니다"
+      ]
+    },
+    {
+      "id": 6,
+      "scene": 2,
+      "image_id": 3,
+      "text": "하지만 그 존재들은, 카메라와 측정 장비에 잡히지 않았습니다.",
+      "spoken": "하지만 그 존재들은, 카메라와 측정 장비에 잡히지 않았습니다.",
+      "caption_chunks": [
+        "하지만 그 존재들은",
+        "카메라와 측정 장비에",
+        "잡히지 않았습니다"
+      ]
+    },
+    {
+      "id": 7,
+      "scene": 2,
+      "image_id": 2,
+      "text": "회수 당시 요원도, 어깨 너머에서 자신을 바라보는 존재를 발견했습니다.",
+      "spoken": "회수 당시 요원도, 어깨 너머에서 자신을 바라보는 존재를 발견했습니다.",
+      "caption_chunks": [
+        "회수 당시 요원도",
+        "어깨 너머에서 자신을",
+        "바라보는 존재를 발견했습니다"
+      ]
+    },
+    {
+      "id": 8,
+      "scene": 2,
+      "image_id": 2,
+      "text": "그는 말을 걸거나 손을 뻗지 않았고, 무사히 안경을 회수했습니다.",
+      "spoken": "그는 말을 걸거나 손을 뻗지 않았고, 무사히 안경을 회수했습니다.",
+      "caption_chunks": [
+        "그는 말을 걸거나",
+        "손을 뻗지 않았고",
+        "무사히 안경을 회수했습니다"
+      ]
+    },
+    {
+      "id": 9,
+      "scene": 3,
+      "image_id": 3,
+      "text": "그들과 직접 상호작용하려 하면, 몸에 깊은 상처가 연달아 생깁니다.",
+      "spoken": "그들과 직접 상호작용하려 하면, 몸에 깊은 상처가 연달아 생깁니다.",
+      "caption_chunks": [
+        "그들과 직접",
+        "상호작용하려 하면",
+        "몸에 깊은 상처가",
+        "연달아 생깁니다"
+      ]
+    },
+    {
+      "id": 10,
+      "scene": 3,
+      "image_id": 3,
+      "text": "그 상처는, 사람이 목숨을 잃을 때까지 이어집니다.",
+      "spoken": "그 상처는, 사람이 목숨을 잃을 때까지 이어집니다.",
+      "caption_chunks": [
+        "그 상처는",
+        "사람이 목숨을",
+        "잃을 때까지 이어집니다"
+      ]
+    },
+    {
+      "id": 11,
+      "scene": 3,
+      "image_id": 3,
+      "text": "그래서 지금은, 실험 대상자만 방에 남겨 두고 관찰합니다.",
+      "spoken": "그래서 지금은, 실험 대상자만 방에 남겨 두고 관찰합니다.",
+      "caption_chunks": [
+        "그래서 지금은",
+        "실험 대상자만",
+        "방에 남겨 두고 관찰합니다"
+      ]
+    },
+    {
+      "id": 12,
+      "scene": 3,
+      "image_id": 2,
+      "text": "빈 방으로 보였던 곳에서, 그들은 처음부터 사람을 바라보고 있었습니다.",
+      "spoken": "빈 방으로 보였던 곳에서, 그들은 처음부터 사람을 바라보고 있었습니다.",
+      "caption_chunks": [
+        "빈 방으로 보였던 곳에서",
+        "그들은 처음부터",
+        "사람을 바라보고 있었습니다"
+      ]
+    }
+  ],
+  "reference_sha256": "d309b0df1b807f6234378e5ac13c88f74a2622c80ae8e96b58dd1a3a4ae1ee9e",
+  "synthesis_settings": {
+    "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "language": "Korean",
+    "seed": 40531,
+    "max_new_tokens": 2048,
+    "device": "cuda",
+    "dtype": "bfloat16",
+    "attention": "sdpa",
+    "generation_settings": {},
+    "full_script_per_episode_in_one_call": true,
+    "post_synthesis_speed_change": false,
+    "reference_audio": "reference_01.wav",
+    "reference_text": "reference_01.txt",
+    "origin": "User approved EP41 SCP871 VoiceDesign raw audio on 2026-12-14",
+    "original_approved_wave_sha256": "0ac935e5e6489a580252e7ce18e0634f34e7f08b1b96849589e11070e8fc8d0f",
+    "reference_sha256": "d309b0df1b807f6234378e5ac13c88f74a2622c80ae8e96b58dd1a3a4ae1ee9e",
+    "reference_selection_seconds": [
+      0,
+      12.4
+    ],
+    "reference_boundary": "four complete sentences, ending inside the breath before the next sentence at 12.78 seconds",
+    "approval_quote": "??? ??? ??? ???",
+    "direct_audio_listening": false
+  },
+  "no_auto_open": true,
+  "post_synthesis_speed_change": false,
+  "direct_audio_listening": false
+}

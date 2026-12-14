@@ -1,0 +1,8 @@
+{
+  "id": "38_02v2",
+  "episode": 38,
+  "generator": "built-in image_gen",
+  "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a271b3-b9d2-7eb0-957c-11907d93832b\\exec-a8cba073-3e53-4bd6-a0c3-0c1775e1044d.png",
+  "selected_image": "images/shot_02_02.png",
+  "prompt": "Use case: precise-object-edit. Input image 1 is the edit target. Preserve the exact same young girl, gray sweater, navy trousers, sneakers, face, spoon grip, full natural seated anatomy, bowl with pale blue flowers, round walnut table, chair and room. Only change framing: the camera must be MUCH FARTHER BACK. The full girl from head to BOTH complete sneakers plus the bowl and chair should appear about 35 percent smaller and be grouped in the UPPER CENTRAL PART of the portrait image. The girl's full head-to-shoes bounds should be approximately x350-700,y330-880 for 1080x1920 output. Both intact shoes must be ABOVE y980. Leave the entire bottom forty percent as empty floor with no body or chair cropped out. No body part or limb is cut, stretched, duplicated or drawn in. Keep natural pelvis, thighs, knees, both lower legs and feet, five fingered hands. One full-frame 9:16 realistic documentary photo, not a cropped close-up, not a collage, no text."
+}
