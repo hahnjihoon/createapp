@@ -20,13 +20,17 @@ description: "이 저장소의 로컬 Qwen3-TTS로 한국어 SCP 나레이션과
 
 ## 합성
 
+음색·낭독 지시 프롬프트는 한국어로만 작성합니다. 공통 실행 코드의 기본값과 신규 회차 설정의 실제 입력값을 같은 한국어 문구로 유지하며 영어 설명을 섞지 않습니다. 이전 생성 기록은 당시 입력 그대로 보존합니다.
+
 원문은 보존하고 검수한 화자별 발화 원고를 UTF-8 텍스트 파일로 준비합니다. 쉼표를 보존하며 화자별 전체 원고를 한 번에 연속 합성합니다. 여러 씬이나 문장을 개별 합성하여 같은 화자의 음성이 바뀌게 하지 않습니다. `--project --scene`은 이전 씬 샘플용 기능이므로 신규 전체 녹음에는 `--text-file`을 사용합니다.
 
 ```powershell
-.\.tools\qwen3\Scripts\python.exe .tools/production/qwen3_narrate_01.py --text-file "scp_document/해당회차/narration.txt" --output "scp_document/해당회차/audio/narration.mp3" --reference-audio "scp_document/해당회차/references/voice_narrator.wav" --reference-text "scp_document/해당회차/references/voice_narrator.txt" --local-only --device auto --max-new-tokens 8192
+.\.tools\qwen3\Scripts\python.exe .tools/production/qwen3_narrate_01.py --text-file "scp_document/해당회차/narration.txt" --output "scp_document/해당회차/audio/narration.mp3" --reference-audio "scp_document/해당회차/references/voice_narrator.wav" --reference-text "scp_document/해당회차/references/voice_narrator.txt" --non-streaming --temperature 0.8 --local-only --device auto --seed 40531 --max-new-tokens 8192
 ```
 
-기준 음성과 그 정확한 발화 원고를 함께 지정합니다. 이전 PC의 승인된 기준 WAV와 원고가 없으면 기존 음색을 복구했다고 주장하지 않습니다. 새 음색 요청 시에만 두 reference 인수를 생략하여 VoiceDesign으로 샘플을 만듭니다. 승인 전에는 그 샘플을 기존 음색으로 등록하거나 완성 영상에 교체하지 않습니다. 기본 설계 지시는 약 60세의 중후한 한국인 남성 중저음과 담담한 설명 말투입니다.
+60대 남성의 음색·낭독 지시는 먼저 VoiceDesign의 실제 `generate_voice_design.instruct`에 전달하고 원본 WAV·원고·생성 기록을 보존합니다. 이후 Base에서는 해당 기준 WAV와 정확한 원고를 고정해 공식 `generate_voice_clone` 경로로 전체 원고를 연속 합성합니다. Base의 공개 음성 복제 API에 없는 스타일 지시를 내부 `instruct_ids`로 주입하는 방식은 기본 제작에 사용하지 않습니다. 스타일 적용 여부는 기준 VoiceDesign의 실제 생성 기록으로 대조하며, Base에서 지시문을 직접 적용했다고 보고하지 않습니다. `--non-streaming --temperature 0.8`을 사용하고 원고 전체·끝 문장·기준 WAV 해시와 생성 설정을 확인합니다. 참고: https://github.com/QwenLM/Qwen3-TTS#voice-design-then-clone
+
+기준 음성과 그 정확한 발화 원고를 함께 지정합니다. 이전 PC의 승인된 기준 WAV와 원고가 없으면 기존 음색을 복구했다고 주장하지 않습니다. 새 음색 요청 시에만 두 reference 인수를 생략하여 VoiceDesign으로 샘플을 만듭니다. 승인 전에는 그 샘플을 기존 음색으로 등록하거나 완성 영상에 교체하지 않습니다. 2026-12-15 최신 기본 설계는 60대 남성의 낮고 두꺼운 흉성과 건조하고 단단한 사건·수사 다큐멘터리 해설입니다. 스튜디오에서 사건 기록을 읽듯 감정과 웃음기 없이 사실을 전달하며, 부드럽고 친근한 대화·동화 낭독·다정함·발랄함·단어별 상승 억양과 주어 뒤의 불필요한 쉼을 넣지 않습니다. 2026-12-15 추가 조정에 따라 한숨·흡기·헛기침·불필요한 공기 소리를 넣지 않으며, 주어와 목적어 뒤에서 뜸을 들이지 않고 한 문장을 한 호흡으로 연결합니다. 문장 안의 단어별 높낮이는 줄이고 끝에서만 작고 자연스럽게 낮춥니다. 이 지시를 VoiceDesign의 실제 `instruct` 또는 기준 음성 합성의 `model.generate.instruct_ids`에 전달하고 `generation.json`의 `voice_description`과 대조합니다. 기준 음성 복제만 호출한 경우를 스타일 지시가 전달된 것으로 보고하지 않습니다.
 
 `max_new_tokens`는 출력 길이 상한이며 낭독 속도 설정이 아닙니다. 출력이 상한에 도달하거나 원고 끝이 누락되면 상한을 늘려 해당 화자의 전체 원고를 다시 합성합니다. 생성 후 `atempo` 등으로 속도를 변경하지 않습니다. 모델 메모리가 부족하면 무조건 작은 모델로 교체하거나 원고를 문장별로 쪼개지 말고, 확인된 한계를 알립니다.
 

@@ -1,5 +1,0 @@
-# Install CPU torch and torchaudio from the official CPU index before this file.
-torch==2.15.0
-torchaudio==2.11.1
-qwen-tts==0.1.1
-imageio-ffmpeg==0.8.2

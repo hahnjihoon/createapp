@@ -1,8 +1,0 @@
-{
-  "id": "39_01v2",
-  "episode": 39,
-  "generator": "built-in image_gen",
-  "source": "C:\\Users\\ais_j\\.codex\\generated_images\\01a271b3-b9d2-7eb0-957c-11907d93832b\\exec-9fdc7847-b6ac-4f55-91ff-1221e131c344.png",
-  "selected_image": "images/shot_01_02.png",
-  "prompt": "Use case: precise-object-edit. Input image 1 is the edit target. Preserve the exact same flat black-ink drawing of the ponytailed adult woman Cassy, modest summer dress, shoes, anatomy, face, raised five-fingered hand and drawn cup, the same real drawing pad, pencil, walnut desk and lighting. Change only framing: pull the camera back substantially and place the entire drawing-pad subject higher so Cassy's whole drawn body is SMALLER and lies approximately within x330-660,y400-880 for 1080x1920 output. Her shoes must be ABOVE y950, leaving a broad clean blank area below for big subtitles. Show more real desk and empty paper around her. Preserve realistic proportions and the same flat two-dimensional drawing, no thickness, no raised sculpture and no real woman. The actual drawing remains about 15cm tall but is photographed from farther away; do not stretch her body. Full head, normal hands, both legs and both shoes remain intact and visible. One 9:16 portrait photographic still with no text or labels."
-}
