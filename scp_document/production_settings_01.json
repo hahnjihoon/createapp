@@ -36,31 +36,16 @@
   "composition_rule": "주요 피사체를 자르거나 늘리지 않고 세로 구도로 구성",
   "timing_rule": "자연스러운 낭독을 유지하며 3분을 넘으면 대본을 간결하게 조정",
   "narration": {
-    "reference_episode": "scp_035",
-    "voice": "ko-KR-HyunsuMultilingualNeural",
-    "rate": "+18%",
-    "pitch": "-16Hz",
-    "extra_sentence_pause_seconds": 0.042,
-    "direction": "035에서 승인한 음색을 유지하고 +18% 속도로 조금 빠르게 낭독. 2분 30초 미만을 목표로 대본을 간결하게 편집. 저음을 만들려고 느리게 늘이거나 긴 쉼을 추가하지 않음.",
-    "published_scp_008": "이미 업로드한 008의 영상과 음성은 수정하지 않음.",
-    "latest_target_episode": "scp_106",
-    "maximum_tempo_fit": 1.07,
-    "female_alternative": {
-      "voice": "ko-KR-SunHiNeural",
-      "rate": "+18%",
-      "pitch": "-8Hz",
-      "tempo_fit": 1.06371,
-      "direction": "기존과 같은 빠르기와 차분한 분위기의 낮은 여성 나레이션"
-    },
-    "episode_voice_overrides": {
-      "scp_087": "female_alternative",
-      "scp_106": {
-        "voice": "ko-KR-HyunsuMultilingualNeural",
-        "rate": "+0%",
-        "pitch": "-16Hz",
-        "tempo_fit": 1.0
-      }
-    }
+    "engine": "Qwen3-TTS",
+    "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "voice_description": "60대 남성의 중후하고 진지한 다큐멘터리 나레이션입니다. 노인 느낌이 과하지 않은 자연스러운 중저음으로 차분하고 또렷하게 읽습니다.",
+    "reference_audio": null,
+    "reference_text": null,
+    "seed": null,
+    "generation_settings": "model_defaults",
+    "post_synthesis_speed_change": false,
+    "post_synthesis_pitch_change": false,
+    "status": "awaiting_user_script"
   },
   "visual_effects": {
     "full_frame_ripple": false,
