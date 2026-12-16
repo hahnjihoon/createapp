@@ -37,15 +37,36 @@
   "timing_rule": "자연스러운 낭독을 유지하며 3분을 넘으면 대본을 간결하게 조정",
   "narration": {
     "engine": "Qwen3-TTS",
-    "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-    "voice_description": "60대 남성의 중후하고 진지한 다큐멘터리 나레이션입니다. 노인 느낌이 과하지 않은 자연스러운 중저음으로 차분하고 또렷하게 읽습니다.",
-    "reference_audio": null,
-    "reference_text": null,
-    "seed": null,
-    "generation_settings": "model_defaults",
-    "post_synthesis_speed_change": false,
+    "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "model_revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+    "fixed_profile": ".tools/production/voice_profiles/scp7179_approved_20261216/profile.json",
+    "reference_audio": ".tools/production/voice_profiles/scp7179_approved_20261216/reference.wav",
+    "reference_text": ".tools/production/voice_profiles/scp7179_approved_20261216/reference.txt",
+    "reference_sha256": "1cfade51769d10bd1461f249de7eaf1456b007246a8c0c69cdd6af974d181561",
+    "user_designated_reference": true,
+    "seed": 7179393,
+    "generation_settings": {
+      "non_streaming_mode": true,
+      "temperature": 0.6,
+      "subtalker_temperature": 0.6,
+      "max_new_tokens": 8192,
+      "x_vector_only_mode": false
+    },
+    "tempo_factor": 1.15,
+    "post_synthesis_speed_change": true,
     "post_synthesis_pitch_change": false,
-    "status": "awaiting_user_script"
+    "loudness_normalization": "loudnorm=I=-17:TP=-2:LRA=9",
+    "cleanup": {
+      "vad_threshold": 0.35,
+      "speech_pad_ms": 80,
+      "min_silence_ms": 100,
+      "minimum_gap_seconds": 0.12,
+      "retained_gap_seconds": 0.025,
+      "fade_seconds": 0.005
+    },
+    "source_run": "scp7179_narrator_full_03",
+    "fallback_voice_allowed": false,
+    "status": "fixed_scp7179_profile_configured"
   },
   "visual_effects": {
     "full_frame_ripple": false,

@@ -58,6 +58,8 @@
 *.log
 *.tmp
 
+!.tools/production/voice_profiles/scp7179_approved_20261216/reference.wav
+
 # Tool binaries and archives
 *.exe
 *.dll
