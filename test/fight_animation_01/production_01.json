@@ -1,0 +1,150 @@
+{
+  "original_keyframes": 4,
+  "generated_inbetween_frames": 9,
+  "unused_generated_drafts": [
+    "frames/between_01.png"
+  ],
+  "image_generation_engine": "built-in image_gen",
+  "prompt_set": "prompts/frames_01.json",
+  "correction_prompt_and_receipts": "prompts/generation_receipts_01.json",
+  "original_order": [
+    1,
+    3,
+    4,
+    2
+  ],
+  "timeline": [
+    {
+      "index": 0,
+      "source": "sources/original_01.png",
+      "key_time": 0.375,
+      "sha256": "263bf148e4793c130651c4793f116c62137c53cfedd4cf8245d67a7c5e6f07d9"
+    },
+    {
+      "index": 1,
+      "source": "frames/between_01_corrected.png",
+      "key_time": 0.5,
+      "sha256": "f314410664c2ed1de3d0e8f87cf0aff819b109b40384418a5e5ced314b9c55f6"
+    },
+    {
+      "index": 2,
+      "source": "frames/between_02.png",
+      "key_time": 0.625,
+      "sha256": "dca95bf81e6d8d9daa9c38a8d9cc4732b1bc347debfc87b649174c055d1a9960"
+    },
+    {
+      "index": 3,
+      "source": "frames/between_03.png",
+      "key_time": 0.75,
+      "sha256": "e232d3e422dfa6c20509e19af55943c9e2ae5721c194d4dbffed83d06fcecde0"
+    },
+    {
+      "index": 4,
+      "source": "sources/original_03.png",
+      "key_time": 0.875,
+      "sha256": "da758cbbd9f25024def3635b272bba30ee537afb980995c3730a551ee615460c"
+    },
+    {
+      "index": 5,
+      "source": "frames/between_04.png",
+      "key_time": 1.0,
+      "sha256": "c00ed772ea3a3cbbcc7add646315b63ae0851e5b6a44ebc99404faf7ec57e3d8"
+    },
+    {
+      "index": 6,
+      "source": "frames/between_05.png",
+      "key_time": 1.125,
+      "sha256": "2f986b75889e153f47090886a4bd39e40b9a824219a956f73647647fef2b1676"
+    },
+    {
+      "index": 7,
+      "source": "frames/between_06.png",
+      "key_time": 1.25,
+      "sha256": "8b12b554fd807a19a37b35e12a79f954ec447297a213b3b3ce0c2912d26d21b0"
+    },
+    {
+      "index": 8,
+      "source": "sources/original_04.png",
+      "key_time": 1.375,
+      "sha256": "0e12edf233c7f68571643a0923f0375f03d223b770450aeba85c397b4b3e1546"
+    },
+    {
+      "index": 9,
+      "source": "frames/between_07.png",
+      "key_time": 1.5,
+      "sha256": "c7a372a51f6ab2b2bd9d49bce14f91d26da25490e664768a0c51aa505afa7b43"
+    },
+    {
+      "index": 10,
+      "source": "frames/between_08.png",
+      "key_time": 1.625,
+      "sha256": "7163547e160334d2bc7725973dc85ecc47619fca99e0ef56d4ce6e7690a53352"
+    },
+    {
+      "index": 11,
+      "source": "frames/between_09.png",
+      "key_time": 1.75,
+      "sha256": "0bece05d41ffb530d83e142ebb38aae9291aa167c1acc9ac2b9d5c7799c7fb24"
+    },
+    {
+      "index": 12,
+      "source": "sources/original_02.png",
+      "key_time": 1.875,
+      "sha256": "ceb4e4e3df18b456ceb682a7a0dd0eed1a05cb9017c3243f4be57b3604e05f2a"
+    }
+  ],
+  "first_frame_held_until_seconds": 0.375,
+  "first_contact_seconds": 1.75,
+  "full_impact_keyframe_seconds": 1.875,
+  "duration_seconds": 3.0,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "drawn_pose_rate_fps": 8,
+  "animation_filter": "setsar=1,format=yuv420p,tpad=start_mode=clone:start_duration=0.375:stop_mode=clone:stop_duration=2,fps=30,scale=1920:1080:flags=lanczos,trim=duration=3,setpts=PTS-STARTPTS",
+  "optical_flow_used_in_final": false,
+  "crossfades_used_in_final": false,
+  "audio": "Original synthesized transient fight sound effects only; no music, speech, or continuous loop",
+  "sound_events": [
+    [
+      0.475,
+      0.25,
+      "swoosh",
+      0.07
+    ],
+    [
+      0.875,
+      0.12,
+      "block",
+      0.11
+    ],
+    [
+      1.0625,
+      0.2,
+      "swoosh",
+      0.045
+    ],
+    [
+      1.475,
+      0.27,
+      "swoosh",
+      0.08
+    ],
+    [
+      1.75,
+      0.95,
+      "impact",
+      0.36
+    ]
+  ],
+  "video": "exports/fight_animation_01.mp4",
+  "automatically_opened": false,
+  "output_review": ".production/output_review_01.json",
+  "selected_full_resolution_frames": "exports/animation_frames",
+  "video_sha256": "8de055ef231d0fc100c14a4548cda34d8606c29d0530492b61faa9f354d23d8d",
+  "full_decode_passed": true,
+  "visual_review_complete": true,
+  "video_bytes": 6305937
+}

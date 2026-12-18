@@ -1,41 +1,31 @@
 ---
 name: qwen3-narration
-description: "사용자가 지정한 SCP-7179 영상의 고정 나레이터 음색으로 Qwen3 전체 원고를 연속 합성합니다."
+description: "승인된 한국어 음색 지시문과 seed 35로 Qwen3 VoiceDesign에 전체 원고를 한 번에 합성하고 음높이 유지 1.05배속과 -17 LUFS만 적용하며 영상 시작 약 2초 후 나레이션을 시작합니다."
 ---
 
-# Qwen3 고정 나레이션
+# Qwen3 고정 지시형 나레이션
 
-2026-12-16 주인님은 다운로드 폴더의 `죽은 뒤 도착한 낙원에는 끝이 없습니다 _ SCP-7179.mp4`에 사용된 목소리를 지정했습니다. 영상의 오디오와 `.tools/qwen3_runs/scp7179_narrator_full_03/narration.wav`를 앞·중간·뒤에서 파형 대조해 같은 원본임을 확인했습니다. 이전 VoiceDesign 후보·Ryan·09번 샘플은 기준으로 사용하지 않습니다.
+2026-12-18 주인님이 아래 한국어 음색 지시문 수정안 적용을 승인했습니다. 모델·생성 설정·seed 35는 유지하고 승인된 낮고 굵은 흉성 지시문만 적용합니다. 전체 원고를 한 번에 합성하고 음높이 유지 1.05배속 및 -17 LUFS를 적용하며 영상 시작 약 2초 후 발화합니다. seed는 합성 직전에 확정하고 실제 instruct와 전체 text를 기록합니다. 이후 지시문을 임의로 바꾸지 않습니다. 수정안 승인과 새 음성 결과물의 청취 승인은 다릅니다.
 
-## 고정 설정
+2026-12-17 주인님이 승인한 SCP-457 `SCP457_documentary_07.mp4`의 음성 제작 방식을 고정합니다. 기존 공통 한국어 프롬프트와 생성 설정을 유지하고 대본만 교체합니다. 모델·고정 화자·프롬프트를 임의로 바꾸지 않습니다. 신규 제작은 속도 1.05배와 영상 시작 약 2초 후 나레이션 시작을 적용합니다. 이전 1.1배속·즉시 발화 지시보다 이 기준이 우선하며 승인한 이번 SCP-457 완성본은 수정하거나 재생성하지 않습니다.
 
-- 설정의 유일한 기준은 프로젝트의 `.tools/production/voice_profiles/scp7179_approved_20261216/profile.json`입니다. 옆의 `reference.wav`와 정확한 `reference.txt`도 함께 필요합니다.
-- Qwen 모델은 `Qwen/Qwen3-TTS-12Hz-1.7B-Base`, revision `fd4b254389122332181a7c3db7f27e918eec64e3`입니다. 기존 설치 모델의 체크포인트를 임의로 바꾸지 않습니다.
-- 기준 음성과 원고를 함께 전달하는 공식 `generate_voice_clone`, `x_vector_only_mode=False`, `non_streaming_mode=True`를 사용합니다.
-- 전체 발화 원고를 한 번의 호출로 하나의 연속 WAV로 합성합니다. 화자를 새로 설계하거나 고정 화자 프리셋·MS/Edge 음성을 섞지 않습니다.
-- seed `7179393`, temperature `0.6`, subtalker temperature `0.6`, 최대 출력 토큰 `8192`를 사용합니다. 기본값은 프로필에서 읽습니다.
-- 원본 합성 후 음성 검출과 파형 보호 구간을 이용해 비음성 구간을 정리합니다. 보존된 발화의 음절·어절을 자르지 않습니다. 제거 구간과 원본·정리된 WAV를 모두 기록합니다.
-- 최신 속도 지시는 `atempo=1.15`입니다. 원본 발화의 음높이를 유지하며 15% 빠르게 처리하고 `loudnorm=I=-17:TP=-2:LRA=9`를 적용합니다. 이전 1.05·1.1배 지시는 현재 기본값이 아닙니다.
-- 자막에는 `에스씨피 오공삼일` 같은 발음용 철자를 쓰지 않고 `SCP-5031`처럼 정식 식별자를 표시합니다. 발화 원고와 표시 원고를 구분해 실제 발화 시각으로 자막을 맞춥니다.
+- 실행기: `.tools/production/qwen3_narrate_01.py` → `.tools/production/qwen3_native_narrate_01.py`
+- 프로필: `.tools/production/voice_profiles/qwen3_native_20261217/profile.json`
+- 모델: `Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign` revision `5ecdb67327fd37bb2e042aab12ff7391903235d3`
+- `generate_voice_design`에 전체 대본과 프로필의 한국어 `instruct`를 그대로 전달합니다. 지시문을 번역하거나 다른 말을 덧붙이지 않습니다. 지시문 SHA256을 확인합니다.
+- seed `35`, `non_streaming_mode=False`, temperature `0.9`, subtalker temperature `0.9`, 최대 출력 토큰 `8192`를 승인된 `scp_document/shorts/scp_457_20261217/audio/generation_07.json`과 동일하게 유지합니다.
+- 전체 원고를 단 한 번의 합성 호출로 연속 WAV 하나로 만듭니다. 문장별 결과를 이어 붙이지 않습니다. MS·Edge 음성이나 다른 화자 트랙을 섞지 않습니다.
+- 합성 후에는 음높이를 유지하는 `atempo=1.05`과 `loudnorm=I=-17:TP=-2:LRA=9`만 적용합니다. 피치·억양·음색을 추가 변조하지 않습니다. 목표 길이에 맞춰 추가 가속하지 않습니다.
+- 영상 첫 프레임부터 강렬한 사건 장면을 보여 주고 첫 실제 나레이션은 타임라인 약 `2.0초`에 배치합니다. 나레이션 자막도 동일한 지연을 반영합니다. 첫 2초에는 조용한 배경음과 장면만 사용하며 로고·제목 인트로나 검은 화면을 넣지 않습니다. 시작 지연은 영상 타임라인에 적용하며 원본 WAV에 무음을 덧붙이거나 발화·호흡을 자르지 않습니다.
+- 원본 WAV와 처리 WAV, 실제 지시문, seed와 생성 설정을 보존합니다. 자막과 영상은 처리 WAV의 실제 발화 시각에 맞춥니다.
+- 배경음은 잔잔하고 조용한 음산한 음악을 작게 사용하며 반복 기계음·박동·주기적 잡음을 전체 길이에 깔지 않습니다.
+- 기존 결과물을 덮어쓰지 않도록 새로운 출력 이름을 사용합니다. 다른 모델을 자동으로 내려받거나 대체하지 않으며 서버를 실행하지 않습니다.
+- 자동 대조만 했다면 직접 들었거나 발음과 자연스러움을 확인했다고 보고하지 않습니다. 이 환경은 직접 청취를 지원하지 않습니다. 결과물을 자동으로 열지 않고 파일 링크만 전달합니다.
 
-## 실행
+고정 한국어 음색 지시문은 다음 문구 그대로입니다. SHA256은 `c690fb5f88cd217c8ab8fed2dca134e2892907d7fd3800f33b0cd21e6b13cf44`이며 번역·추가·재작성하지 않습니다.
 
-프로젝트 루트에서 실행합니다. Windows 전용 Python은 `.tools/qwen3/Scripts/python.exe`, 다른 운영체제의 가상환경은 `.tools/qwen3/bin/python`입니다. Python 환경에 Qwen3가 설치돼 있으면 같은 CLI를 그 Python으로 실행할 수 있습니다.
+60대 한국인 남성 전문 성우의 낮고 굵은 흉성입니다. 건조하고 밀도 높은 목소리로 힘 있게 기밀 다큐멘터리를 읽습니다. 성량과 음역을 일정하게 유지하며, 모든 문장을 진지하고 단정적인 서술로 끝냅니다. 자음을 선명하게 발음하고 모음은 짧게 끝냅니다. 문장 안의 어절을 끊지 않고 부드럽게 연결합니다. 숨을 섞는 발성, 속삭임, 가성, 모음 늘이기, 구절 끝 치켜올림을 사용하지 않습니다.
 
 ```powershell
-.\.tools\qwen3\Scripts\python.exe -X utf8 .tools/production/qwen3_narrate_01.py --text-file "발화원고.txt" --output "해당회차/exports/narration.mp3"
+.\.tools\qwen3\Scripts\python.exe -X utf8 .tools/production/qwen3_narrate_01.py --text-file "발화원고.txt" --output "해당회차/audio/새이름.mp3"
 ```
-
-기준 WAV와 원고의 SHA256이 다르거나 고정된 모델 revision이 없으면 실행을 중단합니다. 다른 모델·음색으로 자동 대체하지 않습니다. 모델은 프로젝트 `.tools/qwen3_models`와 기본 Hugging Face 캐시에서 확인합니다. 서버나 상시 웹 프로그램을 실행하지 않습니다.
-
-비음성 구간 정리는 `.tools/production/qwen3_clean_01.py`가 수행합니다. 프로젝트 `.tools/media` Python 또는 faster-whisper가 설치된 현재 Python을 사용합니다. 의존성 버전은 `.tools/production/qwen3_requirements_01.txt`와 `.tools/production/qwen3_media_requirements_01.txt`를 참고합니다. 요청 없이 기존 환경·서버를 변경하지 않습니다.
-
-## 다른 PC로 옮길 때
-
-공통 실행기·정리 실행기·프로필 JSON·기준 WAV·기준 TXT·이 스킬을 함께 가져옵니다. 작은 고정 기준 WAV는 Git 제외의 예외이며 모델 가중치·가상환경·긴 녹음·완성 영상은 포함하지 않습니다. 기준 파일 없이 모델만 같다는 이유로 같은 음색이 재현된다고 주장하지 않습니다.
-
-다른 PC의 프로젝트 루트에서 `python .tools/production/qwen3_setup_profile_01.py`를 실행하면 해당 사용자 계정의 Codex 스킬에도 같은 설정을 적용합니다. 설치된 Python 환경이나 서버는 변경하지 않습니다.
-
-CPU·GPU와 연산 라이브러리가 다르면 샘플 단위의 동일한 파형은 보장하지 않습니다. 모든 환경에서 같은 기준 음성·모델 revision·합성 매개변수를 사용해야 합니다.
-
-사용 엔진과 실제 검수 범위를 정확히 알립니다. 자동 인식·파형 대조만 수행했다면 직접 청취나 자연스러움을 확인했다고 보고하지 않습니다. 결과물은 파일로 저장하고 링크만 전달하며 요청 없이 브라우저나 재생 창을 열지 않습니다.
