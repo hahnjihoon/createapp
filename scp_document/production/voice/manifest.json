@@ -1,0 +1,28 @@
+{
+  "files": {
+    "approval.json": {
+      "bytes": 1343,
+      "sha256": "a39f7ce96d77519650f10612156ea7a186f419bb3cc03783263ab6ad401cf1b9"
+    },
+    "profile.json": {
+      "bytes": 4947,
+      "sha256": "5e0d7af7902fe210cfb9bf040bef1939f91c8ab44a40c7ba31c55d2e40a203c5"
+    },
+    "reference.mp3": {
+      "bytes": 211628,
+      "sha256": "1f728cd0eea2329b3fd3bdea2cde7ddb95e21cad6c84551641854ff7f947c49b"
+    },
+    "reference.txt": {
+      "bytes": 276,
+      "sha256": "e2f5d86f6c81cfdd87a133d925e22a69fee338b781dc112a3617d8dc3ae8009d"
+    },
+    "reference.wav": {
+      "bytes": 1262480,
+      "sha256": "85614e59b18f9fb7de5b84bad63fdf374acc9cd9757b366fb8ebe69351587dee"
+    },
+    "voice_clone_prompt.pt": {
+      "bytes": 48765,
+      "sha256": "7ff2e84cdf14eab9fb1daece037db7158802d51f99529876814681e4acac2ff4"
+    }
+  }
+}

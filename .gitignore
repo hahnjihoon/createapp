@@ -1,5 +1,4 @@
-.tools/*
-!.tools/production/
+/.tools/
 **/__pycache__/
 
 # Local dependencies and editor files
@@ -23,8 +22,8 @@
 **/exports/
 **/.production/
 /scp_document/scp_*/
-/scp_document/shorts/scp_*/
-/scp_document/video/scp_*/
+/scp_document/shorts/
+/scp_document/video/
 /scp_document/**/audio/
 /scp_document/**/clips/
 /scp_document/**/images/gallery_*.html
@@ -57,10 +56,16 @@
 *.ffconcat
 *.log
 *.tmp
+*.pt
+*.pth
+*.ckpt
+*.safetensors
 
-!.tools/production/voice_profiles/scp7179_approved_20261216/reference.wav
-!.tools/production/voice_profiles/scp1861_clone_20261221/reference.wav
-!.tools/production/voice_profiles/scp1861_clone_20261221/reference.mp3
+!/scp_document/production/voice/reference.wav
+!/scp_document/production/voice/reference.mp3
+!/scp_document/production/voice/voice_clone_prompt.pt
+!/scp_document/production/characters/ETHAN_COLE_FA027/identity_master_01.png
+!/scp_document/production/characters/NORA_ELLIS_FR026/identity_master_01.png
 
 # Tool binaries and archives
 *.exe
