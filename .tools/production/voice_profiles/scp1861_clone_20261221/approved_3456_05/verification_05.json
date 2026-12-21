@@ -1,0 +1,35 @@
+{
+  "video": "C:\\workspace\\dramaAi\\scp_document\\video\\scp_3456_ep12\\exports\\SCP3456_EP12_documentary_02.mp4",
+  "duration": 592.1333333333333,
+  "bytes": 677244294,
+  "decoded_video_frames": 17764,
+  "decoded_audio_frames": 27757,
+  "audio_peak": 0.8320809006690979,
+  "full_decode_passed": true,
+  "visual_review_complete": true,
+  "direct_audio_listening": false,
+  "narration_samples_removed": 0,
+  "narration_crossfade": false,
+  "tempo_factor": 1.0,
+  "review_directory": "C:\\workspace\\dramaAi\\scp_document\\video\\scp_3456_ep12\\.production\\revision_05\\review_05",
+  "manually_reviewed_shots": 89,
+  "manually_reviewed_shot_positions": [
+    "start",
+    "middle",
+    "end"
+  ],
+  "manually_reviewed_caption_cues": 133,
+  "manually_reviewed_opening_seconds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "manually_reviewed_ending_frames": [
+    17314,
+    17374,
+    17763
+  ],
+  "visual_review_findings": "All actual shot start/middle/end images and all 133 burned-caption crops were viewed. Framing, body connections, readable captions, and safe-area placement passed. Opening and fixed ending were viewed separately.",
+  "audio_review_method": "Automatic ASR text/end checks, complete-sample preservation, full-duration speaker consistency, loudness measurement, and full MP4 decode. No direct listening claim."
+}

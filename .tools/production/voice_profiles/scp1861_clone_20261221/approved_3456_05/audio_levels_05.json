@@ -1,0 +1,26 @@
+{
+  "voice": {
+    "input_i": "-17.16",
+    "input_tp": "-1.97",
+    "input_lra": "4.20",
+    "input_thresh": "-28.01",
+    "output_i": "-16.95",
+    "output_tp": "-2.00",
+    "output_lra": "4.10",
+    "output_thresh": "-27.80",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.05"
+  },
+  "final_mix": {
+    "input_i": "-17.42",
+    "input_tp": "-1.82",
+    "input_lra": "4.00",
+    "input_thresh": "-27.86",
+    "output_i": "-17.13",
+    "output_tp": "-2.00",
+    "output_lra": "3.90",
+    "output_thresh": "-27.48",
+    "normalization_type": "dynamic",
+    "target_offset": "0.13"
+  }
+}

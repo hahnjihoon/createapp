@@ -59,6 +59,8 @@
 *.tmp
 
 !.tools/production/voice_profiles/scp7179_approved_20261216/reference.wav
+!.tools/production/voice_profiles/scp1861_clone_20261221/reference.wav
+!.tools/production/voice_profiles/scp1861_clone_20261221/reference.mp3
 
 # Tool binaries and archives
 *.exe

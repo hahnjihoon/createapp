@@ -1,3 +1,3 @@
 interface:
-  display_name: "Qwen3 SCP-7179 고정 나레이션"
-  short_description: "SCP-7179 기준 음색과 고정 모델 설정으로 전체 원고를 연속 합성합니다"
+  display_name: "Qwen3 SCP-3456 승인 복제 나레이션"
+  short_description: "저장된 동일 복제 음성으로 원래 속도와 온전한 말끝 및 자연스러운 호흡을 유지합니다"
