@@ -33,7 +33,10 @@ target_words = [w for first, last, w in ranges if context_index < 0 or last <= c
 context_words = [w for first, last, w in ranges if context_index >= 0 and first >= context_index]
 if context_index >= 0:
     observed = observed[:context_index]
-expected = re.sub('[^가-힣A-Za-z0-9]', '', item['text']).lower()
+expected = item['text']
+for before, after in item['normalization_replacements']:
+    expected = expected.replace(before, after)
+expected = re.sub('[^가-힣A-Za-z0-9]', '', expected).lower()
 observed = re.sub('[^가-힣A-Za-z0-9]', '', observed).lower()
 for before, after in [('되어', '돼'), ('2명', '두명'), ('1명', '한명'), ('14명', '열네명')]:
     expected = expected.replace(before, after)
@@ -43,7 +46,7 @@ differences = [{'expected': expected[a:b], 'observed': observed[c:d]} for tag, a
 ending_complete = observed.endswith(expected[-3:])
 passed = comparison.ratio() >= .92 and ending_complete and not any(len(d['expected']) > 6 or len(d['observed']) > 8 for d in differences)
 passed = passed and not any((not d['observed'] and len(d['expected']) >= 3) or (not d['expected'] and len(d['observed']) >= 4) for d in differences)
-report = {'passed': passed, 'similarity': comparison.ratio(), 'ending_complete_automatic': ending_complete, 'expected': expected, 'observed': observed, 'differences': differences, 'segments': segments, 'speech_first': target_words[0]['start'] if target_words else 0, 'speech_last': target_words[-1]['end'] if target_words else 0, 'direct_audio_listening': False}
+report = {'passed': passed, 'similarity': comparison.ratio(), 'ending_complete_automatic': ending_complete, 'expected': expected, 'observed': observed, 'differences': differences, 'segments': segments, 'speech_first': target_words[0]['start'] if target_words else 0, 'speech_last': target_words[-1]['end'] if target_words else 0, 'normalization_replacements': item['normalization_replacements'], 'direct_audio_listening': False}
 if item.get('trailing_context'):
     report['context_detected'] = context_index >= 0 and bool(context_words)
     report['passed'] = passed = passed and report['context_detected']

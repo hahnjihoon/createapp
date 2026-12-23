@@ -11,6 +11,7 @@ parser = argparse.ArgumentParser()
 parser.add_argument('--scenes', type=Path, required=True)
 parser.add_argument('--output-dir', type=Path, required=True)
 parser.add_argument('--spoken-map', type=Path)
+parser.add_argument('--asr-map', type=Path)
 parser.add_argument('--model-path', type=Path)
 parser.add_argument('--media-python', type=Path)
 parser.add_argument('--ffmpeg', type=Path)
@@ -40,6 +41,8 @@ assert isinstance(scenes, list) and scenes
 assert len({scene['scene'] for scene in scenes}) == len(scenes)
 spoken_map = json.loads(options.spoken_map.read_text(encoding='utf-8')) if options.spoken_map else {}
 assert isinstance(spoken_map, dict)
+asr_map = json.loads(options.asr_map.read_text(encoding='utf-8')) if options.asr_map else {}
+assert isinstance(asr_map, dict)
 requests = []
 for scene in scenes:
     group, display_group, size = [], [], 0
@@ -65,6 +68,8 @@ for original, pronunciation in spoken_map.items():
         digits = match.group(1)
         normal = pronunciation.replace('에스씨피', '').strip()
         normalization_replacements.insert(0, [digits, normal])
+normalization_replacements = sorted(asr_map.items(), key=lambda pair: len(pair[0]), reverse=True) + normalization_replacements
+normalization_replacements = [list(pair) for pair in normalization_replacements]
 if options.check_only:
     print('승인 기준 파일과 실행 경로를 확인하는 단계 :: ', len(scenes), len(requests), prompt_sha, flush=True)
     sys.exit(0)
@@ -75,6 +80,8 @@ if request_path.exists():
     assert json.loads(request_path.read_text(encoding='utf-8')) == request_record, '기존 출력 폴더의 원고나 설정이 다릅니다 새 출력 폴더를 사용하십시오'
 else:
     request_path.write_text(json.dumps(request_record, ensure_ascii=False, indent=2), encoding='utf-8')
+if asr_map:
+    (CACHE / 'asr_normalization.json').write_text(json.dumps({'source': str(options.asr_map.resolve()), 'equivalent_spellings': asr_map, 'changes_synthesis_input': False}, ensure_ascii=False, indent=2), encoding='utf-8')
 import numpy as np
 import soundfile as sf
 import torch
@@ -113,6 +120,26 @@ while requests:
         sf.write(unit.with_suffix('.context_raw.wav'), samples, rate, subtype='FLOAT')
         metadata.write_text(json.dumps(item, ensure_ascii=False, indent=2), encoding='utf-8')
     review_path = unit.with_suffix('.review.json')
+    saved_split = False
+    next_metadata = OUTPUT / f'unit_{serial + 1:03}.json'
+    if len(request['sentences']) > 1 and next_metadata.exists():
+        child = json.loads(next_metadata.read_text(encoding='utf-8'))
+        saved_split = child['scene'] == request['scene'] and child['sentences'] == request['sentences'][:len(request['sentences']) // 2]
+    if asr_map:
+        item['normalization_replacements'] = normalization_replacements
+        metadata.write_text(json.dumps(item, ensure_ascii=False, indent=2), encoding='utf-8')
+        if review_path.exists():
+            prior_review = json.loads(review_path.read_text(encoding='utf-8'))
+            if not saved_split and not prior_review['passed'] and prior_review.get('normalization_replacements') != normalization_replacements:
+                previous_review = unit.with_suffix('.review_before_numeric_normalization.json')
+                if not previous_review.exists():
+                    previous_review.write_bytes(review_path.read_bytes())
+                review_path.unlink()
+    if saved_split:
+        middle = len(request['sentences']) // 2
+        requests[:0] = [{'scene': request['scene'], 'sentences': request['sentences'][:middle], 'display_sentences': request['display_sentences'][:middle]}, {'scene': request['scene'], 'sentences': request['sentences'][middle:], 'display_sentences': request['display_sentences'][middle:]}]
+        print('저장된 문장 분할 이력을 이어가는 단계 :: ', request['scene'], serial, flush=True)
+        continue
     if not review_path.exists():
         subprocess.run([str(media_python), '-X', 'utf8', '-u', str(SCRIPTS / 'review_clone.py'), str(metadata)], check=True)
     review = json.loads(review_path.read_text(encoding='utf-8'))

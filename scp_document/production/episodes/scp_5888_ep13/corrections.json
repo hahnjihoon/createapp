@@ -1,0 +1,85 @@
+{
+  "scene_12_01": {
+    "edit_existing": true,
+    "instruction": "Replace the CLOSED book's decorated cover with PLAIN unillustrated age-worn brown leather. Remove ALL religious pictures and stick figures from the COVER. Keep the hand-sewn spine, parchment page edges, exact size, king's hands and face unchanged. Illustrations belong inside later open pages, none on this cover."
+  },
+  "scene_12_02": {
+    "edit_existing": true,
+    "instruction": "On the RIGHT open page only, REMOVE the little stick-figure doodles near the bottom and replace that area with a continuation of the same small old handwritten hymn lines. The LEFT religious illustration and all other details stay unchanged. These are the careful early pages; doodles will be shown separately on later pages."
+  },
+  "scene_13_02": {
+    "edit_existing": true,
+    "instruction": "Replace ALL potato-like brown oval roots on the table, in the bowl, and in the seated man's hands with unmistakable round purple-and-white TURNIPS, some with a short green stem. The man peels a turnip rather than a potato. Replace orange carrots with pale parsnips if needed. Keep the shared bread, soup, people and gestures unchanged. No potatoes, tomatoes, corn, peppers or pumpkins."
+  },
+  "scene_13_03": {
+    "edit_existing": true,
+    "instruction": "Replace ONLY the woman's black marker-like writing implement with a clearly recognizable long natural FEATHER QUILL with a narrow dark ink tip. She holds the quill naturally in the same drawing hand. No manufactured pen, plastic, metal nib holder or felt marker. Keep the stick-figure drawing, bread-sharing gesture and all faces/hands unchanged."
+  },
+  "scene_13_04": {
+    "edit_existing": false,
+    "instruction": "This MUST be the PRESENT-DAY gray-window Site-19 room from the old king identity reference, not a medieval memory. His hand rests next to a later manuscript page containing SIMPLE SMILING STICK FIGURES, not a detailed family portrait. Modern charcoal cardigan, ivory shirt. No wool cloak, brooch or medieval window."
+  },
+  "scene_14_02": {
+    "edit_existing": true,
+    "instruction": "Replace ONLY the modern silver metal ferrule on the small paintbrush with a historically plain split-quill collar tied to a simple wooden handle with fine natural thread. Keep the brown bristle tip, painting gesture, hand, manuscript illumination and every other detail unchanged. No metal brush ferrule or modern art tool."
+  },
+  "scene_15_04": {
+    "edit_existing": true,
+    "extra_references": ["images/scene_15_01.png"],
+    "instruction": "Replace ONLY the painting held in the younger researcher's hands, including its frame, with the SAME small framed painting visible in Reference 2. Reference 2's artwork shows a great NATURAL ROCK ARCH over a wild green-gray valley and a row of distant fully robed pale adult figures, in an aged ornamental gold frame. Preserve that exact layout and palette. No castle or buildings in the painting. Keep both real men's identities, clothing, hands, table and room unchanged; make the grip fit the matching frame naturally."
+  },
+  "scene_16_02": {
+    "edit_existing": false,
+    "instruction": "Create a close photographic detail OF THE SAME PAINTED PANEL in the painting reference: retain the row of STANDING gray-robed adult figures, their exact original poses and mountain-valley layout. Do not invent a seated or crouching woman, a castle, or a different composition. The natural rock arch can be partly visible above. Fill the image with the original painting's textured brushwork, no old man, room, photo frame or new full-size real people."
+  },
+  "scene_16_04": {
+    "edit_existing": true,
+    "instruction": "REMOVE BOTH real men completely from the room, leaving their chairs empty. This shot is about comparing two objects, not about people. Keep the exact framed rock-arch painting on its tabletop easel, the separate unframed wilderness research print, the round wooden table, empty chairs, window, room, lighting and perspective unchanged. Do not add any people, faces, hands, food or new objects."
+  },
+  "scene_39_02": {
+    "edit_existing": true,
+    "instruction": "REMOVE BOTH real foreground men INSIDE the room completely, together with their two foreground chairs. The room interior is empty in this shot. Restore natural quiet room surfaces, curtain, floor and unobstructed window view in their place, retaining the existing camera perspective. Preserve EVERY ordinary staff member OUTSIDE in the courtyard, their exact connected bodies and feet, the paper-handing gesture, courtyard paths, building, plants, window mullions and warm natural light unchanged. Keep the small existing table edge, book and pencil cup on the right if visible. No new people inside, no extra old king, no Griffin, no medieval cloak, no reflection of people in glass."
+  },
+  "scene_38_02": {
+    "edit_existing": true,
+    "instruction": "Edit ONLY the illustrated RIGHT-HAND PAGE of the open manuscript on the left. Replace its detailed medieval painted people, gothic arches and ornate illustration with a plain aged parchment page bearing a small informal group of CRUDE SMILING STICK FIGURES in irregular thin dark ink: simple circle heads, line bodies, line arms and legs, a few holding hands, visibly drawn by an untrained person. NO detailed faces, clothes, painted saints, religious figures, architectural background, diagram labels or lettering on that right page. Keep aged parchment texture, book thickness, binding, placement, perspective and the other page unchanged. Preserve the silver locket and young portrait, elderly woman's city photo, their exact identities, object sizes, tabletop, framing and lighting completely unchanged. No real people in the room."
+  },
+  "scene_37_01": {
+    "edit_existing": true,
+    "instruction": "Remove the small white-backed photograph entirely. It has NOT been created yet at this moment. Lower ONLY the man's LEFT hand and forearm (the hand currently holding that photograph on the viewer-right) to rest naturally and empty on the tabletop, with five natural relaxed fingers. Keep his raised EMPTY RIGHT hand and its fingers, closed eyes, face, expression, hair, beard, torso, clothes, table, chair, room, camera and lighting unchanged. There must be NO paper, photograph, crystal or memory object anywhere in this frame."
+  },
+  "scene_36_04": {
+    "edit_existing": true,
+    "instruction": "Remove ONLY the small rectangular tray and green crystal resting at the center-front of the round table. Restore continuous natural wooden tabletop there. Keep the two mugs and potted plant. Preserve both real men's faces, hands, fingers, bodies, posture, clothes, chairs, room, camera and lighting exactly. No separate crystal or gemstone is visible anywhere; the small crystal remains concealed with the old man until the next scene. No new objects or effects."
+  },
+  "scene_36_03": {
+    "edit_existing": true,
+    "instruction": "Remove ONLY the small green crystal from the left side of the tabletop and restore the uninterrupted natural tabletop texture there. Keep exactly the three intended artifacts: ocher clay tablet, closed brown medieval book and aged print of an empty wartime landscape. Preserve those three artifacts, their details, lighting, camera, furniture and room exactly. No extra gemstone, crystal, hands or people."
+  },
+  "scene_36_02": {
+    "edit_existing": true,
+    "instruction": "Remove ONLY the small green crystal lying separately on the tabletop. Restore uninterrupted natural wood grain in its place. His already-closed RIGHT FIST now conceals the small crystal inside, so do not show any separate crystal anywhere in the image. Keep that closed fist, other hand, every finger, tense face, body, clothes, chair, table, room, camera and light completely unchanged. No new object, glow, aperture or wound."
+  },
+  "scene_34_02": {
+    "edit_existing": true,
+    "instruction": "Change ONLY the two depicted upright figures, on the stone and on the paper. Both must represent the same completely fictional anonymous HUMAN-shaped figure with a simple featureless OVAL HUMAN HEAD and a broad plain robe, one arm gently supporting a blank tablet. REMOVE the bird beak, animal head and circular halo entirely from BOTH depictions. No crown, disk, real religious icon, Egyptian deity or named historic figure. Make the stone head worn and indistinct and the paper head only a simple oval line, preserving the plain corresponding body outline. Keep every other artifact, surface, room, camera and light unchanged."
+  },
+  "scene_34_03": {
+    "edit_existing": true,
+    "extra_references": ["images/scene_01_03.png"],
+    "instruction": "Change ONLY the standing man's visible face, hair and beard to match the SAME late-seventies old king in Reference 2: dignified fine features, deep wrinkles, silver-gray hair, neat short white beard, pale gray-blue eyes. He must NOT look young or clean-shaven. Keep his head position and upward-looking pose; allow much of the aged face to remain in soft silhouette. Preserve his whole body, hands, both boots, plain long robe and cloak, ground, immense misty landscape, camera and natural backlight exactly. No crown, throne, royal ornament or new object."
+  },
+  "scene_30_04": {
+    "edit_existing": true,
+    "extra_references": ["images/scene_28_02.png", "images/scene_24_02.png"],
+    "instruction": "Edit ONLY the image contents of the THIRD and FOURTH small documentation prints laid out from left to right on the table. Keep their existing paper sizes, borders, placement and perspective. THIRD print must show the same elderly woman in Reference 3, gray-blue coat and light scarf, smiling sideways against the Edinburgh stone railing; she appears ONLY inside that print, not as a real person in the room. FOURTH print must show the exact oval BLACK CARVED STONE in Reference 2, including arched motifs, small humanoids, flowers and lower radiant figure, rather than an uncarved rough rock. Preserve the FIRST clay-tablet print, SECOND medieval-manuscript print, both real men's faces, hands, bodies, clothes, chairs, table and entire room unchanged."
+  },
+  "scene_29_04": {
+    "edit_existing": true,
+    "instruction": "Reduce ONLY the black carved stone to about SIXTY PERCENT of its current linear size, so the stone is seven centimeters wide and clearly narrower than the man's palm. Preserve the exact carved arches, small figures, flowers and lower radiant figure, stone shape, texture and color. It stays on the same tabletop at the same place. The man's right fingertips must naturally touch the top of the now-smaller stone, adjusting only those fingertips enough for a coherent gentle touch; keep every other hand and finger anatomically intact. Preserve his face, expression, hair, beard, clothes, room, camera and lighting exactly. Do not enlarge the hands or move the camera."
+  },
+  "scene_17_04": {
+    "edit_existing": true,
+    "instruction": "Change ONLY the writing on the foreground letter: remove the readable personal message beginning Mon cher ami and replace it with densely packed TINY fine faded cursive marks, soft enough that NO complete words, personal message, heading or names are readable. Preserve the old yellowed folded paper, both hands, period clothes, the elderly man at the separate window, entire room, light and framing exactly. The narrative will explain a historical order; do not invent a readable love letter."
+  }
+}
