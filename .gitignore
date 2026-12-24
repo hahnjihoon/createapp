@@ -24,6 +24,8 @@
 /scp_document/scp_*/
 /scp_document/shorts/
 /scp_document/video/
+/beauty/shorts/
+/beauty/video/
 /scp_document/**/audio/
 /scp_document/**/clips/
 /scp_document/**/images/gallery_*.html
@@ -61,6 +63,7 @@
 *.ckpt
 *.safetensors
 
+!/beauty/production/model_references/rose_ponytail_01.png
 !/scp_document/production/voice/reference.wav
 !/scp_document/production/voice/reference.mp3
 !/scp_document/production/voice/voice_clone_prompt.pt

@@ -1,0 +1,51 @@
+{
+  "platforms": [
+    "Instagram Reels",
+    "YouTube Shorts"
+  ],
+  "width": 1080,
+  "height": 1920,
+  "aspect_ratio": "9:16",
+  "fps": 30,
+  "format": "MP4 H.264 / AAC",
+  "subtitle": {
+    "safe_area": [
+      90,
+      288,
+      864,
+      1248
+    ],
+    "font": "Noto Sans KR",
+    "color": "#ffffff",
+    "emphasis": "#ffb9d2",
+    "language": "ko",
+    "placement": "눈과 볼, 시연 부위를 가리지 않는 상단",
+    "maximum_lines": 2
+  },
+  "audio": {
+    "narration": false,
+    "dialogue": false,
+    "vocals": false,
+    "music": "instrumental"
+  },
+  "episode_exports": "beauty/shorts/ep{number}/exports",
+  "display_episode_number": false,
+  "opening_title": false,
+  "ending_title": false,
+  "thumbnail": {
+    "separate_image": true,
+    "width": 1080,
+    "height": 1920,
+    "format": "PNG"
+  },
+  "production": {
+    "images": "built-in image_gen",
+    "motion": "LTX-Video 0.9.6 distilled 2B",
+    "motion_width": 704,
+    "motion_height": 1248,
+    "motion_fps": 30,
+    "identity_reference": "beauty/production/model_references/rose_ponytail_01.png",
+    "reference_note": "분홍색 드레스와 장미 꽃다발을 든 모델의 첨부 사진을 바탕으로 제작한 첫 장면입니다.",
+    "latest": "beauty/shorts/ep12/exports/00_LATEST.html"
+  }
+}
